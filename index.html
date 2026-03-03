@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Korea Student Starter Guide — First 7 Days</title>
+  <meta name="description" content="A super simple, student-friendly guide to the first steps after arriving in Korea: ARC, phone, and bank." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111a2e;
+      --card2:#0f1730;
+      --text:#eaf0ff;
+      --muted:#b9c3e6;
+      --accent:#7aa8ff;
+      --accent2:#55e0c4;
+      --danger:#ff6b7a;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 980px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background: radial-gradient(1200px 700px at 20% 0%, rgba(122,168,255,.18), transparent 60%),
+                  radial-gradient(900px 600px at 90% 20%, rgba(85,224,196,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:24px}
+    header{
+      padding:24px 0 10px;
+    }
+    .badge{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:6px 10px; border:1px solid var(--border);
+      border-radius:999px; color:var(--muted);
+      background:rgba(255,255,255,.03);
+      font-size:13px;
+    }
+    h1{
+      margin:14px 0 8px;
+      font-size: clamp(26px, 3.4vw, 42px);
+      letter-spacing:-0.02em;
+    }
+    .subtitle{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size: clamp(14px, 1.6vw, 18px);
+    }
+
+    .quick-actions{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+      margin:18px 0 10px;
+    }
+    .btn{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 14px;
+      border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid var(--border);
+      box-shadow:var(--shadow);
+      text-decoration:none;
+      transition: transform .12s ease, border-color .12s ease, background .12s ease;
+      min-height:64px;
+    }
+    .btn:hover{ transform: translateY(-1px); border-color: rgba(122,168,255,.5);}
+    .btn .left{display:flex; gap:10px; align-items:center}
+    .icon{
+      width:38px; height:38px; border-radius:12px;
+      display:grid; place-items:center;
+      background:rgba(122,168,255,.12);
+      border:1px solid rgba(122,168,255,.25);
+      font-size:18px;
+    }
+    .btn .title{font-weight:700}
+    .btn .desc{font-size:12.5px; color:var(--muted); margin-top:2px}
+    .arrow{opacity:.9}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:14px;
+      margin-top:18px;
+      align-items:start;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:16px;
+    }
+    .card h2{
+      margin:0 0 10px;
+      font-size:18px;
+      letter-spacing:-0.01em;
+    }
+    .timeline .row{
+      display:flex; gap:12px;
+      padding:12px;
+      border-radius:14px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+      margin-bottom:10px;
+    }
+    .pill{
+      flex:0 0 auto;
+      font-weight:800;
+      font-size:12px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.04);
+      color:var(--text);
+      height:max-content;
+    }
+    ul{margin:6px 0 0 18px; padding:0}
+    li{margin:4px 0; color:var(--muted)}
+    .muted{color:var(--muted)}
+    .split{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+      margin-top:10px;
+    }
+    .mini{
+      padding:12px;
+      border-radius:14px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+    }
+    .mini h3{
+      margin:0 0 6px; font-size:14.5px;
+    }
+    .mini p{margin:0; color:var(--muted); font-size:13px}
+
+    .section{
+      margin-top:14px;
+    }
+    .section-title{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px;
+      margin:0 0 10px;
+    }
+    .section-title h2{margin:0; font-size:18px}
+    .tag{
+      font-size:12px;
+      padding:5px 10px;
+      border-radius:999px;
+      border:1px solid rgba(85,224,196,.25);
+      background:rgba(85,224,196,.10);
+      color:var(--text);
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+    }
+    .info-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:var(--radius);
+      padding:16px;
+    }
+    .info-head{
+      display:flex; gap:12px; align-items:flex-start; justify-content:space-between;
+      margin-bottom:8px;
+    }
+    .info-head .left{
+      display:flex; gap:10px; align-items:flex-start;
+    }
+    .info-head h3{
+      margin:0;
+      font-size:16px;
+      letter-spacing:-0.01em;
+    }
+    .info-head .hint{
+      margin:3px 0 0;
+      font-size:13px;
+      color:var(--muted);
+    }
+    .info-actions{
+      display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;
+    }
+    .chip{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12.5px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(255,255,255,.04);
+      color:var(--text);
+      text-decoration:none;
+    }
+    .chip:hover{border-color: rgba(122,168,255,.5)}
+    .danger{
+      border-color: rgba(255,107,122,.35);
+      background: rgba(255,107,122,.10);
+    }
+    .danger:hover{border-color: rgba(255,107,122,.6)}
+    .note{
+      font-size:12.5px; color:var(--muted); margin-top:10px;
+    }
+
+    .banner{
+      margin-top:14px;
+      padding:14px 16px;
+      border-radius:var(--radius);
+      border:1px solid rgba(255,107,122,.35);
+      background: linear-gradient(180deg, rgba(255,107,122,.16), rgba(255,107,122,.06));
+      box-shadow:var(--shadow);
+    }
+    .banner h3{margin:0 0 6px; font-size:16px}
+    .banner ul{margin:6px 0 0 18px}
+    .banner li{color:rgba(255,255,255,.85)}
+    footer{
+      margin:18px 0 30px;
+      padding-top:12px;
+      color:var(--muted);
+      font-size:12.5px;
+      opacity:.95;
+    }
+    .help{
+      margin-top:14px;
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding:14px 16px;
+      border-radius:var(--radius);
+      border:1px solid rgba(122,168,255,.28);
+      background: rgba(122,168,255,.10);
+      box-shadow:var(--shadow);
+    }
+    .help strong{font-size:14.5px}
+    .help .small{color:var(--muted); font-size:13px; margin-top:2px}
+    .help .actions{display:flex; gap:8px; flex-wrap:wrap}
+    .primary{
+      border-color: rgba(122,168,255,.55);
+      background: rgba(122,168,255,.18);
+    }
+    .primary:hover{border-color: rgba(122,168,255,.8)}
+    .select{
+      display:flex; align-items:center; gap:8px;
+      font-size:12.5px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+    }
+
+    @media (max-width: 860px){
+      .quick-actions{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .split{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">🇰🇷 Korea Starter Guide · For International Students</div>
+      <h1>First 7 Days in Korea: Your Simple Survival Checklist</h1>
+      <p class="subtitle">
+        Feeling overwhelmed? You’re not alone. This page shows the <strong>3 essential things</strong> that unlock everything
+        (phone, bank, part-time work), plus what to do in the first <strong>24 hours / 7 days / 30 days</strong>.
+      </p>
+
+      <nav class="quick-actions" aria-label="Quick actions">
+        <a class="btn" href="#arc">
+          <div class="left">
+            <div class="icon">🪪</div>
+            <div>
+              <div class="title">Apply for ARC</div>
+              <div class="desc">Alien Registration Card (must-have)</div>
+            </div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="btn" href="#phone">
+          <div class="left">
+            <div class="icon">📱</div>
+            <div>
+              <div class="title">Get a Phone Plan</div>
+              <div class="desc">SIM/eSIM + ID verification tips</div>
+            </div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="btn" href="#bank">
+          <div class="left">
+            <div class="icon">🏦</div>
+            <div>
+              <div class="title">Open a Bank Account</div>
+              <div class="desc">Salary, rent, transfers made easy</div>
+            </div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <section class="card timeline" aria-label="Timeline">
+        <h2>Do this by time (super simple)</h2>
+
+        <div class="row">
+          <div class="pill">⏱ First 24 hours</div>
+          <div>
+            <div><strong>Confirm your address</strong> (dorm/goshiwon/rent).</div>
+            <ul>
+              <li>Your address is needed for many steps later (ARC, contracts, delivery).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="pill">📅 Within 7 days</div>
+          <div>
+            <div><strong>Start these 3</strong>: ARC, phone, transportation.</div>
+            <ul>
+              <li>ARC: book an appointment / prepare documents</li>
+              <li>Phone: SIM/eSIM to use apps + receive verification SMS</li>
+              <li>Transportation: get a transit card (T-money) and set up maps</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row" style="margin-bottom:0;">
+          <div class="pill">🗓 Within 30 days</div>
+          <div>
+            <div><strong>Stabilize your life</strong>: bank, healthcare, part-time rules.</div>
+            <ul>
+              <li>Open bank account (rent, salary, transfers)</li>
+              <li>Learn how clinics/pharmacies work + basic insurance basics</li>
+              <li>Check legal part-time work conditions for your visa (D-2/D-4)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="split">
+          <div class="mini">
+            <h3>What most students want</h3>
+            <p>Clear steps, simple language, and “what to do next” buttons.</p>
+          </div>
+          <div class="mini">
+            <h3>What causes the most stress</h3>
+            <p>Missing documents, late ARC booking, and confusing contracts.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card" aria-label="Must-have apps">
+        <h2>Must-have apps (install today)</h2>
+        <p class="muted" style="margin-top:0;">
+          You don’t need everything. Start with these for daily life:
+        </p>
+        <ul>
+          <li><strong>KakaoTalk</strong> — messaging (everyone uses it)</li>
+          <li><strong>Naver Map</strong> — navigation (often better locally)</li>
+          <li><strong>Coupang</strong> — shopping & delivery</li>
+          <li><strong>Translate app</strong> — quick help in stores/banks</li>
+          <li><strong>Public transport</strong> — T-money / transit info</li>
+        </ul>
+        <p class="note">
+          Tip: If you don’t have Korean ID verification yet, some services may be limited.
+          That’s why <strong>ARC + phone</strong> come first.
+        </p>
+      </aside>
+    </div>
+
+    <section class="section" aria-label="Core steps">
+      <div class="section-title">
+        <h2>3 core steps (keep it simple)</h2>
+        <span class="tag">3 lines per step</span>
+      </div>
+
+      <div class="cards">
+        <article id="arc" class="info-card">
+          <div class="info-head">
+            <div class="left">
+              <div class="icon" aria-hidden="true">🪪</div>
+              <div>
+                <h3>1) ARC (Alien Registration Card)</h3>
+                <div class="hint">Why it matters: it unlocks phone, bank, part-time work, and many verifications.</div>
+              </div>
+            </div>
+          </div>
+
+          <ul>
+            <li><strong>Bring:</strong> passport, photo, your address info, and school documents (follow your university instructions).</li>
+            <li><strong>Common mistakes:</strong> booking too late, unclear address, missing documents.</li>
+            <li><strong>Quick tip:</strong> as soon as you know your address, start the ARC process.</li>
+          </ul>
+
+          <div class="info-actions">
+            <a class="chip primary" href="#" onclick="return false;">✅ ARC checklist (add your link)</a>
+            <a class="chip" href="#" onclick="return false;">🔗 Official ARC page (add your link)</a>
+          </div>
+
+          <div class="note">
+            Replace “add your link” with your official/partner links. Avoid copying text from other sites—summarize and link instead.
+          </div>
+        </article>
+
+        <article id="phone" class="info-card">
+          <div class="info-head">
+            <div class="left">
+              <div class="icon" aria-hidden="true">📱</div>
+              <div>
+                <h3>2) Phone plan (SIM / eSIM)</h3>
+                <div class="hint">Why it matters: many apps require SMS verification and a local number.</div>
+              </div>
+            </div>
+          </div>
+
+          <ul>
+            <li><strong>Choose:</strong> SIM (USIM) or eSIM. Many students start with an <strong>MVNO (budget plan)</strong>.</li>
+            <li><strong>Common mistakes:</strong> hidden contract terms, expensive add-ons, identity verification not working.</li>
+            <li><strong>Quick tip:</strong> keep your plan flexible until your ARC is issued.</li>
+          </ul>
+
+          <div class="info-actions">
+            <a class="chip primary" href="#" onclick="return false;">📌 Phone setup checklist (add link)</a>
+            <a class="chip" href="#" onclick="return false;">💡 Budget plan tips (add link)</a>
+          </div>
+        </article>
+
+        <article id="bank" class="info-card">
+          <div class="info-head">
+            <div class="left">
+              <div class="icon" aria-hidden="true">🏦</div>
+              <div>
+                <h3>3) Bank account</h3>
+                <div class="hint">Why it matters: rent payments, salary for part-time work, and easier transfers.</div>
+              </div>
+            </div>
+          </div>
+
+          <ul>
+            <li><strong>Prepare:</strong> passport, local phone number, address info, and your school documents (varies by bank).</li>
+            <li><strong>Common mistakes:</strong> visiting without required documents, language barriers, long waits.</li>
+            <li><strong>Quick tip:</strong> ask your university if they recommend a nearby branch used to international students.</li>
+          </ul>
+
+          <div class="info-actions">
+            <a class="chip primary" href="#" onclick="return false;">🏦 Bank visit checklist (add link)</a>
+            <a class="chip" href="#" onclick="return false;">💸 Transfer/Remittance tips (add link)</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="banner" aria-label="Scam prevention">
+      <h3>🚨 Scam & mistake alerts (read this once)</h3>
+      <div class="muted">If something feels “too easy” or “urgent,” pause and double-check.</div>
+      <ul>
+        <li><strong>Housing deposit scams:</strong> never send a deposit before verifying the place and contract.</li>
+        <li><strong>Visa/ARC “agency” scams:</strong> only use official channels or trusted university support.</li>
+        <li><strong>Illegal part-time traps:</strong> avoid offers that push you to break visa work rules.</li>
+      </ul>
+      <div class="info-actions" style="margin-top:10px;">
+        <a class="chip danger" href="#" onclick="return false;">🧾 Scam checklist (add link)</a>
+      </div>
+    </section>
+
+    <section class="help" aria-label="Get help">
+      <div>
+        <strong>Stuck? Ask in 1 minute.</strong>
+        <div class="small">Pick your situation and contact support (KakaoTalk / WhatsApp / Email).</div>
+      </div>
+      <div class="actions">
+        <span class="select">Situation:
+          <select aria-label="Situation selector" style="margin-left:8px; background:transparent; color:var(--text); border:1px solid rgba(255,255,255,.18); border-radius:10px; padding:6px 8px;">
+            <option>Pre-arrival</option>
+            <option>After arrival</option>
+            <option>ARC / Visa</option>
+            <option>Housing</option>
+            <option>Part-time work</option>
+          </select>
+        </span>
+        <a class="chip primary" href="#" onclick="return false;">💬 Chat (add link)</a>
+        <a class="chip" href="#" onclick="return false;">✉️ Email (add link)</a>
+      </div>
+    </section>
+
+    <footer>
+      <div><strong>Note:</strong> Requirements can vary by visa type, school, and local office. Always confirm with official sources and your university.</div>
+      <div style="margin-top:6px;">© Your Organization · Simple guide for international students in Korea</div>
+    </footer>
+  </div>
+</body>
+</html>
