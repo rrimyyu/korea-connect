@@ -1,1833 +1,507 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Korea Connect — Study in South Korea | Education Consultancy for Indian Students</title>
-<meta name="description" content="Expert guidance for Indian students to study in South Korea. 15+ partner universities, scholarships up to 100%, free counselling. Your gateway to world-class Korean education.">
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      colors: {
-        navy: '#0A1F44',
-        'navy-light': '#132D5E',
-        accent: '#0891B2',
-        'accent-dark': '#0E7490',
-        gold: '#D4A853',
-        'gold-light': '#E8C97A',
-        whatsapp: '#25D366',
-        'korea-red': '#C73E3A',
-      },
-      fontFamily: {
-        inter: ['Inter', 'sans-serif'],
-        hindi: ['Noto Sans Devanagari', 'sans-serif'],
-      }
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Korea Student Starter Guide — First 7 Days</title>
+  <meta name="description" content="A super simple, student-friendly guide to the first steps after arriving in Korea: ARC, phone, and bank." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111a2e;
+      --card2:#0f1730;
+      --text:#eaf0ff;
+      --muted:#b9c3e6;
+      --accent:#7aa8ff;
+      --accent2:#55e0c4;
+      --danger:#ff6b7a;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 980px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
     }
-  }
-}
-</script>
-<style>
-* { font-family: 'Inter', sans-serif; }
-html { scroll-behavior: smooth; }
-.page { display: none; }
-.page.active { display: block; }
-.nav-link { position: relative; }
-.nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: #0891B2; transition: width 0.3s; }
-.nav-link:hover::after, .nav-link.active::after { width: 100%; }
-.card-hover { transition: transform 0.3s, box-shadow 0.3s; }
-.card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.1); }
-.stat-card { animation: fadeInUp 0.6s ease-out; }
-@keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-.step-connector { position: relative; }
-.step-connector::after { content: '→'; position: absolute; right: -18px; top: 50%; transform: translateY(-50%); color: #0891B2; font-size: 1.25rem; font-weight: bold; }
-@media (max-width: 768px) { .step-connector::after { display: none; } }
-.accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
-.accordion-content.open { max-height: 2000px; }
-.hero-gradient { background: linear-gradient(135deg, rgba(10,31,68,0.92) 0%, rgba(8,145,178,0.85) 100%); }
-.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s, transform 0.6s; }
-.fade-in.visible { opacity: 1; transform: translateY(0); }
-.mobile-menu { transform: translateX(100%); transition: transform 0.3s ease; }
-.mobile-menu.open { transform: translateX(0); }
-.lang-hi { display: none; }
-body.hindi .lang-en { display: none; }
-body.hindi .lang-hi { display: inline; }
-body.hindi .lang-hi-block { display: block !important; }
-body.hindi .lang-en-block { display: none !important; }
-.uni-logo { filter: grayscale(100%); opacity: 0.7; transition: all 0.3s; }
-.uni-logo:hover { filter: grayscale(0%); opacity: 1; }
-.korea-highlight { background: linear-gradient(to bottom, #dcfce7, #f0fdf4); }
-.tab-btn.active { background: #0891B2; color: white; }
-input:focus, select:focus, textarea:focus { outline: none; ring: 2px; border-color: #0891B2; }
-.dropdown { position: relative; }
-.dropdown-menu { display: none; position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); background: white; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,0.12); padding: 8px 0; min-width: 240px; z-index: 60; border: 1px solid #e5e7eb; }
-.dropdown-menu.open { display: block; animation: dropIn 0.2s ease; }
-@keyframes dropIn { from { opacity: 0; transform: translateX(-50%) translateY(-8px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
-.dropdown-menu a { display: block; padding: 12px 20px; font-size: 14px; color: #374151; transition: all 0.15s; cursor: pointer; }
-.dropdown-menu a:hover { background: #f0fdfa; color: #0891B2; }
-.section-gap { padding-top: 5rem; padding-bottom: 5rem; }
-@media (min-width: 768px) { .section-gap { padding-top: 6rem; padding-bottom: 6rem; } }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      background: radial-gradient(1200px 700px at 20% 0%, rgba(122,168,255,.18), transparent 60%),
+                  radial-gradient(900px 600px at 90% 20%, rgba(85,224,196,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:24px}
+    header{
+      padding:24px 0 10px;
+    }
+    .badge{
+      display:inline-flex; gap:8px; align-items:center;
+      padding:6px 10px; border:1px solid var(--border);
+      border-radius:999px; color:var(--muted);
+      background:rgba(255,255,255,.03);
+      font-size:13px;
+    }
+    h1{
+      margin:14px 0 8px;
+      font-size: clamp(26px, 3.4vw, 42px);
+      letter-spacing:-0.02em;
+    }
+    .subtitle{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size: clamp(14px, 1.6vw, 18px);
+    }
 
-/* Scroll-triggered animations */
-.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.reveal-left { opacity: 0; transform: translateX(-30px); transition: opacity 0.8s ease, transform 0.8s ease; }
-.reveal-left.visible { opacity: 1; transform: translateX(0); }
-.reveal-right { opacity: 0; transform: translateX(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
-.reveal-right.visible { opacity: 1; transform: translateX(0); }
-.reveal-scale { opacity: 0; transform: scale(0.95); transition: opacity 0.6s ease, transform 0.6s ease; }
-.reveal-scale.visible { opacity: 1; transform: scale(1); }
-.stagger-1 { transition-delay: 0.1s; }
-.stagger-2 { transition-delay: 0.2s; }
-.stagger-3 { transition-delay: 0.3s; }
-.stagger-4 { transition-delay: 0.4s; }
+    .quick-actions{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:12px;
+      margin:18px 0 10px;
+    }
+    .btn{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 14px;
+      border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid var(--border);
+      box-shadow:var(--shadow);
+      text-decoration:none;
+      transition: transform .12s ease, border-color .12s ease, background .12s ease;
+      min-height:64px;
+    }
+    .btn:hover{ transform: translateY(-1px); border-color: rgba(122,168,255,.5);}
+    .btn .left{display:flex; gap:10px; align-items:center}
+    .icon{
+      width:38px; height:38px; border-radius:12px;
+      display:grid; place-items:center;
+      background:rgba(122,168,255,.12);
+      border:1px solid rgba(122,168,255,.25);
+      font-size:18px;
+    }
+    .btn .title{font-weight:700}
+    .btn .desc{font-size:12.5px; color:var(--muted); margin-top:2px}
+    .arrow{opacity:.9}
 
-/* Animated timeline */
-.timeline-line { position: relative; }
-.timeline-line::before { content: ''; position: absolute; left: 27px; top: 0; bottom: 0; width: 3px; background: linear-gradient(to bottom, #0891B2, #25D366); border-radius: 2px; }
-@media (max-width: 768px) { .timeline-line::before { left: 19px; } }
+    .grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:14px;
+      margin-top:18px;
+      align-items:start;
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:16px;
+    }
+    .card h2{
+      margin:0 0 10px;
+      font-size:18px;
+      letter-spacing:-0.01em;
+    }
+    .timeline .row{
+      display:flex; gap:12px;
+      padding:12px;
+      border-radius:14px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+      margin-bottom:10px;
+    }
+    .pill{
+      flex:0 0 auto;
+      font-weight:800;
+      font-size:12px;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.04);
+      color:var(--text);
+      height:max-content;
+    }
+    ul{margin:6px 0 0 18px; padding:0}
+    li{margin:4px 0; color:var(--muted)}
+    .muted{color:var(--muted)}
+    .split{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+      margin-top:10px;
+    }
+    .mini{
+      padding:12px;
+      border-radius:14px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+    }
+    .mini h3{
+      margin:0 0 6px; font-size:14.5px;
+    }
+    .mini p{margin:0; color:var(--muted); font-size:13px}
 
-/* Parallax helper */
-.parallax-bg { background-attachment: fixed; background-size: cover; background-position: center; }
-@media (max-width: 768px) { .parallax-bg { background-attachment: scroll; } }
+    .section{
+      margin-top:14px;
+    }
+    .section-title{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px;
+      margin:0 0 10px;
+    }
+    .section-title h2{margin:0; font-size:18px}
+    .tag{
+      font-size:12px;
+      padding:5px 10px;
+      border-radius:999px;
+      border:1px solid rgba(85,224,196,.25);
+      background:rgba(85,224,196,.10);
+      color:var(--text);
+    }
 
-/* Video play button pulse */
-.play-pulse { animation: pulse-ring 2s ease-out infinite; }
-@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.4); } 70% { box-shadow: 0 0 0 20px rgba(255,255,255,0); } 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); } }
+    .cards{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+    }
+    .info-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:var(--radius);
+      padding:16px;
+    }
+    .info-head{
+      display:flex; gap:12px; align-items:flex-start; justify-content:space-between;
+      margin-bottom:8px;
+    }
+    .info-head .left{
+      display:flex; gap:10px; align-items:flex-start;
+    }
+    .info-head h3{
+      margin:0;
+      font-size:16px;
+      letter-spacing:-0.01em;
+    }
+    .info-head .hint{
+      margin:3px 0 0;
+      font-size:13px;
+      color:var(--muted);
+    }
+    .info-actions{
+      display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;
+    }
+    .chip{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12.5px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background:rgba(255,255,255,.04);
+      color:var(--text);
+      text-decoration:none;
+    }
+    .chip:hover{border-color: rgba(122,168,255,.5)}
+    .danger{
+      border-color: rgba(255,107,122,.35);
+      background: rgba(255,107,122,.10);
+    }
+    .danger:hover{border-color: rgba(255,107,122,.6)}
+    .note{
+      font-size:12.5px; color:var(--muted); margin-top:10px;
+    }
 
-/* Cost calculator */
-.calc-slider { -webkit-appearance: none; appearance: none; width: 100%; height: 8px; border-radius: 4px; background: #e5e7eb; outline: none; }
-.calc-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 24px; height: 24px; border-radius: 50%; background: #0891B2; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.2); }
+    .banner{
+      margin-top:14px;
+      padding:14px 16px;
+      border-radius:var(--radius);
+      border:1px solid rgba(255,107,122,.35);
+      background: linear-gradient(180deg, rgba(255,107,122,.16), rgba(255,107,122,.06));
+      box-shadow:var(--shadow);
+    }
+    .banner h3{margin:0 0 6px; font-size:16px}
+    .banner ul{margin:6px 0 0 18px}
+    .banner li{color:rgba(255,255,255,.85)}
+    footer{
+      margin:18px 0 30px;
+      padding-top:12px;
+      color:var(--muted);
+      font-size:12.5px;
+      opacity:.95;
+    }
+    .help{
+      margin-top:14px;
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding:14px 16px;
+      border-radius:var(--radius);
+      border:1px solid rgba(122,168,255,.28);
+      background: rgba(122,168,255,.10);
+      box-shadow:var(--shadow);
+    }
+    .help strong{font-size:14.5px}
+    .help .small{color:var(--muted); font-size:13px; margin-top:2px}
+    .help .actions{display:flex; gap:8px; flex-wrap:wrap}
+    .primary{
+      border-color: rgba(122,168,255,.55);
+      background: rgba(122,168,255,.18);
+    }
+    .primary:hover{border-color: rgba(122,168,255,.8)}
+    .select{
+      display:flex; align-items:center; gap:8px;
+      font-size:12.5px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+    }
 
-/* Progress dots */
-.progress-dot { width: 8px; height: 8px; border-radius: 50%; background: #d1d5db; transition: all 0.3s; }
-.progress-dot.active { background: #0891B2; width: 24px; border-radius: 4px; }
-</style>
+    @media (max-width: 860px){
+      .quick-actions{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .split{grid-template-columns:1fr}
+    }
+  </style>
 </head>
-<body class="bg-white text-gray-800">
 
-<!-- ========== NAVBAR ========== -->
-<nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6">
-    <div class="flex justify-between items-center h-16">
-      <!-- Logo -->
-      <a href="#" onclick="showPage('home')" class="flex items-center gap-2 cursor-pointer">
-        <div class="w-9 h-9 bg-navy rounded-lg flex items-center justify-center">
-          <span class="text-white font-bold text-sm">KC</span>
-        </div>
-        <div class="hidden sm:block">
-          <span class="font-bold text-navy text-sm leading-tight block">Korea Connect</span>
-          <span class="text-[10px] text-gray-500 leading-tight block">Education Consultancy</span>
-        </div>
-      </a>
-
-      <!-- Desktop Nav (Minimal — 4 items + dropdowns) -->
-      <div class="hidden lg:flex items-center gap-8">
-        <a onclick="showPage('home')" class="nav-link text-sm font-medium text-gray-700 hover:text-navy cursor-pointer" data-page="home">
-          <span class="lang-en">Home</span><span class="lang-hi">होम</span>
-        </a>
-        <a onclick="showPage('why-korea')" class="nav-link text-sm font-medium text-gray-700 hover:text-navy cursor-pointer" data-page="why-korea">
-          <span class="lang-en">Why Korea</span><span class="lang-hi">कोरिया क्यों</span>
-        </a>
-        <div class="dropdown" id="dropdown-programs">
-          <a onclick="toggleDropdown('dropdown-programs')" class="nav-link text-sm font-medium text-gray-700 hover:text-navy cursor-pointer flex items-center gap-1 select-none">
-            <span class="lang-en">Programs</span><span class="lang-hi">कार्यक्रम</span>
-            <svg class="w-3.5 h-3.5 opacity-50 transition-transform dropdown-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </a>
-          <div class="dropdown-menu">
-            <a onclick="showPage('universities'); closeDropdowns()">
-              <div class="font-medium"><span class="lang-en">Universities</span><span class="lang-hi">विश्वविद्यालय</span></div>
-              <div class="text-xs text-gray-400 mt-0.5"><span class="lang-en">15+ partner institutions</span><span class="lang-hi">15+ साझेदार संस्थान</span></div>
-            </a>
-            <a onclick="showPage('scholarships'); closeDropdowns()">
-              <div class="font-medium"><span class="lang-en">Scholarships</span><span class="lang-hi">छात्रवृत्ति</span></div>
-              <div class="text-xs text-gray-400 mt-0.5"><span class="lang-en">GKS & university funding</span><span class="lang-hi">GKS और विश्वविद्यालय फंडिंग</span></div>
-            </a>
-            <a onclick="showPage('admissions'); closeDropdowns()">
-              <div class="font-medium"><span class="lang-en">Admissions & Visa</span><span class="lang-hi">प्रवेश और वीज़ा</span></div>
-              <div class="text-xs text-gray-400 mt-0.5"><span class="lang-en">Step-by-step process</span><span class="lang-hi">चरण-दर-चरण प्रक्रिया</span></div>
-            </a>
-          </div>
-        </div>
-        <div class="dropdown" id="dropdown-resources">
-          <a onclick="toggleDropdown('dropdown-resources')" class="nav-link text-sm font-medium text-gray-700 hover:text-navy cursor-pointer flex items-center gap-1 select-none">
-            <span class="lang-en">Resources</span><span class="lang-hi">संसाधन</span>
-            <svg class="w-3.5 h-3.5 opacity-50 transition-transform dropdown-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </a>
-          <div class="dropdown-menu">
-            <a onclick="showPage('stories'); closeDropdowns()">
-              <div class="font-medium"><span class="lang-en">Success Stories</span><span class="lang-hi">सफलता की कहानियाँ</span></div>
-              <div class="text-xs text-gray-400 mt-0.5"><span class="lang-en">Students who made it</span><span class="lang-hi">सफल छात्र</span></div>
-            </a>
-            <a onclick="showPage('blog'); closeDropdowns()">
-              <div class="font-medium"><span class="lang-en">Blog & FAQ</span><span class="lang-hi">ब्लॉग और FAQ</span></div>
-              <div class="text-xs text-gray-400 mt-0.5"><span class="lang-en">Guides, tips & answers</span><span class="lang-hi">गाइड, टिप्स और उत्तर</span></div>
-            </a>
-            <a onclick="showPage('about'); closeDropdowns()">
-              <div class="font-medium"><span class="lang-en">About Us</span><span class="lang-hi">हमारे बारे में</span></div>
-              <div class="text-xs text-gray-400 mt-0.5"><span class="lang-en">Our team & story</span><span class="lang-hi">हमारी टीम और कहानी</span></div>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right side -->
-      <div class="flex items-center gap-3">
-        <!-- Language Toggle -->
-        <button onclick="toggleLang()" class="text-xs font-medium px-2 py-1 rounded border border-gray-300 hover:border-navy transition" id="langToggle">
-          EN / हिं
-        </button>
-        <!-- CTA -->
-        <a onclick="showPage('contact')" class="hidden sm:inline-flex items-center gap-1 bg-accent hover:bg-accent-dark text-white text-sm font-semibold px-4 py-2 rounded-lg transition cursor-pointer">
-          <span class="lang-en">Free Counselling</span><span class="lang-hi">मुफ्त परामर्श</span>
-        </a>
-        <!-- Mobile menu button -->
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mobile Menu -->
-  <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-72 h-full bg-white shadow-2xl z-50 p-6">
-    <button onclick="toggleMobileMenu()" class="absolute top-4 right-4 p-2">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-    </button>
-    <div class="mt-12 flex flex-col gap-3">
-      <a onclick="showPage('home');toggleMobileMenu()" class="text-base font-medium text-gray-700 cursor-pointer py-1">Home</a>
-      <a onclick="showPage('why-korea');toggleMobileMenu()" class="text-base font-medium text-gray-700 cursor-pointer py-1">Why Korea</a>
-      <div class="border-t border-gray-100 pt-2 mt-1">
-        <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Programs</p>
-        <a onclick="showPage('universities');toggleMobileMenu()" class="text-sm text-gray-600 cursor-pointer block py-1.5 pl-3">Universities</a>
-        <a onclick="showPage('scholarships');toggleMobileMenu()" class="text-sm text-gray-600 cursor-pointer block py-1.5 pl-3">Scholarships</a>
-        <a onclick="showPage('admissions');toggleMobileMenu()" class="text-sm text-gray-600 cursor-pointer block py-1.5 pl-3">Admissions & Visa</a>
-      </div>
-      <div class="border-t border-gray-100 pt-2 mt-1">
-        <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Resources</p>
-        <a onclick="showPage('stories');toggleMobileMenu()" class="text-sm text-gray-600 cursor-pointer block py-1.5 pl-3">Success Stories</a>
-        <a onclick="showPage('blog');toggleMobileMenu()" class="text-sm text-gray-600 cursor-pointer block py-1.5 pl-3">Blog & FAQ</a>
-        <a onclick="showPage('about');toggleMobileMenu()" class="text-sm text-gray-600 cursor-pointer block py-1.5 pl-3">About Us</a>
-      </div>
-      <div class="border-t border-gray-100 pt-2 mt-1">
-        <a onclick="showPage('contact');toggleMobileMenu()" class="text-base font-medium text-accent cursor-pointer py-1">Contact Us</a>
-      </div>
-      <a href="https://wa.me/821040721415?text=Hi%2C%20I%27m%20interested%20in%20studying%20in%20South%20Korea" target="_blank" class="mt-4 flex items-center gap-2 bg-whatsapp text-white font-semibold px-4 py-3 rounded-lg">
-        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        Chat on WhatsApp
-      </a>
-    </div>
-  </div>
-</nav>
-
-<!-- ========== PAGE 1: HOMEPAGE ========== -->
-<div id="page-home" class="page active">
-
-  <!-- Hero with Video Background -->
-  <section class="relative min-h-[90vh] flex items-center pt-16 overflow-hidden">
-    <!-- Video background (falls back to image on mobile) -->
-    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover hidden md:block" poster="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=1600&q=80">
-      <source src="https://cdn.coverr.co/videos/coverr-aerial-view-of-a-city-skyline-1573/1080p.mp4" type="video/mp4">
-    </video>
-    <div class="absolute inset-0 md:hidden" style="background: url('https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=1600&q=80') center/cover no-repeat;"></div>
-    <div class="hero-gradient absolute inset-0"></div>
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-20">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5 mb-6">
-          <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
-          <span class="text-white/90 text-sm">
-            <span class="lang-en">Now accepting applications for March 2027 intake</span>
-            <span class="lang-hi">मार्च 2027 सत्र के लिए आवेदन स्वीकार हो रहे हैं</span>
-          </span>
-        </div>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
-          <span class="lang-en">Study in South Korea —<br>World-Class Education at<br><span class="text-gold">₹6-10L/Year</span></span>
-          <span class="lang-hi">दक्षिण कोरिया में पढ़ाई —<br>विश्वस्तरीय शिक्षा सिर्फ<br><span class="text-gold">₹6-10 लाख/साल</span></span>
-        </h1>
-        <p class="text-lg sm:text-xl text-white/80 mb-4 max-w-2xl">
-          <span class="lang-en">The only India-focused Korea consultancy with a <strong class="text-white">permanent team based in South Korea</strong>. We don't guide from a distance — we're on the ground, in the universities, and there when you land.</span>
-          <span class="lang-hi">भारत-केंद्रित एकमात्र कोरिया कंसल्टेंसी जिसकी <strong class="text-white">स्थायी टीम दक्षिण कोरिया में है</strong>। हम दूर से मार्गदर्शन नहीं करते — हम वहीं हैं, विश्वविद्यालयों में, और जब आप पहुँचते हैं तब भी।</span>
-        </p>
-        <div class="flex items-center gap-3 mb-8">
-          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5">
-            <span class="text-sm text-white/90">📍 <span class="lang-en">Team based in Korea</span><span class="lang-hi">टीम कोरिया में</span></span>
-          </div>
-          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5">
-            <span class="text-sm text-white/90">🎓 <span class="lang-en">15+ partner universities</span><span class="lang-hi">15+ साझेदार विश्वविद्यालय</span></span>
-          </div>
-          <div class="hidden sm:flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5">
-            <span class="text-sm text-white/90">💰 <span class="lang-en">Scholarships up to 100%</span><span class="lang-hi">100% तक छात्रवृत्ति</span></span>
-          </div>
-        </div>
-        <div class="flex flex-col sm:flex-row gap-4">
-          <a onclick="showPage('contact')" class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold px-8 py-4 rounded-xl text-lg transition cursor-pointer">
-            <span class="lang-en">Book Free Counselling</span>
-            <span class="lang-hi">मुफ्त परामर्श बुक करें</span>
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-          </a>
-          <a href="https://wa.me/821040721415?text=Hi%2C%20I%27m%20interested%20in%20studying%20in%20South%20Korea" target="_blank" class="inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-green-600 text-white font-semibold px-8 py-4 rounded-xl text-lg transition">
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            <span class="lang-en">Chat on WhatsApp</span>
-            <span class="lang-hi">WhatsApp पर चैट करें</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Trust Stats Bar -->
-  <section class="bg-navy text-white py-6">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-        <div class="stat-card">
-          <div class="text-3xl font-bold text-gold">15+</div>
-          <div class="text-sm text-white/70 mt-1"><span class="lang-en">Partner Universities</span><span class="lang-hi">साझेदार विश्वविद्यालय</span></div>
-        </div>
-        <div class="stat-card">
-          <div class="text-3xl font-bold text-gold">100+</div>
-          <div class="text-sm text-white/70 mt-1"><span class="lang-en">Students Placed</span><span class="lang-hi">छात्र नामांकित</span></div>
-        </div>
-        <div class="stat-card">
-          <div class="text-3xl font-bold text-gold">100%</div>
-          <div class="text-sm text-white/70 mt-1"><span class="lang-en">Free Counselling</span><span class="lang-hi">मुफ्त परामर्श</span></div>
-        </div>
-        <div class="stat-card">
-          <div class="text-3xl font-bold text-gold">🇰🇷</div>
-          <div class="text-sm text-white/70 mt-1"><span class="lang-en">Team Based in Korea</span><span class="lang-hi">टीम कोरिया में स्थित</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why Korea Quick Pitch -->
-  <section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-4">
-          <span class="lang-en">Why Indian Students Are Choosing Korea</span>
-          <span class="lang-hi">भारतीय छात्र कोरिया क्यों चुन रहे हैं</span>
-        </h2>
-        <p class="text-gray-600 max-w-2xl mx-auto">
-          <span class="lang-en">South Korea offers what the US and UK can't — world-class education at a fraction of the cost, with better post-study work opportunities.</span>
-          <span class="lang-hi">दक्षिण कोरिया वो देता है जो US और UK नहीं दे सकते — कम खर्च में विश्वस्तरीय शिक्षा, और बेहतर कार्य अवसर।</span>
-        </p>
-      </div>
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="reveal stagger-1 card-hover bg-gradient-to-br from-cyan-50 to-white border border-cyan-100 rounded-2xl p-6">
-          <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          </div>
-          <h3 class="font-bold text-navy text-lg mb-2"><span class="lang-en">60-70% Cheaper</span><span class="lang-hi">60-70% सस्ता</span></h3>
-          <p class="text-gray-600 text-sm"><span class="lang-en">Total cost ₹6-10L/year vs ₹25-50L in US/UK. Korea is the best value in global education.</span><span class="lang-hi">कुल खर्च ₹6-10 लाख/साल बनाम US/UK में ₹25-50 लाख।</span></p>
-        </div>
-        <div class="reveal stagger-2 card-hover bg-gradient-to-br from-blue-50 to-white border border-blue-100 rounded-2xl p-6">
-          <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
-          </div>
-          <h3 class="font-bold text-navy text-lg mb-2"><span class="lang-en">5 in QS Top 100</span><span class="lang-hi">QS Top 100 में 5</span></h3>
-          <p class="text-gray-600 text-sm"><span class="lang-en">SNU (#38), Yonsei (#50), KAIST (#53), Korea University (#61), POSTECH (#102). World-class research universities.</span><span class="lang-hi">SNU (#38), Yonsei (#50), KAIST (#53)। विश्वस्तरीय शोध विश्वविद्यालय।</span></p>
-        </div>
-        <div class="reveal stagger-3 card-hover bg-gradient-to-br from-green-50 to-white border border-green-100 rounded-2xl p-6">
-          <div class="w-12 h-12 bg-green-500/10 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </div>
-          <h3 class="font-bold text-navy text-lg mb-2"><span class="lang-en">3-Year Work Visa</span><span class="lang-hi">3 साल का वर्क वीज़ा</span></h3>
-          <p class="text-gray-600 text-sm"><span class="lang-en">D-10 post-study work visa for up to 3 years. Better than Canada, UK, and Australia's tightening policies.</span><span class="lang-hi">D-10 वर्क वीज़ा 3 साल तक। कनाडा और UK से बेहतर।</span></p>
-        </div>
-        <div class="reveal stagger-4 card-hover bg-gradient-to-br from-amber-50 to-white border border-amber-100 rounded-2xl p-6">
-          <div class="w-12 h-12 bg-amber-500/10 rounded-xl flex items-center justify-center mb-4">
-            <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
-          </div>
-          <h3 class="font-bold text-navy text-lg mb-2"><span class="lang-en">GKS — Fully Funded</span><span class="lang-hi">GKS — पूरी छात्रवृत्ति</span></h3>
-          <p class="text-gray-600 text-sm"><span class="lang-en">Global Korea Scholarship covers tuition, ₹85K/month stipend, airfare, insurance. 78 seats for India.</span><span class="lang-hi">GKS में ट्यूशन, ₹85K/माह स्टाइपेंड, हवाई टिकट शामिल। भारत के लिए 78 सीटें।</span></p>
-        </div>
-      </div>
-      <div class="text-center mt-8">
-        <a onclick="showPage('why-korea')" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent-dark cursor-pointer">
-          <span class="lang-en">Explore Why Korea</span><span class="lang-hi">जानें कोरिया क्यों</span>
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why Korea in 90 Seconds — Video CTA -->
-  <section class="py-16 bg-navy">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <div class="reveal text-center mb-8">
-        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2">
-          <span class="lang-en">See Why Korea in 90 Seconds</span>
-          <span class="lang-hi">90 सेकंड में देखें कोरिया क्यों</span>
-        </h2>
-        <p class="text-white/60 text-sm"><span class="lang-en">A quick visual overview — universities, scholarships, student life, and career opportunities</span><span class="lang-hi">एक त्वरित अवलोकन — विश्वविद्यालय, छात्रवृत्ति, छात्र जीवन और करियर</span></p>
-      </div>
-      <div class="reveal-scale aspect-video rounded-2xl overflow-hidden relative cursor-pointer group" id="heroVideo" onclick="this.innerHTML='<iframe class=\'w-full h-full absolute inset-0\' src=\'https://www.youtube.com/embed/placeholder?autoplay=1\' allow=\'autoplay\' allowfullscreen></iframe>'">
-        <div class="absolute inset-0 bg-gradient-to-br from-navy-light/80 to-accent/60 flex items-center justify-center">
-          <div class="text-center">
-            <div class="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center mx-auto mb-4 play-pulse group-hover:bg-white/30 transition">
-              <svg class="w-10 h-10 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-            <p class="text-white font-semibold text-lg"><span class="lang-en">Watch: Why Korea?</span><span class="lang-hi">देखें: कोरिया क्यों?</span></p>
-            <p class="text-white/50 text-sm mt-1">1:30 min</p>
-          </div>
-        </div>
-        <img src="https://images.unsplash.com/photo-1538485399081-7191377e8241?w=1200&q=80" alt="Korea campus" class="w-full h-full object-cover">
-      </div>
-    </div>
-  </section>
-
-  <!-- How It Works -->
-  <section class="py-20 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-4">
-          <span class="lang-en">How It Works — 5 Simple Steps</span>
-          <span class="lang-hi">कैसे काम करता है — 5 आसान कदम</span>
-        </h2>
-      </div>
-      <div class="max-w-2xl mx-auto timeline-line">
-        <div class="reveal stagger-1 flex items-start gap-5 mb-8 relative">
-          <div class="w-14 h-14 bg-accent text-white rounded-full flex items-center justify-center font-bold text-lg shrink-0 z-10 shadow-lg">1</div>
-          <div class="bg-white rounded-2xl p-5 shadow-sm flex-1 border border-gray-100">
-            <h3 class="font-bold text-navy"><span class="lang-en">Free Counselling Call</span><span class="lang-hi">मुफ्त परामर्श कॉल</span></h3>
-            <p class="text-gray-500 text-sm mt-1"><span class="lang-en">We assess your academics, budget, goals, and preferences. You get honest advice — not a sales pitch.</span><span class="lang-hi">हम आपके अकादमिक, बजट और लक्ष्य देखते हैं। ईमानदार सलाह — बिक्री नहीं।</span></p>
-            <div class="text-xs text-accent mt-2 font-medium">⏱ 30 min · WhatsApp or Zoom</div>
-          </div>
-        </div>
-        <div class="reveal stagger-2 flex items-start gap-5 mb-8 relative">
-          <div class="w-14 h-14 bg-accent text-white rounded-full flex items-center justify-center font-bold text-lg shrink-0 z-10 shadow-lg">2</div>
-          <div class="bg-white rounded-2xl p-5 shadow-sm flex-1 border border-gray-100">
-            <h3 class="font-bold text-navy"><span class="lang-en">University Shortlist</span><span class="lang-hi">विश्वविद्यालय चयन</span></h3>
-            <p class="text-gray-500 text-sm mt-1"><span class="lang-en">3-5 personalized university recommendations with scholarship probability, tuition, and program fit analysis.</span><span class="lang-hi">3-5 व्यक्तिगत विश्वविद्यालय सिफारिशें — छात्रवृत्ति संभावना और कार्यक्रम विश्लेषण।</span></p>
-            <div class="text-xs text-accent mt-2 font-medium">📋 Delivered within 1 week</div>
-          </div>
-        </div>
-        <div class="reveal stagger-3 flex items-start gap-5 mb-8 relative">
-          <div class="w-14 h-14 bg-accent text-white rounded-full flex items-center justify-center font-bold text-lg shrink-0 z-10 shadow-lg">3</div>
-          <div class="bg-white rounded-2xl p-5 shadow-sm flex-1 border border-gray-100">
-            <h3 class="font-bold text-navy"><span class="lang-en">Application & Documents</span><span class="lang-hi">आवेदन और दस्तावेज़</span></h3>
-            <p class="text-gray-500 text-sm mt-1"><span class="lang-en">We help draft your SOP, review your LOR, prepare transcripts, and handle the entire application submission.</span><span class="lang-hi">SOP लिखने, LOR समीक्षा, ट्रांसक्रिप्ट तैयार करने और पूरे आवेदन में मदद।</span></p>
-            <div class="text-xs text-accent mt-2 font-medium">📝 SOP template + expert review included</div>
-          </div>
-        </div>
-        <div class="reveal stagger-4 flex items-start gap-5 mb-8 relative">
-          <div class="w-14 h-14 bg-accent text-white rounded-full flex items-center justify-center font-bold text-lg shrink-0 z-10 shadow-lg">4</div>
-          <div class="bg-white rounded-2xl p-5 shadow-sm flex-1 border border-gray-100">
-            <h3 class="font-bold text-navy"><span class="lang-en">Visa Support</span><span class="lang-hi">वीज़ा सहायता</span></h3>
-            <p class="text-gray-500 text-sm mt-1"><span class="lang-en">D-4-1, D-2-2, or D-2-3 visa guidance specific to Indian applicants. Document checklist, embassy prep, and follow-up.</span><span class="lang-hi">भारतीय आवेदकों के लिए विशेष वीज़ा मार्गदर्शन। दस्तावेज़ चेकलिस्ट और दूतावास तैयारी।</span></p>
-            <div class="text-xs text-accent mt-2 font-medium">🛂 India-specific visa checklist provided</div>
-          </div>
-        </div>
-        <div class="reveal flex items-start gap-5 relative">
-          <div class="w-14 h-14 bg-whatsapp text-white rounded-full flex items-center justify-center font-bold text-lg shrink-0 z-10 shadow-lg">5</div>
-          <div class="bg-green-50 rounded-2xl p-5 shadow-sm flex-1 border border-green-200">
-            <h3 class="font-bold text-navy"><span class="lang-en">Arrive in Korea — We're There!</span><span class="lang-hi">कोरिया पहुँचें — हम वहाँ हैं!</span></h3>
-            <p class="text-gray-500 text-sm mt-1"><span class="lang-en">Airport pickup, dorm check-in, bank account, SIM card, campus orientation — <strong>all done in person by our Korea-based team.</strong></span><span class="lang-hi">हवाई अड्डे से लेने, छात्रावास, बैंक, SIM — <strong>सब कोरिया में हमारी टीम द्वारा व्यक्तिगत रूप से।</strong></span></p>
-            <div class="text-xs text-green-600 mt-2 font-medium">📍 In-person support — not a phone call from India</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- University Partners -->
-  <section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-4">
-          <span class="lang-en">Our University Partners</span>
-          <span class="lang-hi">हमारे विश्वविद्यालय साझेदार</span>
-        </h2>
-        <p class="text-gray-600"><span class="lang-en">From QS Top 50 to affordable pathways — we cover every tier</span><span class="lang-hi">QS Top 50 से लेकर किफ़ायती विकल्प तक — हर स्तर शामिल</span></p>
-      </div>
-      <div class="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-6 items-center">
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">SNU</div><div class="text-[10px] text-gray-400 mt-1">QS #38</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Yonsei</div><div class="text-[10px] text-gray-400 mt-1">QS #50</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">KAIST</div><div class="text-[10px] text-gray-400 mt-1">QS #53</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Korea Univ</div><div class="text-[10px] text-gray-400 mt-1">QS #61</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">POSTECH</div><div class="text-[10px] text-gray-400 mt-1">QS #102</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">SKKU</div><div class="text-[10px] text-gray-400 mt-1">QS #126</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Hanyang</div><div class="text-[10px] text-gray-400 mt-1">QS #159</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Sogang</div><div class="text-[10px] text-gray-400 mt-1">Top 300</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Woosong</div><div class="text-[10px] text-gray-400 mt-1">Applied</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Chonnam</div><div class="text-[10px] text-gray-400 mt-1">National</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Jeonbuk</div><div class="text-[10px] text-gray-400 mt-1">National</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Inha</div><div class="text-[10px] text-gray-400 mt-1">Top 500</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Kyung Hee</div><div class="text-[10px] text-gray-400 mt-1">QS #332</div></div>
-        <div class="uni-logo text-center p-4 bg-gray-50 rounded-xl"><div class="font-bold text-navy text-xs">Sejong</div><div class="text-[10px] text-gray-400 mt-1">Top 500</div></div>
-      </div>
-      <div class="text-center mt-8">
-        <a onclick="showPage('universities')" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent-dark cursor-pointer">
-          <span class="lang-en">See All Universities</span><span class="lang-hi">सभी विश्वविद्यालय देखें</span> →
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Cost Calculator -->
-  <section class="py-20 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <div class="reveal text-center mb-10">
-        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-3">
-          <span class="lang-en">What Will Korea Cost You?</span>
-          <span class="lang-hi">कोरिया में आपका कितना खर्च आएगा?</span>
-        </h2>
-        <p class="text-gray-600"><span class="lang-en">Adjust the sliders to see your estimated cost — and how it compares to other countries.</span><span class="lang-hi">स्लाइडर बदलें और अनुमानित खर्च देखें।</span></p>
-      </div>
-      <div class="reveal-scale bg-gray-50 rounded-2xl p-8 border border-gray-200">
-        <div class="grid md:grid-cols-2 gap-8">
-          <div>
-            <label class="block text-sm font-semibold text-navy mb-2"><span class="lang-en">Program Level</span><span class="lang-hi">कार्यक्रम स्तर</span></label>
-            <select id="calcLevel" onchange="updateCalc()" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm mb-6 focus:border-accent focus:ring-1 focus:ring-accent">
-              <option value="ug">Undergraduate (Bachelor's)</option>
-              <option value="ms" selected>Master's</option>
-              <option value="phd">PhD</option>
-              <option value="lang">Korean Language Program</option>
-            </select>
-
-            <label class="block text-sm font-semibold text-navy mb-2"><span class="lang-en">Expected Scholarship</span><span class="lang-hi">अपेक्षित छात्रवृत्ति</span></label>
-            <input type="range" id="calcScholarship" class="calc-slider mb-2" min="0" max="100" step="10" value="30" oninput="updateCalc()">
-            <div class="flex justify-between text-xs text-gray-400 mb-6"><span>0%</span><span id="scholarshipVal" class="font-semibold text-accent">30%</span><span>100%</span></div>
-
-            <label class="block text-sm font-semibold text-navy mb-2"><span class="lang-en">University Tier</span><span class="lang-hi">विश्वविद्यालय स्तर</span></label>
-            <select id="calcTier" onchange="updateCalc()" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent">
-              <option value="top">Top Tier (SNU, Yonsei, KAIST)</option>
-              <option value="mid" selected>Mid Tier (SKKU, Inha, Kyung Hee)</option>
-              <option value="affordable">Affordable (Woosong, Chonnam)</option>
-            </select>
-          </div>
-          <div class="flex flex-col justify-center">
-            <div class="bg-white rounded-xl p-6 border border-accent/20 text-center mb-4">
-              <div class="text-sm text-gray-500 mb-1"><span class="lang-en">Your Estimated Annual Cost in Korea</span><span class="lang-hi">कोरिया में आपका अनुमानित वार्षिक खर्च</span></div>
-              <div id="calcResult" class="text-4xl font-bold text-accent">₹5.6L</div>
-              <div class="text-xs text-gray-400 mt-1"><span class="lang-en">(tuition after scholarship + living)</span><span class="lang-hi">(छात्रवृत्ति के बाद ट्यूशन + रहने का खर्च)</span></div>
-            </div>
-            <div class="grid grid-cols-2 gap-3">
-              <div class="bg-red-50 rounded-lg p-3 text-center"><div class="text-xs text-gray-500">🇺🇸 US</div><div id="calcUS" class="font-bold text-red-600 text-lg">₹35L</div></div>
-              <div class="bg-red-50 rounded-lg p-3 text-center"><div class="text-xs text-gray-500">🇬🇧 UK</div><div id="calcUK" class="font-bold text-red-600 text-lg">₹28L</div></div>
-              <div class="bg-orange-50 rounded-lg p-3 text-center"><div class="text-xs text-gray-500">🇨🇦 Canada</div><div id="calcCA" class="font-bold text-orange-600 text-lg">₹22L</div></div>
-              <div class="bg-green-50 rounded-lg p-3 text-center"><div class="text-xs text-gray-500">🇰🇷 Korea</div><div id="calcKR" class="font-bold text-green-600 text-lg">₹5.6L</div></div>
-            </div>
-            <p class="text-center text-xs text-gray-400 mt-3"><span class="lang-en">You save <strong id="calcSaving" class="text-green-600">₹29.4L/year</strong> compared to the US</span><span class="lang-hi">US की तुलना में <strong id="calcSavingHi" class="text-green-600">₹29.4 लाख/साल</strong> बचत</span></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Cost Comparison -->
-  <section class="py-20 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-4">
-          <span class="lang-en">Korea vs. The World — Cost Comparison</span>
-          <span class="lang-hi">कोरिया बनाम दुनिया — खर्च तुलना</span>
-        </h2>
-      </div>
-      <div class="overflow-x-auto">
-        <table class="w-full text-sm">
-          <thead>
-            <tr class="text-left">
-              <th class="p-4 font-semibold text-gray-500"></th>
-              <th class="p-4 font-bold text-white bg-accent rounded-t-xl text-center">🇰🇷 <span class="lang-en">Korea</span><span class="lang-hi">कोरिया</span></th>
-              <th class="p-4 font-semibold text-gray-500 text-center">🇺🇸 US</th>
-              <th class="p-4 font-semibold text-gray-500 text-center">🇬🇧 UK</th>
-              <th class="p-4 font-semibold text-gray-500 text-center">🇨🇦 Canada</th>
-              <th class="p-4 font-semibold text-gray-500 text-center">🇦🇺 Australia</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="border-b border-gray-200">
-              <td class="p-4 font-medium"><span class="lang-en">Tuition/Year</span><span class="lang-hi">ट्यूशन/साल</span></td>
-              <td class="p-4 text-center font-bold text-accent bg-cyan-50">₹2.5-5.5L</td>
-              <td class="p-4 text-center text-gray-600">₹25-50L</td>
-              <td class="p-4 text-center text-gray-600">₹15-35L</td>
-              <td class="p-4 text-center text-gray-600">₹12-30L</td>
-              <td class="p-4 text-center text-gray-600">₹15-35L</td>
-            </tr>
-            <tr class="border-b border-gray-200">
-              <td class="p-4 font-medium"><span class="lang-en">Living Cost/Year</span><span class="lang-hi">रहने का खर्च/साल</span></td>
-              <td class="p-4 text-center font-bold text-accent bg-cyan-50">₹3.5-5L</td>
-              <td class="p-4 text-center text-gray-600">₹8-15L</td>
-              <td class="p-4 text-center text-gray-600">₹8-12L</td>
-              <td class="p-4 text-center text-gray-600">₹6-10L</td>
-              <td class="p-4 text-center text-gray-600">₹8-12L</td>
-            </tr>
-            <tr class="border-b border-gray-200">
-              <td class="p-4 font-medium"><span class="lang-en">Scholarships</span><span class="lang-hi">छात्रवृत्ति</span></td>
-              <td class="p-4 text-center font-bold text-accent bg-cyan-50"><span class="lang-en">Up to 100%</span><span class="lang-hi">100% तक</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">Rare</span><span class="lang-hi">दुर्लभ</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">Rare</span><span class="lang-hi">दुर्लभ</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">Limited</span><span class="lang-hi">सीमित</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">Limited</span><span class="lang-hi">सीमित</span></td>
-            </tr>
-            <tr>
-              <td class="p-4 font-medium"><span class="lang-en">Post-Study Work Visa</span><span class="lang-hi">पढ़ाई के बाद वर्क वीज़ा</span></td>
-              <td class="p-4 text-center font-bold text-accent bg-cyan-50"><span class="lang-en">3 Years</span><span class="lang-hi">3 साल</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">Lottery</span><span class="lang-hi">लॉटरी</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">2 Years</span><span class="lang-hi">2 साल</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">Tightening</span><span class="lang-hi">कड़ा हो रहा</span></td>
-              <td class="p-4 text-center text-gray-600"><span class="lang-en">Tightening</span><span class="lang-hi">कड़ा हो रहा</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- Student Success Stories Preview -->
-  <section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl sm:text-4xl font-bold text-navy mb-4">
-          <span class="lang-en">Students Who Made It to Korea</span>
-          <span class="lang-hi">कोरिया पहुँचे छात्र</span>
-        </h2>
-      </div>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="card-hover bg-white border border-gray-200 rounded-2xl p-6">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center"><span class="text-accent font-bold">RP</span></div>
-            <div><div class="font-bold text-navy">Rahul Patil</div><div class="text-xs text-gray-500">Mumbai, India</div></div>
-          </div>
-          <div class="bg-green-50 text-green-700 text-xs font-semibold px-3 py-1 rounded-full inline-block mb-3">50% Scholarship</div>
-          <p class="text-gray-600 text-sm mb-2"><strong>Yonsei University</strong> — Master's in Computer Science</p>
-          <p class="text-gray-500 text-sm italic">"Korea Connect made everything seamless. From shortlisting universities to visa — they handled it all. I couldn't believe I got 50% scholarship at Yonsei!"</p>
-        </div>
-        <div class="card-hover bg-white border border-gray-200 rounded-2xl p-6">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-12 h-12 bg-amber-500/10 rounded-full flex items-center justify-center"><span class="text-amber-600 font-bold">AS</span></div>
-            <div><div class="font-bold text-navy">Ananya Sharma</div><div class="text-xs text-gray-500">Delhi, India</div></div>
-          </div>
-          <div class="bg-green-50 text-green-700 text-xs font-semibold px-3 py-1 rounded-full inline-block mb-3">GKS — Fully Funded</div>
-          <p class="text-gray-600 text-sm mb-2"><strong>Korea University</strong> — Master's in International Studies</p>
-          <p class="text-gray-500 text-sm italic">"I was a K-drama fan and dreamed of living in Korea. KC helped me get the GKS scholarship — full tuition, stipend, airfare. My parents couldn't believe it!"</p>
-        </div>
-        <div class="card-hover bg-white border border-gray-200 rounded-2xl p-6">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-12 h-12 bg-purple-500/10 rounded-full flex items-center justify-center"><span class="text-purple-600 font-bold">FA</span></div>
-            <div><div class="font-bold text-navy">Faizan Ahmed</div><div class="text-xs text-gray-500">Lucknow, India</div></div>
-          </div>
-          <div class="bg-green-50 text-green-700 text-xs font-semibold px-3 py-1 rounded-full inline-block mb-3">30% Scholarship</div>
-          <p class="text-gray-600 text-sm mb-2"><strong>Woosong University</strong> — Bachelor's in Business</p>
-          <p class="text-gray-500 text-sm italic">"My family wanted halal food options and safety assurance. KC connected us with Muslim students already in Korea — that conversation changed everything. Alhamdulillah, best decision."</p>
-        </div>
-      </div>
-      <div class="text-center mt-8">
-        <a onclick="showPage('stories')" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent-dark cursor-pointer">
-          <span class="lang-en">Read More Stories</span><span class="lang-hi">और कहानियाँ पढ़ें</span> →
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- For Parents -->
-  <section class="py-20 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-12">
-          <div class="inline-flex items-center gap-2 bg-white/10 rounded-full px-4 py-1.5 mb-4">
-            <span class="text-sm text-white/80"><span class="lang-en">For Parents</span><span class="lang-hi">अभिभावकों के लिए</span></span>
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-bold mb-4">
-            <span class="lang-en">Your Child Will Never Be Alone in Korea</span>
-            <span class="lang-hi">आपका बच्चा कोरिया में कभी अकेला नहीं होगा</span>
-          </h2>
-          <p class="text-white/70 max-w-2xl mx-auto">
-            <span class="lang-en">Our entire team lives in South Korea as permanent residents. We don't just send your child and disappear — we're physically there, every step of the way.</span>
-            <span class="lang-hi">हमारी पूरी टीम दक्षिण कोरिया में स्थायी निवासी के रूप में रहती है। हम आपके बच्चे को भेजकर गायब नहीं होते — हम हर कदम पर वहीं मौजूद हैं।</span>
-          </p>
-        </div>
-        <!-- Lead with the biggest differentiator -->
-        <div class="bg-gold/20 border border-gold/30 rounded-xl p-6 mb-6">
-          <div class="flex items-start gap-4">
-            <div class="text-3xl">📍</div>
-            <div>
-              <h3 class="font-bold text-lg mb-2"><span class="lang-en">Our Team Lives in Korea — Permanently</span><span class="lang-hi">हमारी टीम कोरिया में रहती है — स्थायी रूप से</span></h3>
-              <p class="text-white/80 text-sm"><span class="lang-en">Unlike most consultancies that operate from India with no local presence, <strong>our core team are permanent residents of South Korea.</strong> We personally visit universities, know the immigration offices, and are a phone call away if your child needs anything — day or night. When your child lands at Incheon Airport, we're there to receive them.</span><span class="lang-hi">अधिकांश कंसल्टेंसियों के विपरीत जो भारत से बिना स्थानीय उपस्थिति के काम करती हैं, <strong>हमारी मुख्य टीम दक्षिण कोरिया की स्थायी निवासी है।</strong> हम व्यक्तिगत रूप से विश्वविद्यालयों में जाते हैं। जब आपका बच्चा इंचियोन हवाई अड्डे पर उतरता है, हम वहाँ होते हैं।</span></p>
-            </div>
-          </div>
-        </div>
-        <div class="grid md:grid-cols-2 gap-6">
-          <div class="bg-white/5 border border-white/10 rounded-xl p-6">
-            <div class="text-2xl mb-3">🛡️</div>
-            <h3 class="font-bold text-lg mb-2"><span class="lang-en">One of the Safest Countries</span><span class="lang-hi">सबसे सुरक्षित देशों में से एक</span></h3>
-            <p class="text-white/70 text-sm"><span class="lang-en">Global Peace Index Top 40. Crime rates lower than most Indian metros. CCTV everywhere, public transport till midnight. Many female students report feeling safer in Seoul than in Delhi or Mumbai.</span><span class="lang-hi">वैश्विक शांति सूचकांक Top 40। अपराध दर अधिकांश भारतीय शहरों से कम। हर जगह CCTV, आधी रात तक सार्वजनिक परिवहन।</span></p>
-          </div>
-          <div class="bg-white/5 border border-white/10 rounded-xl p-6">
-            <div class="text-2xl mb-3">💰</div>
-            <h3 class="font-bold text-lg mb-2"><span class="lang-en">1/5th the Cost of US/UK</span><span class="lang-hi">US/UK की 1/5 लागत</span></h3>
-            <p class="text-white/70 text-sm"><span class="lang-en">₹6-10L/year total vs ₹25-50L in US/UK. With GKS scholarship, it's completely free — tuition, flight, ₹85K/month stipend. Even without GKS, 30-70% tuition scholarships are common.</span><span class="lang-hi">कुल ₹6-10 लाख/साल बनाम US/UK में ₹25-50 लाख। GKS छात्रवृत्ति से पूरी तरह मुफ्त।</span></p>
-          </div>
-          <div class="bg-white/5 border border-white/10 rounded-xl p-6">
-            <div class="text-2xl mb-3">🍛</div>
-            <h3 class="font-bold text-lg mb-2"><span class="lang-en">Food for Every Diet & Faith</span><span class="lang-hi">हर आहार और आस्था के लिए खाना</span></h3>
-            <p class="text-white/70 text-sm"><span class="lang-en">Indian restaurants in all major cities. <strong>Vegetarian, Jain-friendly, and halal options</strong> available. Mosques in Seoul and Busan. Indian grocery stores for spices and staples. Dorms have kitchens — students cook dal-chawal, sambar, biryani at home.</span><span class="lang-hi">सभी बड़े शहरों में भारतीय रेस्तरां। <strong>शाकाहारी, जैन और हलाल विकल्प</strong>। सियोल और बुसान में मस्जिदें। छात्रावास में रसोई।</span></p>
-          </div>
-          <div class="bg-white/5 border border-white/10 rounded-xl p-6">
-            <div class="text-2xl mb-3">🎓</div>
-            <h3 class="font-bold text-lg mb-2"><span class="lang-en">Degrees Recognized in India & Worldwide</span><span class="lang-hi">भारत और विश्वभर में मान्य डिग्री</span></h3>
-            <p class="text-white/70 text-sm"><span class="lang-en">5 Korean universities rank higher than most IITs in QS rankings. Recognized by AIU (Association of Indian Universities). Graduates work at Samsung, Google, Hyundai, TCS, Infosys, and Reliance.</span><span class="lang-hi">QS रैंकिंग में 5 कोरियाई विश्वविद्यालय अधिकांश IITs से ऊपर। AIU द्वारा मान्यता प्राप्त। स्नातक Samsung, Google, Hyundai, TCS में काम करते हैं।</span></p>
-          </div>
-        </div>
-        <!-- Parent Video Testimonial -->
-        <div class="mt-8 bg-white/5 border border-white/10 rounded-2xl p-6">
-          <div class="flex flex-col sm:flex-row items-center gap-6">
-            <div class="w-full sm:w-72 shrink-0 aspect-video rounded-xl overflow-hidden relative cursor-pointer group" onclick="this.innerHTML='<iframe class=\'w-full h-full absolute inset-0\' src=\'https://www.youtube.com/embed/placeholder-parent\' allowfullscreen></iframe>'">
-              <div class="absolute inset-0 bg-gradient-to-br from-navy/60 to-accent/40 flex items-center justify-center z-10">
-                <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center play-pulse group-hover:bg-white/30 transition"><svg class="w-7 h-7 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-              </div>
-              <div class="w-full h-full bg-navy-light"></div>
-            </div>
-            <div>
-              <div class="text-xs text-gold font-semibold mb-2">👨‍👩‍👦 PARENT TESTIMONIAL</div>
-              <p class="text-white/80 italic text-sm mb-3"><span class="lang-en">"When Rahul said 'Korea', we didn't understand. We only knew US and UK. But Korea Connect arranged a video call — they showed us the campus, the dorm, the city. They're in Korea themselves. That gave us peace of mind. Now Rahul is at Yonsei with a scholarship. Best decision."</span><span class="lang-hi">"जब राहुल ने 'कोरिया' कहा, हमें समझ नहीं आया। लेकिन Korea Connect ने वीडियो कॉल कराया — कैंपस, छात्रावास, शहर दिखाया। वो खुद कोरिया में हैं। उससे हमें तसल्ली मिली।"</span></p>
-              <p class="text-white/50 text-sm">— <span class="lang-en">Mr. Suresh Patil, Father of Rahul (Yonsei University)</span><span class="lang-hi">श्री सुरेश पाटिल, राहुल के पिता (योनसे विश्वविद्यालय)</span></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Free Guide Lead Magnet -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="bg-gradient-to-br from-navy to-navy-light rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8">
-        <div class="flex-1">
-          <div class="inline-flex items-center gap-2 bg-gold/20 text-gold text-sm font-semibold px-3 py-1 rounded-full mb-4">FREE DOWNLOAD</div>
-          <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">
-            <span class="lang-en">The Complete Guide to Studying in South Korea (2026)</span>
-            <span class="lang-hi">दक्षिण कोरिया में पढ़ाई की पूरी गाइड (2026)</span>
-          </h2>
-          <p class="text-white/70 mb-4">
-            <span class="lang-en">40-page PDF covering everything: universities, scholarships (including GKS step-by-step), visa process, costs, student life, and career pathways. Written specifically for Indian students.</span>
-            <span class="lang-hi">40 पेज की PDF — विश्वविद्यालय, छात्रवृत्ति (GKS सहित), वीज़ा, खर्च, छात्र जीवन। विशेष रूप से भारतीय छात्रों के लिए।</span>
-          </p>
-          <ul class="text-sm text-white/60 space-y-1 mb-6">
-            <li>✓ University comparison chart (all 15+ partners)</li>
-            <li>✓ GKS application checklist & timeline</li>
-            <li>✓ SOP writing template with examples</li>
-            <li>✓ Cost calculator worksheet</li>
-            <li>✓ Visa documents checklist</li>
-          </ul>
-        </div>
-        <div class="w-full md:w-80 shrink-0">
-          <div class="bg-white rounded-xl p-6">
-            <h3 class="font-bold text-navy text-center mb-4"><span class="lang-en">Get Your Free Copy</span><span class="lang-hi">मुफ्त कॉपी पाएं</span></h3>
-            <form onsubmit="event.preventDefault(); this.innerHTML='<div class=\'text-center py-4\'><div class=\'text-3xl mb-2\'>📥</div><p class=\'font-semibold text-navy\'>Check your email!</p><p class=\'text-sm text-gray-500\'>Guide sent to your inbox.</p></div>'">
-              <input type="text" required placeholder="Your name" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm mb-3 focus:border-accent focus:ring-1 focus:ring-accent">
-              <input type="email" required placeholder="Your email" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm mb-3 focus:border-accent focus:ring-1 focus:ring-accent">
-              <input type="tel" placeholder="WhatsApp number" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-sm mb-3 focus:border-accent focus:ring-1 focus:ring-accent">
-              <button type="submit" class="w-full bg-accent hover:bg-accent-dark text-white font-semibold py-3 rounded-lg transition text-sm">
-                <span class="lang-en">Download Free Guide →</span><span class="lang-hi">मुफ्त गाइड डाउनलोड करें →</span>
-              </button>
-              <p class="text-xs text-gray-400 text-center mt-2">No spam. Unsubscribe anytime.</p>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA Banner -->
-  <section class="py-16 bg-gradient-to-r from-accent to-accent-dark text-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-      <h2 class="text-3xl sm:text-4xl font-bold mb-4">
-        <span class="lang-en">Ready to Start Your Korea Journey?</span>
-        <span class="lang-hi">कोरिया की यात्रा शुरू करने के लिए तैयार?</span>
-      </h2>
-      <p class="text-white/80 mb-8 text-lg">
-        <span class="lang-en">Book a free counselling session. No fees, no obligations — just honest guidance.</span>
-        <span class="lang-hi">मुफ्त परामर्श बुक करें। कोई शुल्क नहीं, कोई बाध्यता नहीं।</span>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">🇰🇷 Korea Starter Guide · For International Students</div>
+      <h1>First 7 Days in Korea: Your Simple Survival Checklist</h1>
+      <p class="subtitle">
+        Feeling overwhelmed? You’re not alone. This page shows the <strong>3 essential things</strong> that unlock everything
+        (phone, bank, part-time work), plus what to do in the first <strong>24 hours / 7 days / 30 days</strong>.
       </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a onclick="showPage('contact')" class="inline-flex items-center justify-center gap-2 bg-white text-accent font-semibold px-8 py-4 rounded-xl text-lg hover:bg-gray-100 transition cursor-pointer">
-          <span class="lang-en">Book Free Counselling</span><span class="lang-hi">मुफ्त परामर्श बुक करें</span>
-        </a>
-        <a href="https://wa.me/821040721415?text=Hi%2C%20I%27m%20interested%20in%20studying%20in%20South%20Korea" target="_blank" class="inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-green-600 text-white font-semibold px-8 py-4 rounded-xl text-lg transition">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          <span class="lang-en">Chat on WhatsApp</span><span class="lang-hi">WhatsApp पर चैट करें</span>
-        </a>
-      </div>
-    </div>
-  </section>
-</div>
 
-<!-- ========== PAGE 2: WHY KOREA ========== -->
-<div id="page-why-korea" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">Why South Korea Is the Smartest Study Abroad Choice</span><span class="lang-hi">दक्षिण कोरिया क्यों सबसे समझदार विकल्प है</span></h1>
-      <p class="text-white/70 text-lg max-w-3xl"><span class="lang-en">Better value than the US, UK, Canada, or Australia. Here's the data.</span><span class="lang-hi">US, UK, कनाडा या ऑस्ट्रेलिया से बेहतर। यहाँ डेटा देखिए।</span></p>
-    </div>
-  </section>
-
-  <!-- Affordability -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-8"><span class="lang-en">💰 Unmatched Affordability</span><span class="lang-hi">💰 बेजोड़ किफ़ायत</span></h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-cyan-50 border border-cyan-200 rounded-2xl p-6 text-center">
-          <div class="text-4xl font-bold text-accent mb-2">₹2.5-5.5L</div>
-          <div class="text-gray-600"><span class="lang-en">Tuition per year</span><span class="lang-hi">ट्यूशन प्रति वर्ष</span></div>
-        </div>
-        <div class="bg-cyan-50 border border-cyan-200 rounded-2xl p-6 text-center">
-          <div class="text-4xl font-bold text-accent mb-2">₹3.5-5L</div>
-          <div class="text-gray-600"><span class="lang-en">Living cost per year</span><span class="lang-hi">रहने का खर्च प्रति वर्ष</span></div>
-        </div>
-        <div class="bg-green-50 border border-green-200 rounded-2xl p-6 text-center">
-          <div class="text-4xl font-bold text-green-600 mb-2">₹6-10.5L</div>
-          <div class="text-gray-600"><span class="lang-en">Total annual cost</span><span class="lang-hi">कुल वार्षिक खर्च</span></div>
-        </div>
-      </div>
-      <p class="mt-6 text-gray-600 text-center"><span class="lang-en">Compare: US costs ₹30-60L/year, UK ₹25-45L/year, Canada ₹20-40L/year</span><span class="lang-hi">तुलना करें: US ₹30-60 लाख/साल, UK ₹25-45 लाख/साल</span></p>
-    </div>
-  </section>
-
-  <!-- Rankings -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-8"><span class="lang-en">🏆 World-Class Universities</span><span class="lang-hi">🏆 विश्वस्तरीय विश्वविद्यालय</span></h2>
-      <div class="grid md:grid-cols-5 gap-4">
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm"><div class="text-2xl font-bold text-navy">#38</div><div class="font-semibold mt-1">SNU</div><div class="text-xs text-gray-500">Seoul National University</div></div>
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm"><div class="text-2xl font-bold text-navy">#50</div><div class="font-semibold mt-1">Yonsei</div><div class="text-xs text-gray-500">Yonsei University</div></div>
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm"><div class="text-2xl font-bold text-navy">#53</div><div class="font-semibold mt-1">KAIST</div><div class="text-xs text-gray-500">Korea Advanced Institute</div></div>
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm"><div class="text-2xl font-bold text-navy">#61</div><div class="font-semibold mt-1">Korea Univ</div><div class="text-xs text-gray-500">Korea University</div></div>
-        <div class="bg-white rounded-xl p-6 text-center shadow-sm"><div class="text-2xl font-bold text-navy">#102</div><div class="font-semibold mt-1">POSTECH</div><div class="text-xs text-gray-500">Pohang Univ of S&T</div></div>
-      </div>
-      <p class="text-sm text-gray-500 text-center mt-4">QS World University Rankings 2026</p>
-    </div>
-  </section>
-
-  <!-- Career -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-8"><span class="lang-en">🚀 Career Opportunities After Graduation</span><span class="lang-hi">🚀 ग्रेजुएशन के बाद करियर अवसर</span></h2>
-      <div class="grid md:grid-cols-2 gap-8">
-        <div>
-          <h3 class="font-bold text-lg mb-4"><span class="lang-en">Work at Global Giants</span><span class="lang-hi">वैश्विक कंपनियों में काम करें</span></h3>
-          <div class="grid grid-cols-2 gap-3">
-            <div class="bg-gray-50 rounded-lg p-4 text-center font-semibold text-navy">Samsung</div>
-            <div class="bg-gray-50 rounded-lg p-4 text-center font-semibold text-navy">Hyundai</div>
-            <div class="bg-gray-50 rounded-lg p-4 text-center font-semibold text-navy">LG</div>
-            <div class="bg-gray-50 rounded-lg p-4 text-center font-semibold text-navy">SK Hynix</div>
-          </div>
-        </div>
-        <div>
-          <h3 class="font-bold text-lg mb-4"><span class="lang-en">D-10 Job Seeking Visa</span><span class="lang-hi">D-10 जॉब सीकिंग वीज़ा</span></h3>
-          <ul class="space-y-3">
-            <li class="flex items-start gap-2"><span class="text-green-500 mt-1">✓</span><span><span class="lang-en">Stay up to 3 years after graduation to find a job</span><span class="lang-hi">नौकरी खोजने के लिए ग्रेजुएशन के बाद 3 साल तक रहें</span></span></li>
-            <li class="flex items-start gap-2"><span class="text-green-500 mt-1">✓</span><span><span class="lang-en">Recently extended from 6 months — Korea wants you to stay</span><span class="lang-hi">हाल ही में 6 महीने से बढ़ाया गया</span></span></li>
-            <li class="flex items-start gap-2"><span class="text-green-500 mt-1">✓</span><span><span class="lang-en">Growing startup ecosystem in Seoul & Pangyo Techno Valley</span><span class="lang-hi">सियोल और पांग्यो में बढ़ता स्टार्टअप ईकोसिस्टम</span></span></li>
-            <li class="flex items-start gap-2"><span class="text-green-500 mt-1">✓</span><span><span class="lang-en">High demand for STEM, AI, and bilingual professionals</span><span class="lang-hi">STEM, AI और द्विभाषी पेशेवरों की उच्च मांग</span></span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Safety -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-8"><span class="lang-en">🛡️ Safety & Quality of Life</span><span class="lang-hi">🛡️ सुरक्षा और जीवन गुणवत्ता</span></h2>
-      <div class="grid md:grid-cols-4 gap-6">
-        <div class="text-center"><div class="text-3xl font-bold text-accent">Top 40</div><div class="text-sm text-gray-600 mt-1"><span class="lang-en">Global Peace Index</span><span class="lang-hi">वैश्विक शांति सूचकांक</span></div></div>
-        <div class="text-center"><div class="text-3xl font-bold text-accent">#1</div><div class="text-sm text-gray-600 mt-1"><span class="lang-en">Internet Speed Worldwide</span><span class="lang-hi">दुनिया में सबसे तेज़ इंटरनेट</span></div></div>
-        <div class="text-center"><div class="text-3xl font-bold text-accent">Top 10</div><div class="text-sm text-gray-600 mt-1"><span class="lang-en">Most Innovative Nation</span><span class="lang-hi">सबसे नवीन देश</span></div></div>
-        <div class="text-center"><div class="text-3xl font-bold text-accent">300K+</div><div class="text-sm text-gray-600 mt-1"><span class="lang-en">International Students (2025)</span><span class="lang-hi">अंतर्राष्ट्रीय छात्र (2025)</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- K-Culture -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-4"><span class="lang-en">🎵 From K-Drama Fan to Korea Student</span><span class="lang-hi">🎵 K-Drama प्रशंसक से कोरिया छात्र तक</span></h2>
-      <p class="text-gray-600 max-w-3xl mb-8"><span class="lang-en">If K-pop or K-drama sparked your interest in Korea — that's perfectly valid. Many of our students started the same way. Now they're studying at top Korean universities, living the culture they love, and building global careers. Your passion can become your pathway.</span><span class="lang-hi">अगर K-pop या K-drama ने कोरिया में आपकी रुचि जगाई — तो यह बिल्कुल सही है। हमारे कई छात्रों की शुरुआत भी ऐसे ही हुई।</span></p>
-      <a onclick="showPage('contact')" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold px-6 py-3 rounded-xl transition cursor-pointer">
-        <span class="lang-en">Start Your Korea Journey</span><span class="lang-hi">अपनी कोरिया यात्रा शुरू करें</span> →
-      </a>
-    </div>
-  </section>
-
-  <!-- Korea vs Alternatives -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-8 text-center"><span class="lang-en">🔄 Korea vs. Other Destinations</span><span class="lang-hi">🔄 कोरिया बनाम अन्य देश</span></h2>
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="bg-white rounded-xl p-5 border border-gray-200">
-          <h3 class="font-bold text-navy mb-3">🇰🇷 Korea vs 🇺🇸 USA</h3>
-          <ul class="text-sm text-gray-600 space-y-2">
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> 80% lower tuition</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> No H-1B lottery uncertainty</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> GKS fully funds your degree</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> 3-year work visa guaranteed</li>
-            <li class="flex items-start gap-2"><span class="text-red-400">✗</span> Smaller Indian community</li>
-          </ul>
-        </div>
-        <div class="bg-white rounded-xl p-5 border border-gray-200">
-          <h3 class="font-bold text-navy mb-3">🇰🇷 Korea vs 🇨🇦 Canada</h3>
-          <ul class="text-sm text-gray-600 space-y-2">
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> 60% lower total cost</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> Canada tightening visa 41%</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> Better scholarship coverage</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> Korea actively recruiting Indians</li>
-            <li class="flex items-start gap-2"><span class="text-red-400">✗</span> Less English in daily life</li>
-          </ul>
-        </div>
-        <div class="bg-white rounded-xl p-5 border border-gray-200">
-          <h3 class="font-bold text-navy mb-3">🇰🇷 Korea vs 🇩🇪 Germany</h3>
-          <ul class="text-sm text-gray-600 space-y-2">
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> More English-taught programs</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> Stronger tech industry (Samsung, LG)</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> Higher monthly GKS stipend</li>
-            <li class="flex items-start gap-2"><span class="text-red-400">≈</span> Similar tuition costs</li>
-            <li class="flex items-start gap-2"><span class="text-red-400">✗</span> Germany has blocked accounts</li>
-          </ul>
-        </div>
-        <div class="bg-white rounded-xl p-5 border border-gray-200">
-          <h3 class="font-bold text-navy mb-3">🇰🇷 Korea vs 🇯🇵 Japan</h3>
-          <ul class="text-sm text-gray-600 space-y-2">
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> Better QS-ranked universities</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> GKS > MEXT in coverage</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> 3-year vs 1-year work visa</li>
-            <li class="flex items-start gap-2"><span class="text-green-500">✓</span> Faster internet, more tech jobs</li>
-            <li class="flex items-start gap-2"><span class="text-red-400">≈</span> Both have language barrier</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Student Life in Korea -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-8 text-center"><span class="lang-en">🏙️ Student Life in Korea</span><span class="lang-hi">🏙️ कोरिया में छात्र जीवन</span></h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="rounded-2xl overflow-hidden border border-gray-200">
-          <div class="h-40 bg-gradient-to-br from-cyan-100 to-blue-100 flex items-center justify-center text-4xl">🏫</div>
-          <div class="p-5">
-            <h3 class="font-bold text-navy mb-2"><span class="lang-en">Campus Life</span><span class="lang-hi">कैंपस जीवन</span></h3>
-            <p class="text-sm text-gray-600"><span class="lang-en">Modern dormitories (₹8-15K/month), campus cafeterias, 24/7 libraries, sports facilities, student clubs, and cultural festivals. Most campuses have free WiFi everywhere.</span><span class="lang-hi">आधुनिक छात्रावास (₹8-15K/माह), कैंटीन, 24/7 पुस्तकालय, खेल सुविधाएं।</span></p>
-          </div>
-        </div>
-        <div class="rounded-2xl overflow-hidden border border-gray-200">
-          <div class="h-40 bg-gradient-to-br from-orange-100 to-amber-100 flex items-center justify-center text-4xl">🍛</div>
-          <div class="p-5">
-            <h3 class="font-bold text-navy mb-2"><span class="lang-en">Food & Daily Life</span><span class="lang-hi">खाना और दैनिक जीवन</span></h3>
-            <p class="text-sm text-gray-600"><span class="lang-en">Indian restaurants in Seoul, Busan & Daejeon. Indian grocery stores available. Campus meals from ₹200-300. Most students cook at home — dorm kitchens available. Halal and vegetarian options growing.</span><span class="lang-hi">सियोल, बुसान में भारतीय रेस्तरां। कैंपस खाना ₹200-300। छात्रावास में रसोई उपलब्ध।</span></p>
-          </div>
-        </div>
-        <div class="rounded-2xl overflow-hidden border border-gray-200">
-          <div class="h-40 bg-gradient-to-br from-green-100 to-emerald-100 flex items-center justify-center text-4xl">🚇</div>
-          <div class="p-5">
-            <h3 class="font-bold text-navy mb-2"><span class="lang-en">Transport & Connectivity</span><span class="lang-hi">परिवहन और कनेक्टिविटी</span></h3>
-            <p class="text-sm text-gray-600"><span class="lang-en">World-class metro system (₹80-150 per ride). KTX bullet trains. Cheapest 5G in the world. T-money card works everywhere — bus, metro, taxis, convenience stores.</span><span class="lang-hi">विश्वस्तरीय मेट्रो (₹80-150 प्रति राइड)। KTX बुलेट ट्रेन। दुनिया का सबसे सस्ता 5G।</span></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Study Korea 300K -->
-  <section class="py-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
-      <h2 class="text-3xl font-bold mb-4"><span class="lang-en">Korea Government Wants International Students</span><span class="lang-hi">कोरिया सरकार अंतर्राष्ट्रीय छात्रों को चाहती है</span></h2>
-      <p class="text-white/70 max-w-2xl mx-auto mb-6"><span class="lang-en">The "Study Korea 300K" initiative hit its target of 300,000 international students in 2025 — two years early. Korea is actively expanding university capacity and scholarships for Indian students.</span><span class="lang-hi">"Study Korea 300K" पहल ने 2025 में 3 लाख अंतर्राष्ट्रीय छात्रों का लक्ष्य हासिल किया — दो साल पहले।</span></p>
-      <div class="inline-flex items-center gap-4 bg-white/10 rounded-xl px-6 py-4">
-        <div class="text-center"><div class="text-2xl font-bold text-gold">1,584</div><div class="text-xs text-white/60"><span class="lang-en">Indian Students in Korea (2024)</span><span class="lang-hi">कोरिया में भारतीय छात्र (2024)</span></div></div>
-        <div class="text-white/30">→</div>
-        <div class="text-center"><div class="text-2xl font-bold text-green-400"><span class="lang-en">Growing Fast</span><span class="lang-hi">तेज़ी से बढ़ रहा</span></div><div class="text-xs text-white/60"><span class="lang-en">Doubled since 2020</span><span class="lang-hi">2020 से दोगुना</span></div></div>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ========== PAGE 3: UNIVERSITIES ========== -->
-<div id="page-universities" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">15+ Partner Universities</span><span class="lang-hi">15+ साझेदार विश्वविद्यालय</span></h1>
-      <p class="text-white/70 text-lg"><span class="lang-en">From elite research universities to affordable pathway programs — we match you with the right fit.</span><span class="lang-hi">उच्च शोध विश्वविद्यालयों से लेकर किफ़ायती कार्यक्रमों तक — हम आपके लिए सही विकल्प खोजते हैं।</span></p>
-    </div>
-  </section>
-
-  <!-- Filter Tabs -->
-  <section class="py-8 bg-white border-b">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="flex gap-3 overflow-x-auto">
-        <button onclick="filterUni('all')" class="tab-btn active px-5 py-2 rounded-full text-sm font-medium border border-gray-300 whitespace-nowrap">All Universities</button>
-        <button onclick="filterUni('top')" class="tab-btn px-5 py-2 rounded-full text-sm font-medium border border-gray-300 whitespace-nowrap">Top Tier (QS Top 150)</button>
-        <button onclick="filterUni('mid')" class="tab-btn px-5 py-2 rounded-full text-sm font-medium border border-gray-300 whitespace-nowrap">Mid Tier</button>
-        <button onclick="filterUni('lang')" class="tab-btn px-5 py-2 rounded-full text-sm font-medium border border-gray-300 whitespace-nowrap">Language Programs</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- University Cards -->
-  <section class="py-12 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="uniGrid">
-        <!-- Top Tier -->
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="top">
-          <div class="bg-gradient-to-r from-navy to-navy-light p-4"><div class="text-white font-bold text-lg">Seoul National University</div><div class="text-white/60 text-sm">QS #38 · Seoul</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full">STEM</span><span class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full">Business</span><span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Humanities</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> ₹2.5-5L/year</p><p><strong>Scholarships:</strong> 30-100%</p><p><strong>English Programs:</strong> 150+</p><p><strong>Programs:</strong> D-2-2 (UG), D-2-3 (PG)</p>
-            </div>
-          </div>
-        </div>
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="top">
-          <div class="bg-gradient-to-r from-navy to-navy-light p-4"><div class="text-white font-bold text-lg">Yonsei University</div><div class="text-white/60 text-sm">QS #50 · Seoul</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full">Engineering</span><span class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full">Medicine</span><span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Business</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> ₹3-5.5L/year</p><p><strong>Scholarships:</strong> 30-70%</p><p><strong>English Programs:</strong> 100+</p><p><strong>Programs:</strong> D-2-2, D-2-3</p>
-            </div>
-          </div>
-        </div>
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="top">
-          <div class="bg-gradient-to-r from-navy to-navy-light p-4"><div class="text-white font-bold text-lg">KAIST</div><div class="text-white/60 text-sm">QS #53 · Daejeon</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full">STEM</span><span class="text-xs bg-orange-100 text-orange-700 px-2 py-1 rounded-full">AI/CS</span><span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Research</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> Fully funded for most</p><p><strong>Scholarships:</strong> 50-100%</p><p><strong>English Programs:</strong> All graduate programs</p><p><strong>Programs:</strong> D-2-3 (PG/PhD)</p>
-            </div>
-          </div>
-        </div>
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="top">
-          <div class="bg-gradient-to-r from-navy to-navy-light p-4"><div class="text-white font-bold text-lg">Korea University</div><div class="text-white/60 text-sm">QS #61 · Seoul</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full">Law</span><span class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full">Business</span><span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Engineering</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> ₹3-5L/year</p><p><strong>Scholarships:</strong> 30-100%</p><p><strong>English Programs:</strong> 80+</p><p><strong>Programs:</strong> D-2-2, D-2-3</p>
-            </div>
-          </div>
-        </div>
-        <!-- Mid Tier -->
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="mid">
-          <div class="bg-gradient-to-r from-accent to-accent-dark p-4"><div class="text-white font-bold text-lg">Woosong University</div><div class="text-white/60 text-sm">Applied · Daejeon</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full">Hospitality</span><span class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full">Business</span><span class="text-xs bg-orange-100 text-orange-700 px-2 py-1 rounded-full">IT</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> ₹2-3.5L/year</p><p><strong>Scholarships:</strong> 20-50%</p><p><strong>English Programs:</strong> Most UG programs</p><p><strong>Programs:</strong> D-2-2 (UG)</p>
-            </div>
-          </div>
-        </div>
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="mid">
-          <div class="bg-gradient-to-r from-accent to-accent-dark p-4"><div class="text-white font-bold text-lg">Chonnam National University</div><div class="text-white/60 text-sm">National · Gwangju</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full">Engineering</span><span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Agriculture</span><span class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full">Sciences</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> ₹1.5-3L/year</p><p><strong>Scholarships:</strong> 30-70%</p><p><strong>English Programs:</strong> Graduate level</p><p><strong>Programs:</strong> D-2-2, D-2-3</p>
-            </div>
-          </div>
-        </div>
-        <!-- Language -->
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="lang mid">
-          <div class="bg-gradient-to-r from-amber-500 to-amber-600 p-4"><div class="text-white font-bold text-lg">Kyung Hee University</div><div class="text-white/60 text-sm">QS #332 · Seoul</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-amber-100 text-amber-700 px-2 py-1 rounded-full">Korean Language</span><span class="text-xs bg-blue-100 text-blue-700 px-2 py-1 rounded-full">Hospitality</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> ₹1.5-3L/year</p><p><strong>Scholarships:</strong> 20-50%</p><p><strong>Language Program:</strong> Top-rated Korean language institute</p><p><strong>Programs:</strong> D-4-1, D-2-2, D-2-3</p>
-            </div>
-          </div>
-        </div>
-        <div class="uni-card bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden card-hover" data-tier="lang mid">
-          <div class="bg-gradient-to-r from-amber-500 to-amber-600 p-4"><div class="text-white font-bold text-lg">Sogang University</div><div class="text-white/60 text-sm">Top 300 · Seoul</div></div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-amber-100 text-amber-700 px-2 py-1 rounded-full">Korean Language</span><span class="text-xs bg-purple-100 text-purple-700 px-2 py-1 rounded-full">Business</span></div>
-            <div class="text-sm text-gray-600 space-y-1">
-              <p><strong>Tuition:</strong> ₹2.5-4L/year</p><p><strong>Scholarships:</strong> 30-60%</p><p><strong>Language Program:</strong> Renowned conversational Korean program</p><p><strong>Programs:</strong> D-4-1, D-2-2, D-2-3</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- English Programs Note -->
-  <section class="py-12 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <div class="bg-blue-50 border border-blue-200 rounded-2xl p-8">
-        <h3 class="text-xl font-bold text-navy mb-3"><span class="lang-en">🗣️ "Do I need to know Korean?"</span><span class="lang-hi">🗣️ "क्या मुझे कोरियाई भाषा आनी चाहिए?"</span></h3>
-        <p class="text-gray-700"><span class="lang-en"><strong>No.</strong> Most graduate programs (Master's & PhD) are fully taught in English. For undergraduate, many universities offer English-track programs. We'll help you find programs that match your language proficiency. You can also take Korean language courses (D-4-1 visa) before starting your degree.</span><span class="lang-hi"><strong>नहीं।</strong> अधिकांश स्नातकोत्तर कार्यक्रम पूरी तरह अंग्रेज़ी में पढ़ाए जाते हैं। हम आपकी भाषा दक्षता के अनुसार कार्यक्रम खोजने में मदद करेंगे।</span></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="py-12 bg-accent text-white text-center">
-    <div class="max-w-4xl mx-auto px-4"><h2 class="text-2xl font-bold mb-4"><span class="lang-en">Not sure which university is right for you?</span><span class="lang-hi">कौन सा विश्वविद्यालय सही है, पक्का नहीं?</span></h2><a onclick="showPage('contact')" class="inline-flex items-center gap-2 bg-white text-accent font-semibold px-6 py-3 rounded-xl hover:bg-gray-100 transition cursor-pointer"><span class="lang-en">Get Personalized Recommendations</span><span class="lang-hi">व्यक्तिगत सिफारिश पाएं</span></a></div>
-  </section>
-</div>
-
-<!-- ========== PAGE 4: SCHOLARSHIPS ========== -->
-<div id="page-scholarships" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">Scholarships for Indian Students</span><span class="lang-hi">भारतीय छात्रों के लिए छात्रवृत्ति</span></h1>
-      <p class="text-white/70 text-lg"><span class="lang-en">Study in Korea for free — or close to it. Here's every scholarship option available to you.</span><span class="lang-hi">कोरिया में मुफ्त पढ़ाई — या लगभग मुफ्त। यहाँ हर छात्रवृत्ति विकल्प देखें।</span></p>
-    </div>
-  </section>
-
-  <!-- GKS Deep Dive -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="bg-gradient-to-br from-gold/10 to-amber-50 border-2 border-gold/30 rounded-2xl p-8 mb-12">
-        <div class="flex items-center gap-3 mb-6">
-          <div class="bg-gold text-white font-bold px-3 py-1 rounded-lg text-sm">FLAGSHIP</div>
-          <h2 class="text-2xl font-bold text-navy">Global Korea Scholarship (GKS)</h2>
-        </div>
-        <p class="text-gray-700 mb-6"><span class="lang-en">The Korean government's fully-funded scholarship for international students. This is the single best scholarship opportunity for Indian students wanting to study in Korea.</span><span class="lang-hi">अंतर्राष्ट्रीय छात्रों के लिए कोरियाई सरकार की पूर्ण वित्तपोषित छात्रवृत्ति।</span></p>
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
-          <div class="bg-white rounded-xl p-4 text-center"><div class="text-2xl font-bold text-green-600">100%</div><div class="text-sm text-gray-600"><span class="lang-en">Tuition Covered</span><span class="lang-hi">ट्यूशन शामिल</span></div></div>
-          <div class="bg-white rounded-xl p-4 text-center"><div class="text-2xl font-bold text-green-600">₹85K/mo</div><div class="text-sm text-gray-600"><span class="lang-en">Monthly Stipend</span><span class="lang-hi">मासिक वजीफा</span></div></div>
-          <div class="bg-white rounded-xl p-4 text-center"><div class="text-2xl font-bold text-green-600">✈️</div><div class="text-sm text-gray-600"><span class="lang-en">Round-trip Airfare</span><span class="lang-hi">आने-जाने का हवाई टिकट</span></div></div>
-          <div class="bg-white rounded-xl p-4 text-center"><div class="text-2xl font-bold text-green-600">🏥</div><div class="text-sm text-gray-600"><span class="lang-en">Health Insurance</span><span class="lang-hi">स्वास्थ्य बीमा</span></div></div>
-          <div class="bg-white rounded-xl p-4 text-center"><div class="text-2xl font-bold text-green-600">1 Year</div><div class="text-sm text-gray-600"><span class="lang-en">Korean Language Training</span><span class="lang-hi">कोरियाई भाषा प्रशिक्षण</span></div></div>
-          <div class="bg-white rounded-xl p-4 text-center"><div class="text-2xl font-bold text-accent">78</div><div class="text-sm text-gray-600"><span class="lang-en">Seats for India</span><span class="lang-hi">भारत के लिए सीटें</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl p-6">
-          <h3 class="font-bold text-navy mb-3"><span class="lang-en">Two Application Tracks</span><span class="lang-hi">दो आवेदन मार्ग</span></h3>
-          <div class="grid md:grid-cols-2 gap-4">
-            <div class="border border-gray-200 rounded-lg p-4">
-              <div class="font-semibold text-navy mb-1"><span class="lang-en">Embassy Track (28 seats)</span><span class="lang-hi">दूतावास मार्ग (28 सीटें)</span></div>
-              <p class="text-sm text-gray-600"><span class="lang-en">Apply through Indian Embassy in Seoul. Government assigns university.</span><span class="lang-hi">सियोल में भारतीय दूतावास के माध्यम से आवेदन करें।</span></p>
-            </div>
-            <div class="border border-gray-200 rounded-lg p-4">
-              <div class="font-semibold text-navy mb-1"><span class="lang-en">University Track (50 seats)</span><span class="lang-hi">विश्वविद्यालय मार्ग (50 सीटें)</span></div>
-              <p class="text-sm text-gray-600"><span class="lang-en">Apply directly to a Korean university. You choose your university.</span><span class="lang-hi">सीधे कोरियाई विश्वविद्यालय में आवेदन करें।</span></p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Other Scholarships -->
-      <h2 class="text-2xl font-bold text-navy mb-6"><span class="lang-en">Other Scholarship Options</span><span class="lang-hi">अन्य छात्रवृत्ति विकल्प</span></h2>
-      <div class="grid md:grid-cols-2 gap-6 mb-12">
-        <div class="bg-gray-50 rounded-2xl p-6">
-          <h3 class="font-bold text-navy text-lg mb-3"><span class="lang-en">University Merit Scholarships</span><span class="lang-hi">विश्वविद्यालय मेरिट छात्रवृत्ति</span></h3>
-          <ul class="text-sm text-gray-600 space-y-2">
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">30-100% tuition waiver based on academics</span><span class="lang-hi">अकादमिक प्रदर्शन पर 30-100% ट्यूशन छूट</span></li>
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">Available at most partner universities</span><span class="lang-hi">अधिकांश साझेदार विश्वविद्यालयों में उपलब्ध</span></li>
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">Renewable each semester with good grades</span><span class="lang-hi">अच्छे ग्रेड के साथ हर सेमेस्टर नवीकरणीय</span></li>
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">Can be combined with other scholarships</span><span class="lang-hi">अन्य छात्रवृत्तियों के साथ जोड़ सकते हैं</span></li>
-          </ul>
-        </div>
-        <div class="bg-gray-50 rounded-2xl p-6">
-          <h3 class="font-bold text-navy text-lg mb-3"><span class="lang-en">Research Assistantships</span><span class="lang-hi">शोध सहायकता</span></h3>
-          <ul class="text-sm text-gray-600 space-y-2">
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">For STEM Master's and PhD students</span><span class="lang-hi">STEM मास्टर्स और PhD छात्रों के लिए</span></li>
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">Full tuition + monthly stipend (₹50-80K)</span><span class="lang-hi">पूर्ण ट्यूशन + मासिक वजीफा (₹50-80K)</span></li>
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">Work in cutting-edge research labs</span><span class="lang-hi">अत्याधुनिक शोध प्रयोगशालाओं में काम</span></li>
-            <li class="flex items-start gap-2"><span class="text-accent">•</span><span class="lang-en">Strong at KAIST, POSTECH, SNU, SKKU</span><span class="lang-hi">KAIST, POSTECH, SNU में विशेष</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="bg-accent/5 border border-accent/20 rounded-2xl p-8 text-center">
-        <h3 class="text-xl font-bold text-navy mb-2"><span class="lang-en">Not sure which scholarship you qualify for?</span><span class="lang-hi">कौन सी छात्रवृत्ति के लिए योग्य हैं?</span></h3>
-        <p class="text-gray-600 mb-4"><span class="lang-en">We'll assess your profile and recommend the best scholarship options — completely free.</span><span class="lang-hi">हम आपकी प्रोफ़ाइल का मूल्यांकन करेंगे — पूरी तरह मुफ्त।</span></p>
-        <a onclick="showPage('contact')" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold px-6 py-3 rounded-xl transition cursor-pointer"><span class="lang-en">Check My Eligibility — Free</span><span class="lang-hi">मेरी पात्रता जाँचें — मुफ्त</span></a>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ========== PAGE 5: ADMISSIONS & VISA ========== -->
-<div id="page-admissions" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">From Application to Arrival</span><span class="lang-hi">आवेदन से लेकर पहुँचने तक</span></h1>
-      <p class="text-white/70 text-lg"><span class="lang-en">Your complete guide to getting into a Korean university and landing in Korea.</span><span class="lang-hi">कोरियाई विश्वविद्यालय में प्रवेश और कोरिया पहुँचने की पूरी मार्गदर्शिका।</span></p>
-    </div>
-  </section>
-
-  <!-- 5 Steps -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h2 class="text-2xl font-bold text-navy mb-8 text-center"><span class="lang-en">Admission Process — 5 Steps</span><span class="lang-hi">प्रवेश प्रक्रिया — 5 कदम</span></h2>
-      <div class="space-y-6 max-w-3xl mx-auto">
-        <div class="flex gap-4 items-start bg-gray-50 rounded-xl p-6"><div class="w-10 h-10 bg-accent text-white rounded-full flex items-center justify-center font-bold shrink-0">1</div><div><h3 class="font-bold text-navy"><span class="lang-en">Profile Evaluation</span><span class="lang-hi">प्रोफ़ाइल मूल्यांकन</span></h3><p class="text-sm text-gray-600 mt-1"><span class="lang-en">We assess your academics, goals, budget, and preferences. Then shortlist 3-5 universities that fit your profile.</span><span class="lang-hi">हम आपके अकादमिक, लक्ष्य, बजट देखते हैं। फिर 3-5 विश्वविद्यालयों की सूची बनाते हैं।</span></p></div></div>
-        <div class="flex gap-4 items-start bg-gray-50 rounded-xl p-6"><div class="w-10 h-10 bg-accent text-white rounded-full flex items-center justify-center font-bold shrink-0">2</div><div><h3 class="font-bold text-navy"><span class="lang-en">Document Preparation</span><span class="lang-hi">दस्तावेज़ तैयारी</span></h3><p class="text-sm text-gray-600 mt-1"><span class="lang-en">Statement of Purpose (SOP), Letters of Recommendation (LOR), transcripts, language scores, financial documents. We guide you through every document.</span><span class="lang-hi">SOP, LOR, ट्रांसक्रिप्ट, भाषा स्कोर। हम हर दस्तावेज़ में मार्गदर्शन करते हैं।</span></p></div></div>
-        <div class="flex gap-4 items-start bg-gray-50 rounded-xl p-6"><div class="w-10 h-10 bg-accent text-white rounded-full flex items-center justify-center font-bold shrink-0">3</div><div><h3 class="font-bold text-navy"><span class="lang-en">Application Submission</span><span class="lang-hi">आवेदन जमा</span></h3><p class="text-sm text-gray-600 mt-1"><span class="lang-en">We handle the complete application process — forms, uploads, fee payments, and follow-ups with universities.</span><span class="lang-hi">पूरी आवेदन प्रक्रिया हम संभालते हैं — फॉर्म, अपलोड, शुल्क भुगतान।</span></p></div></div>
-        <div class="flex gap-4 items-start bg-gray-50 rounded-xl p-6"><div class="w-10 h-10 bg-accent text-white rounded-full flex items-center justify-center font-bold shrink-0">4</div><div><h3 class="font-bold text-navy"><span class="lang-en">Acceptance & Enrollment</span><span class="lang-hi">स्वीकृति और नामांकन</span></h3><p class="text-sm text-gray-600 mt-1"><span class="lang-en">Once accepted, we help with enrollment confirmation, tuition payment, and scholarship acceptance.</span><span class="lang-hi">स्वीकृति के बाद, नामांकन पुष्टि और शुल्क भुगतान में मदद।</span></p></div></div>
-        <div class="flex gap-4 items-start bg-green-50 rounded-xl p-6 border border-green-200"><div class="w-10 h-10 bg-green-500 text-white rounded-full flex items-center justify-center font-bold shrink-0">5</div><div><h3 class="font-bold text-navy"><span class="lang-en">Visa Application</span><span class="lang-hi">वीज़ा आवेदन</span></h3><p class="text-sm text-gray-600 mt-1"><span class="lang-en">D-4-1 (Language), D-2-2 (Undergraduate), or D-2-3 (Graduate) visa. We provide step-by-step visa guidance specific to Indian applicants.</span><span class="lang-hi">D-4-1, D-2-2, या D-2-3 वीज़ा। भारतीय आवेदकों के लिए विशेष मार्गदर्शन।</span></p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Timeline -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <h2 class="text-2xl font-bold text-navy mb-8 text-center"><span class="lang-en">When Should You Start?</span><span class="lang-hi">कब शुरू करना चाहिए?</span></h2>
-      <div class="grid md:grid-cols-2 gap-6">
-        <div class="bg-white rounded-xl p-6 border-l-4 border-accent">
-          <div class="font-bold text-navy text-lg mb-2"><span class="lang-en">March Intake</span><span class="lang-hi">मार्च सत्र</span></div>
-          <p class="text-sm text-gray-600"><span class="lang-en">Start preparing by <strong>August-September</strong> of the previous year. Applications typically due <strong>October-November</strong>.</span><span class="lang-hi">पिछले साल <strong>अगस्त-सितंबर</strong> से तैयारी शुरू करें।</span></p>
-        </div>
-        <div class="bg-white rounded-xl p-6 border-l-4 border-gold">
-          <div class="font-bold text-navy text-lg mb-2"><span class="lang-en">September Intake</span><span class="lang-hi">सितंबर सत्र</span></div>
-          <p class="text-sm text-gray-600"><span class="lang-en">Start preparing by <strong>February-March</strong>. Applications typically due <strong>April-May</strong>.</span><span class="lang-hi"><strong>फरवरी-मार्च</strong> से तैयारी शुरू करें।</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Post Arrival -->
-  <section class="py-16 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <h2 class="text-2xl font-bold text-navy mb-2 text-center"><span class="lang-en">After You Land in Korea</span><span class="lang-hi">कोरिया पहुँचने के बाद</span></h2>
-      <p class="text-center text-gray-500 mb-8 text-sm"><span class="lang-en">Our team is physically in Korea — all of this is done <strong class="text-navy">in person</strong>, not over a phone call from India.</span><span class="lang-hi">हमारी टीम कोरिया में है — यह सब <strong class="text-navy">व्यक्तिगत रूप से</strong> किया जाता है।</span></p>
-      <div class="grid md:grid-cols-2 gap-4">
-        <div class="flex items-start gap-3 bg-gray-50 rounded-lg p-4"><span class="text-accent text-xl">🏠</span><div><div class="font-semibold text-sm"><span class="lang-en">Accommodation Setup</span><span class="lang-hi">आवास व्यवस्था</span></div><p class="text-xs text-gray-500"><span class="lang-en">Dormitory booking or off-campus housing</span><span class="lang-hi">छात्रावास बुकिंग या बाहरी आवास</span></p></div></div>
-        <div class="flex items-start gap-3 bg-gray-50 rounded-lg p-4"><span class="text-accent text-xl">🏦</span><div><div class="font-semibold text-sm"><span class="lang-en">Bank Account</span><span class="lang-hi">बैंक खाता</span></div><p class="text-xs text-gray-500"><span class="lang-en">Korean bank account setup assistance</span><span class="lang-hi">कोरियाई बैंक खाता खोलने में सहायता</span></p></div></div>
-        <div class="flex items-start gap-3 bg-gray-50 rounded-lg p-4"><span class="text-accent text-xl">📱</span><div><div class="font-semibold text-sm"><span class="lang-en">SIM & Phone</span><span class="lang-hi">सिम और फ़ोन</span></div><p class="text-xs text-gray-500"><span class="lang-en">Korean SIM card and phone plan</span><span class="lang-hi">कोरियाई सिम कार्ड और फ़ोन प्लान</span></p></div></div>
-        <div class="flex items-start gap-3 bg-gray-50 rounded-lg p-4"><span class="text-accent text-xl">🧭</span><div><div class="font-semibold text-sm"><span class="lang-en">Orientation</span><span class="lang-hi">ओरिएंटेशन</span></div><p class="text-xs text-gray-500"><span class="lang-en">Campus tour, city guide, transport setup</span><span class="lang-hi">कैंपस टूर, शहर गाइड</span></p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="py-12 bg-accent text-white text-center">
-    <div class="max-w-4xl mx-auto px-4"><h2 class="text-2xl font-bold mb-4"><span class="lang-en">Ready to apply? Let's get started.</span><span class="lang-hi">आवेदन के लिए तैयार? शुरू करते हैं।</span></h2><a onclick="showPage('contact')" class="inline-flex items-center gap-2 bg-white text-accent font-semibold px-6 py-3 rounded-xl hover:bg-gray-100 transition cursor-pointer"><span class="lang-en">Book Free Counselling</span><span class="lang-hi">मुफ्त परामर्श बुक करें</span></a></div>
-  </section>
-</div>
-
-<!-- ========== PAGE 6: ABOUT US ========== -->
-<div id="page-about" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">Korea Connect — Your Bridge to Korean Education</span><span class="lang-hi">Korea Connect — कोरियाई शिक्षा का आपका पुल</span></h1>
-      <p class="text-white/70 text-lg"><span class="lang-en">Based in South Korea. Connected to 15+ universities. Dedicated to Indian students.</span><span class="lang-hi">दक्षिण कोरिया में स्थित। 15+ विश्वविद्यालयों से जुड़े। भारतीय छात्रों के लिए समर्पित।</span></p>
-    </div>
-  </section>
-
-  <section class="py-16 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <!-- Story — Lead with the Korea-based angle -->
-      <div class="mb-16">
-        <div class="bg-gradient-to-r from-accent/5 to-cyan-50 border border-accent/20 rounded-2xl p-8 mb-8">
-          <div class="flex items-start gap-4">
-            <div class="text-4xl">📍</div>
+      <nav class="quick-actions" aria-label="Quick actions">
+        <a class="btn" href="#arc">
+          <div class="left">
+            <div class="icon">🪪</div>
             <div>
-              <h2 class="text-2xl font-bold text-navy mb-3"><span class="lang-en">We Don't Guide from India. We Live in Korea.</span><span class="lang-hi">हम भारत से मार्गदर्शन नहीं करते। हम कोरिया में रहते हैं।</span></h2>
-              <p class="text-gray-700"><span class="lang-en">This is the single biggest difference between Korea Connect and every other consultancy. <strong>Our core team are permanent residents of South Korea.</strong> We walk into university international offices. We know the immigration system because we've navigated it ourselves. We receive students at the airport. We help them open bank accounts, find housing, and settle in — in person, not over a video call from 5,000 km away.</span><span class="lang-hi">यह Korea Connect और हर दूसरी कंसल्टेंसी के बीच सबसे बड़ा अंतर है। <strong>हमारी मुख्य टीम दक्षिण कोरिया की स्थायी निवासी है।</strong> हम विश्वविद्यालयों में जाते हैं। हम इमिग्रेशन सिस्टम जानते हैं क्योंकि हमने खुद इसे अनुभव किया है।</span></p>
+              <div class="title">Apply for ARC</div>
+              <div class="desc">Alien Registration Card (must-have)</div>
             </div>
           </div>
-        </div>
+          <div class="arrow">→</div>
+        </a>
 
-        <h2 class="text-2xl font-bold text-navy mb-6"><span class="lang-en">Our Story</span><span class="lang-hi">हमारी कहानी</span></h2>
-        <div class="prose text-gray-700 space-y-4">
-          <p><span class="lang-en">Korea Connect was founded with a simple belief: <strong>Indian students deserve better access to Korean education.</strong> While millions of Indian students look to the US and UK, very few know that South Korea offers world-class education at a fraction of the cost — with generous scholarships, cutting-edge research, and direct pathways to global companies like Samsung and Hyundai.</span><span class="lang-hi">Korea Connect की स्थापना एक सरल विश्वास के साथ हुई: <strong>भारतीय छात्रों को कोरियाई शिक्षा तक बेहतर पहुँच मिलनी चाहिए।</strong></span></p>
-          <p><span class="lang-en">Having lived in Korea for years and built relationships with 15+ Korean universities from the inside, we saw a gap — Indian students were either unaware of Korea or being misguided by consultancies with no ground-level knowledge. We started Korea Connect to fix that.</span><span class="lang-hi">कोरिया में वर्षों रहने और 15+ विश्वविद्यालयों से अंदर से संबंध बनाने के बाद, हमने एक कमी देखी — भारतीय छात्र या तो कोरिया से अनजान थे या बिना ज़मीनी ज्ञान वाली कंसल्टेंसियों द्वारा गुमराह हो रहे थे।</span></p>
-        </div>
-      </div>
-
-      <!-- Team -->
-      <div class="mb-16">
-        <h2 class="text-2xl font-bold text-navy mb-6"><span class="lang-en">Meet the Team</span><span class="lang-hi">टीम से मिलें</span></h2>
-        <div class="bg-gray-50 rounded-2xl p-8">
-          <div class="flex flex-col sm:flex-row gap-6 items-center sm:items-start">
-            <div class="w-24 h-24 bg-navy rounded-full flex items-center justify-center shrink-0"><span class="text-white text-2xl font-bold">KC</span></div>
+        <a class="btn" href="#phone">
+          <div class="left">
+            <div class="icon">📱</div>
             <div>
-              <h3 class="text-xl font-bold text-navy">Founder & Team</h3>
-              <div class="inline-flex items-center gap-2 bg-accent/10 text-accent text-xs font-semibold px-3 py-1 rounded-full mb-3">🇰🇷 Permanent Residents of South Korea</div>
-              <ul class="text-sm text-gray-600 space-y-2">
-                <li class="flex items-start gap-2"><span class="text-accent">•</span> <strong>Living in South Korea</strong> — permanent residents, not visiting consultants</li>
-                <li class="flex items-start gap-2"><span class="text-accent">•</span> 3+ years of hands-on education consultancy from inside Korea</li>
-                <li class="flex items-start gap-2"><span class="text-accent">•</span> Walk-in access to 15+ university international offices</li>
-                <li class="flex items-start gap-2"><span class="text-accent">•</span> First-hand knowledge of Korean immigration, visa processing, and settlement</li>
-                <li class="flex items-start gap-2"><span class="text-accent">•</span> Personally guided 100+ Indian students from arrival to settling in</li>
-                <li class="flex items-start gap-2"><span class="text-accent">•</span> Available for in-person support — airport pickup, housing, bank, orientation</li>
-              </ul>
+              <div class="title">Get a Phone Plan</div>
+              <div class="desc">SIM/eSIM + ID verification tips</div>
             </div>
           </div>
-        </div>
-      </div>
+          <div class="arrow">→</div>
+        </a>
 
-      <!-- What Makes Us Different -->
-      <div class="mb-16">
-        <h2 class="text-2xl font-bold text-navy mb-6"><span class="lang-en">What Makes Us Different</span><span class="lang-hi">हम कैसे अलग हैं</span></h2>
-        <div class="grid md:grid-cols-2 gap-4">
-          <div class="flex items-start gap-3 bg-accent/10 border border-accent/20 rounded-xl p-5">
-            <span class="text-accent text-xl">🇰🇷</span>
-            <div><div class="font-semibold text-navy"><span class="lang-en">Permanent Residents in Korea</span><span class="lang-hi">कोरिया में स्थायी निवासी</span></div><p class="text-sm text-gray-600 mt-1"><span class="lang-en">We don't consult from India. We live here. We walk into universities. We receive you at the airport. No other India-focused consultancy has this.</span><span class="lang-hi">हम भारत से परामर्श नहीं करते। हम यहाँ रहते हैं। हम हवाई अड्डे पर आपको लेने आते हैं।</span></p></div>
-          </div>
-          <div class="flex items-start gap-3 bg-cyan-50 rounded-xl p-5">
-            <span class="text-accent text-xl">🤝</span>
-            <div><div class="font-semibold text-navy"><span class="lang-en">Direct University Relationships</span><span class="lang-hi">सीधे विश्वविद्यालय संबंध</span></div><p class="text-sm text-gray-600 mt-1"><span class="lang-en">We talk to university admission offices directly — not through intermediaries.</span><span class="lang-hi">हम सीधे विश्वविद्यालय प्रवेश कार्यालयों से बात करते हैं।</span></p></div>
-          </div>
-          <div class="flex items-start gap-3 bg-cyan-50 rounded-xl p-5">
-            <span class="text-accent text-xl">🔄</span>
-            <div><div class="font-semibold text-navy"><span class="lang-en">End-to-End Support</span><span class="lang-hi">शुरू से अंत तक सहायता</span></div><p class="text-sm text-gray-600 mt-1"><span class="lang-en">From first counselling call → application → visa → arrival → settlement in Korea.</span><span class="lang-hi">पहली कॉल → आवेदन → वीज़ा → कोरिया में बसने तक।</span></p></div>
-          </div>
-          <div class="flex items-start gap-3 bg-cyan-50 rounded-xl p-5">
-            <span class="text-accent text-xl">💯</span>
-            <div><div class="font-semibold text-navy"><span class="lang-en">Transparent Process</span><span class="lang-hi">पारदर्शी प्रक्रिया</span></div><p class="text-sm text-gray-600 mt-1"><span class="lang-en">No hidden fees. No false promises. Honest guidance about your chances.</span><span class="lang-hi">कोई छिपी फीस नहीं। कोई झूठे वादे नहीं।</span></p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ========== PAGE 7: SUCCESS STORIES ========== -->
-<div id="page-stories" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">Real Students. Real Results.</span><span class="lang-hi">असली छात्र। असली परिणाम।</span></h1>
-      <p class="text-white/70 text-lg"><span class="lang-en">Meet Indian students who are now studying in South Korea with our help.</span><span class="lang-hi">उन भारतीय छात्रों से मिलें जो हमारी मदद से कोरिया में पढ़ रहे हैं।</span></p>
-    </div>
-  </section>
-
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <!-- Stats -->
-      <div class="grid grid-cols-3 gap-6 mb-12 text-center">
-        <div><div class="text-3xl font-bold text-accent">100+</div><div class="text-sm text-gray-500"><span class="lang-en">Students Placed</span><span class="lang-hi">छात्र नामांकित</span></div></div>
-        <div><div class="text-3xl font-bold text-accent">40%</div><div class="text-sm text-gray-500"><span class="lang-en">Avg Scholarship</span><span class="lang-hi">औसत छात्रवृत्ति</span></div></div>
-        <div><div class="text-3xl font-bold text-accent">15+</div><div class="text-sm text-gray-500"><span class="lang-en">Universities</span><span class="lang-hi">विश्वविद्यालय</span></div></div>
-      </div>
-
-      <!-- Student Cards -->
-      <div class="grid md:grid-cols-2 gap-6">
-        <div class="bg-gray-50 rounded-2xl p-6 card-hover">
-          <div class="flex items-center gap-3 mb-4"><div class="w-14 h-14 bg-accent/10 rounded-full flex items-center justify-center"><span class="text-accent font-bold text-lg">RP</span></div><div><div class="font-bold text-navy text-lg">Rahul Patil</div><div class="text-sm text-gray-500">Mumbai → Seoul</div></div><div class="ml-auto bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">50% Scholarship</div></div>
-          <p class="text-sm text-gray-600 mb-2"><strong>Yonsei University</strong> — M.S. Computer Science</p>
-          <p class="text-gray-500 text-sm italic">"I applied to US universities too, but the ROI didn't make sense. Korea Connect showed me I could get a better education at Yonsei for 1/5th the cost. The 50% scholarship was the cherry on top."</p>
-        </div>
-        <div class="bg-gray-50 rounded-2xl p-6 card-hover">
-          <div class="flex items-center gap-3 mb-4"><div class="w-14 h-14 bg-amber-500/10 rounded-full flex items-center justify-center"><span class="text-amber-600 font-bold text-lg">AS</span></div><div><div class="font-bold text-navy text-lg">Ananya Sharma</div><div class="text-sm text-gray-500">Delhi → Seoul</div></div><div class="ml-auto bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">GKS — Full</div></div>
-          <p class="text-sm text-gray-600 mb-2"><strong>Korea University</strong> — M.A. International Studies</p>
-          <p class="text-gray-500 text-sm italic">"As a K-drama fan, studying in Korea was my dream. But my parents were worried — 'Korea? Why not UK?' Korea Connect arranged a call with current Indian students in Seoul. That convinced my parents. GKS covered everything — tuition, flight, stipend."</p>
-        </div>
-        <div class="bg-gray-50 rounded-2xl p-6 card-hover">
-          <div class="flex items-center gap-3 mb-4"><div class="w-14 h-14 bg-purple-500/10 rounded-full flex items-center justify-center"><span class="text-purple-600 font-bold text-lg">FA</span></div><div><div class="font-bold text-navy text-lg">Faizan Ahmed</div><div class="text-sm text-gray-500">Lucknow → Daejeon</div></div><div class="ml-auto bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">30% Scholarship</div></div>
-          <p class="text-sm text-gray-600 mb-2"><strong>Woosong University</strong> — B.B.A. Business Administration</p>
-          <p class="text-gray-500 text-sm italic">"My Abba was concerned about halal food and a safe environment for prayers. KC arranged a call with Muslim students in Daejeon — they showed us the mosque and halal restaurants nearby. The total cost is less than a private college in India."</p>
-        </div>
-        <div class="bg-gray-50 rounded-2xl p-6 card-hover">
-          <div class="flex items-center gap-3 mb-4"><div class="w-14 h-14 bg-rose-500/10 rounded-full flex items-center justify-center"><span class="text-rose-600 font-bold text-lg">DL</span></div><div><div class="font-bold text-navy text-lg">Deepika Lakshmi</div><div class="text-sm text-gray-500">Chennai → Gwangju</div></div><div class="ml-auto bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">70% Scholarship</div></div>
-          <p class="text-sm text-gray-600 mb-2"><strong>Chonnam National University</strong> — M.S. Biotechnology</p>
-          <p class="text-gray-500 text-sm italic">"As a pure vegetarian from a Tamil family, I was worried about food. But dorm kitchens saved me — I cook sambar and rasam every week! KC helped me find vegetarian-friendly restaurants and Indian grocery stores. Gwangju is beautiful and affordable."</p>
-        </div>
-        <div class="bg-gray-50 rounded-2xl p-6 card-hover">
-          <div class="flex items-center gap-3 mb-4"><div class="w-14 h-14 bg-blue-500/10 rounded-full flex items-center justify-center"><span class="text-blue-600 font-bold text-lg">AJ</span></div><div><div class="font-bold text-navy text-lg">Arjun Joshi</div><div class="text-sm text-gray-500">Pune → Daejeon</div></div><div class="ml-auto bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full">Full Funding</div></div>
-          <p class="text-sm text-gray-600 mb-2"><strong>KAIST</strong> — Ph.D. Electrical Engineering</p>
-          <p class="text-gray-500 text-sm italic">"KAIST fully funds all PhD students. KC connected me with a professor whose research aligned perfectly with my interests. The lab facilities here are on par with MIT and Stanford. Best career decision I've made."</p>
-        </div>
-        <div class="bg-gray-50 rounded-2xl p-6 card-hover">
-          <div class="flex items-center gap-3 mb-4"><div class="w-14 h-14 bg-teal-500/10 rounded-full flex items-center justify-center"><span class="text-teal-600 font-bold text-lg">ML</span></div><div><div class="font-bold text-navy text-lg">Merilyn Lyngdoh</div><div class="text-sm text-gray-500">Shillong → Seoul</div></div><div class="ml-auto bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full">Language Track</div></div>
-          <p class="text-sm text-gray-600 mb-2"><strong>Sogang University</strong> — Korean Language Program (D-4-1)</p>
-          <p class="text-gray-500 text-sm italic">"Being from Meghalaya, people in Korea sometimes thought I was Korean! K-pop got me interested, and now I'm doing a formal language program at Sogang. KC helped me understand the D-4-1 visa pathway. The Northeast Indian community here is growing fast."</p>
-        </div>
-      </div>
-
-      <!-- Video Testimonials -->
-      <div class="mt-12 mb-12">
-        <h2 class="text-2xl font-bold text-navy mb-6 text-center"><span class="lang-en">📹 Watch Student Experiences</span><span class="lang-hi">📹 छात्र अनुभव देखें</span></h2>
-        <div class="grid md:grid-cols-3 gap-6">
-          <div class="bg-gray-100 rounded-2xl overflow-hidden">
-            <div class="aspect-video bg-gradient-to-br from-navy to-accent flex items-center justify-center cursor-pointer group" onclick="this.innerHTML='<iframe class=\'w-full h-full\' src=\'https://www.youtube.com/embed/placeholder1\' allowfullscreen></iframe>'">
-              <div class="text-center">
-                <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-white/30 transition"><svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-                <p class="text-white font-medium text-sm">Rahul's Journey to Yonsei</p>
-                <p class="text-white/60 text-xs">Mumbai → Seoul</p>
-              </div>
+        <a class="btn" href="#bank">
+          <div class="left">
+            <div class="icon">🏦</div>
+            <div>
+              <div class="title">Open a Bank Account</div>
+              <div class="desc">Salary, rent, transfers made easy</div>
             </div>
           </div>
-          <div class="bg-gray-100 rounded-2xl overflow-hidden">
-            <div class="aspect-video bg-gradient-to-br from-navy to-accent flex items-center justify-center cursor-pointer group" onclick="this.innerHTML='<iframe class=\'w-full h-full\' src=\'https://www.youtube.com/embed/placeholder2\' allowfullscreen></iframe>'">
-              <div class="text-center">
-                <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-white/30 transition"><svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-                <p class="text-white font-medium text-sm">How I Got the GKS Scholarship</p>
-                <p class="text-white/60 text-xs">Ananya — Delhi → Korea University</p>
-              </div>
-            </div>
-          </div>
-          <div class="bg-gray-100 rounded-2xl overflow-hidden">
-            <div class="aspect-video bg-gradient-to-br from-navy to-accent flex items-center justify-center cursor-pointer group" onclick="this.innerHTML='<iframe class=\'w-full h-full\' src=\'https://www.youtube.com/embed/placeholder3\' allowfullscreen></iframe>'">
-              <div class="text-center">
-                <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-white/30 transition"><svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-                <p class="text-white font-medium text-sm">A Day at KAIST — PhD Life</p>
-                <p class="text-white/60 text-xs">Arjun — Pune → Daejeon</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p class="text-center text-sm text-gray-500 mt-4"><span class="lang-en">Subscribe to our <a href="#" class="text-accent font-medium hover:underline">YouTube channel</a> for weekly student vlogs from Korea</span><span class="lang-hi">हमारे <a href="#" class="text-accent font-medium hover:underline">YouTube चैनल</a> को सब्सक्राइब करें</span></p>
-      </div>
+          <div class="arrow">→</div>
+        </a>
+      </nav>
+    </header>
 
-      <div class="text-center mt-12 bg-accent/5 rounded-2xl p-8">
-        <h3 class="text-2xl font-bold text-navy mb-2"><span class="lang-en">Your Story Could Be Next</span><span class="lang-hi">अगली कहानी आपकी हो सकती है</span></h3>
-        <p class="text-gray-600 mb-4"><span class="lang-en">Join 100+ Indian students who chose Korea — and didn't look back.</span><span class="lang-hi">100+ भारतीय छात्रों से जुड़ें जिन्होंने कोरिया चुना।</span></p>
-        <a onclick="showPage('contact')" class="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold px-6 py-3 rounded-xl transition cursor-pointer"><span class="lang-en">Start Your Journey</span><span class="lang-hi">अपनी यात्रा शुरू करें</span></a>
-      </div>
-    </div>
-  </section>
-</div>
+    <div class="grid">
+      <section class="card timeline" aria-label="Timeline">
+        <h2>Do this by time (super simple)</h2>
 
-<!-- ========== PAGE 9: BLOG ========== -->
-<div id="page-blog" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">Blog — Korea Study Insights</span><span class="lang-hi">ब्लॉग — कोरिया अध्ययन जानकारी</span></h1>
-      <p class="text-white/70 text-lg"><span class="lang-en">Tips, guides, and stories to help Indian students navigate their Korea journey.</span><span class="lang-hi">भारतीय छात्रों की कोरिया यात्रा में मदद के लिए टिप्स और गाइड।</span></p>
-    </div>
-  </section>
-
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="card-hover border border-gray-200 rounded-2xl overflow-hidden">
-          <div class="h-48 bg-gradient-to-br from-cyan-100 to-blue-50 flex items-center justify-center text-5xl">🎓</div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-accent/10 text-accent px-2 py-1 rounded-full font-medium">Scholarships</span><span class="text-xs text-gray-400">5 min read</span></div>
-            <h3 class="font-bold text-navy mb-2">GKS Scholarship 2027: Complete Application Guide for Indian Students</h3>
-            <p class="text-sm text-gray-600 mb-3">Step-by-step walkthrough of both Embassy and University tracks. Deadlines, documents, tips from successful applicants.</p>
-            <a class="text-accent font-medium text-sm hover:underline cursor-pointer">Read More →</a>
-          </div>
-        </div>
-        <div class="card-hover border border-gray-200 rounded-2xl overflow-hidden">
-          <div class="h-48 bg-gradient-to-br from-amber-100 to-orange-50 flex items-center justify-center text-5xl">💰</div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-amber-500/10 text-amber-700 px-2 py-1 rounded-full font-medium">Cost Guide</span><span class="text-xs text-gray-400">8 min read</span></div>
-            <h3 class="font-bold text-navy mb-2">Complete Cost Breakdown: Studying in South Korea from India (2026)</h3>
-            <p class="text-sm text-gray-600 mb-3">Tuition, living expenses, housing, food, transport — everything calculated in INR with real student budgets.</p>
-            <a class="text-accent font-medium text-sm hover:underline cursor-pointer">Read More →</a>
-          </div>
-        </div>
-        <div class="card-hover border border-gray-200 rounded-2xl overflow-hidden">
-          <div class="h-48 bg-gradient-to-br from-green-100 to-emerald-50 flex items-center justify-center text-5xl">📝</div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-green-500/10 text-green-700 px-2 py-1 rounded-full font-medium">Application Tips</span><span class="text-xs text-gray-400">6 min read</span></div>
-            <h3 class="font-bold text-navy mb-2">How to Write an SOP for Korean Universities (With Samples)</h3>
-            <p class="text-sm text-gray-600 mb-3">What Korean universities look for in a Statement of Purpose. Common mistakes Indian students make and how to avoid them.</p>
-            <a class="text-accent font-medium text-sm hover:underline cursor-pointer">Read More →</a>
-          </div>
-        </div>
-        <div class="card-hover border border-gray-200 rounded-2xl overflow-hidden">
-          <div class="h-48 bg-gradient-to-br from-purple-100 to-pink-50 flex items-center justify-center text-5xl">🆚</div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-purple-500/10 text-purple-700 px-2 py-1 rounded-full font-medium">Comparisons</span><span class="text-xs text-gray-400">7 min read</span></div>
-            <h3 class="font-bold text-navy mb-2">Korea vs Canada for Indian Students: Which Is Better in 2026?</h3>
-            <p class="text-sm text-gray-600 mb-3">With Canada cutting enrollment by 41%, should you pivot to Korea? Costs, visa, jobs, scholarship comparison.</p>
-            <a class="text-accent font-medium text-sm hover:underline cursor-pointer">Read More →</a>
-          </div>
-        </div>
-        <div class="card-hover border border-gray-200 rounded-2xl overflow-hidden">
-          <div class="h-48 bg-gradient-to-br from-red-100 to-rose-50 flex items-center justify-center text-5xl">🍛</div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-red-500/10 text-red-700 px-2 py-1 rounded-full font-medium">Student Life</span><span class="text-xs text-gray-400">4 min read</span></div>
-            <h3 class="font-bold text-navy mb-2">Indian Food in Korea: A Survival Guide for Vegetarians & Non-Veg</h3>
-            <p class="text-sm text-gray-600 mb-3">Where to find Indian groceries, restaurants in Seoul/Busan, dorm cooking tips, and what to bring from India.</p>
-            <a class="text-accent font-medium text-sm hover:underline cursor-pointer">Read More →</a>
-          </div>
-        </div>
-        <div class="card-hover border border-gray-200 rounded-2xl overflow-hidden">
-          <div class="h-48 bg-gradient-to-br from-blue-100 to-indigo-50 flex items-center justify-center text-5xl">💼</div>
-          <div class="p-6">
-            <div class="flex gap-2 mb-3"><span class="text-xs bg-blue-500/10 text-blue-700 px-2 py-1 rounded-full font-medium">Career</span><span class="text-xs text-gray-400">6 min read</span></div>
-            <h3 class="font-bold text-navy mb-2">D-10 Visa Explained: How to Work in Korea After Graduation</h3>
-            <p class="text-sm text-gray-600 mb-3">3-year post-study work visa — eligibility, application process, job hunting tips, and which companies hire international graduates.</p>
-            <a class="text-accent font-medium text-sm hover:underline cursor-pointer">Read More →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6">
-      <h2 class="text-3xl font-bold text-navy mb-8 text-center"><span class="lang-en">Frequently Asked Questions</span><span class="lang-hi">अक्सर पूछे जाने वाले प्रश्न</span></h2>
-      <div class="space-y-3" id="faqSection">
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">Is the counselling really free?</span><span class="lang-hi">क्या परामर्श वाकई मुफ्त है?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">Yes, 100% free. We charge service fees only after you receive an admission offer and decide to proceed. Initial counselling, university shortlisting, and eligibility assessment are completely free.</span><span class="lang-hi">हाँ, 100% मुफ्त। हम सेवा शुल्क तभी लेते हैं जब आपको प्रवेश प्रस्ताव मिलता है और आप आगे बढ़ने का निर्णय लेते हैं।</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">Do I need to know Korean to study in Korea?</span><span class="lang-hi">क्या कोरिया में पढ़ने के लिए कोरियाई भाषा आनी चाहिए?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">Not necessarily. Most Master's and PhD programs are fully taught in English. For undergraduate, many universities offer English-track programs. If you want to learn Korean first, you can start with a language program (D-4-1 visa) for 6-12 months before your degree.</span><span class="lang-hi">ज़रूरी नहीं। अधिकांश मास्टर्स और PhD कार्यक्रम पूरी तरह अंग्रेज़ी में हैं। UG के लिए भी कई अंग्रेज़ी-ट्रैक कार्यक्रम उपलब्ध हैं।</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">How much does it cost to study in Korea?</span><span class="lang-hi">कोरिया में पढ़ाई कितने में होती है?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">Total cost: ₹6-10.5 lakh per year (tuition + living). Tuition: ₹2.5-5.5L/year. Living costs: ₹3.5-5L/year. With scholarships (30-100%), this can drop significantly. GKS scholars pay ₹0 and receive ₹85K/month stipend.</span><span class="lang-hi">कुल खर्च: ₹6-10.5 लाख प्रति वर्ष। ट्यूशन: ₹2.5-5.5L/साल। छात्रवृत्ति से यह काफी कम हो सकता है।</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">Will a Korean degree be recognized in India?</span><span class="lang-hi">क्या कोरियाई डिग्री भारत में मान्य होगी?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">Yes. Korean universities are internationally accredited. SNU, KAIST, Yonsei, and Korea University rank higher than most Indian IITs in QS rankings. Graduates work at Samsung, Google, Microsoft, Hyundai, and top Indian companies like TCS, Infosys, and Reliance. Korean degrees are recognized by AIU (Association of Indian Universities).</span><span class="lang-hi">हाँ। कोरियाई विश्वविद्यालय अंतरराष्ट्रीय स्तर पर मान्यता प्राप्त हैं। SNU, KAIST, Yonsei QS रैंकिंग में अधिकांश IITs से ऊपर हैं।</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">Is South Korea safe for Indian students?</span><span class="lang-hi">क्या दक्षिण कोरिया भारतीय छात्रों के लिए सुरक्षित है?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">Very safe. Korea ranks in the Top 40 on the Global Peace Index. Crime rates are extremely low. Public transport runs until midnight. CCTV coverage is extensive. Emergency services (112 for police, 119 for fire/ambulance) offer English support. Many of our female students report feeling safer in Seoul than in Indian metros.</span><span class="lang-hi">बहुत सुरक्षित। कोरिया वैश्विक शांति सूचकांक में Top 40 में है। अपराध दर बेहद कम है। सार्वजनिक परिवहन आधी रात तक चलता है।</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">Can I work part-time while studying?</span><span class="lang-hi">क्या पढ़ाई के दौरान पार्ट-टाइम काम कर सकते हैं?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">Yes! International students can work up to 20 hours/week during semesters and unlimited hours during vacations. Minimum wage is ~₹600/hour (9,860 KRW/hr in 2026). Common jobs: teaching English, restaurant work, convenience stores, campus assistantships. Many students earn ₹30-50K/month part-time.</span><span class="lang-hi">हाँ! अंतर्राष्ट्रीय छात्र सेमेस्टर में 20 घंटे/सप्ताह और छुट्टियों में असीमित काम कर सकते हैं। न्यूनतम वेतन ~₹600/घंटा।</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">What is the GKS scholarship and how do I apply?</span><span class="lang-hi">GKS छात्रवृत्ति क्या है और कैसे आवेदन करें?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">GKS (Global Korea Scholarship) is the Korean government's flagship fully-funded scholarship. It covers: full tuition, ₹85K/month stipend, round-trip airfare, health insurance, and 1-year Korean language training. 78 seats are reserved for Indian students (50 university track + 28 embassy track). Application opens around February-March each year. We provide complete guidance for both tracks — <a onclick="showPage('scholarships')" class="text-accent font-medium cursor-pointer">see our scholarship page</a>.</span><span class="lang-hi">GKS कोरियाई सरकार की प्रमुख पूर्ण वित्तपोषित छात्रवृत्ति है। इसमें ट्यूशन, ₹85K/माह स्टाइपेंड, हवाई टिकट, बीमा शामिल है। भारत के लिए 78 सीटें हैं।</span></div></div>
-        </div>
-        <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 flex justify-between items-center">
-            <span class="font-semibold text-navy text-sm"><span class="lang-en">How long does the entire process take?</span><span class="lang-hi">पूरी प्रक्रिया में कितना समय लगता है?</span></span>
-            <svg class="w-5 h-5 text-gray-400 transition-transform faq-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="accordion-content"><div class="px-6 pb-4 text-sm text-gray-600"><span class="lang-en">Typically 4-6 months from first counselling to landing in Korea. Breakdown: Profile evaluation (1 week) → University shortlisting (1-2 weeks) → Document preparation (2-4 weeks) → Application submission → Wait for results (4-8 weeks) → Visa processing (2-4 weeks) → Pre-departure → Travel. We recommend starting at least 6 months before your target intake (March or September).</span><span class="lang-hi">आमतौर पर पहले परामर्श से कोरिया पहुँचने तक 4-6 महीने। हम अपने लक्षित सत्र से कम से कम 6 महीने पहले शुरू करने की सलाह देते हैं।</span></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ========== PAGE 8: CONTACT ========== -->
-<div id="page-contact" class="page">
-  <section class="pt-24 pb-16 bg-navy text-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <h1 class="text-4xl sm:text-5xl font-bold mb-4"><span class="lang-en">Let's Start Your Korea Journey</span><span class="lang-hi">आइए आपकी कोरिया यात्रा शुरू करें</span></h1>
-      <p class="text-white/70 text-lg"><span class="lang-en">Book a free counselling session. No fees, no obligations — just honest guidance.</span><span class="lang-hi">मुफ्त परामर्श बुक करें। कोई शुल्क नहीं, कोई बाध्यता नहीं।</span></p>
-    </div>
-  </section>
-
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-5 gap-12">
-        <!-- Form -->
-        <div class="lg:col-span-3">
-          <h2 class="text-2xl font-bold text-navy mb-6"><span class="lang-en">Book Free Counselling</span><span class="lang-hi">मुफ्त परामर्श बुक करें</span></h2>
-          <form id="contactForm" class="space-y-4" onsubmit="handleSubmit(event)">
-            <div class="grid md:grid-cols-2 gap-4">
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">Full Name *</span><span class="lang-hi">पूरा नाम *</span></label><input type="text" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent" placeholder="Your full name"></div>
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">Email *</span><span class="lang-hi">ईमेल *</span></label><input type="email" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent" placeholder="your@email.com"></div>
-            </div>
-            <div class="grid md:grid-cols-2 gap-4">
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">Phone (WhatsApp) *</span><span class="lang-hi">फ़ोन (WhatsApp) *</span></label><input type="tel" required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent" placeholder="+91 98765 43210"></div>
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">City</span><span class="lang-hi">शहर</span></label><input type="text" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent" placeholder="Mumbai, Delhi, etc."></div>
-            </div>
-            <div class="grid md:grid-cols-2 gap-4">
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">Current Education *</span><span class="lang-hi">वर्तमान शिक्षा *</span></label>
-                <select required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent">
-                  <option value="">Select...</option><option>Studying in 12th</option><option>Completed 12th</option><option>Pursuing Bachelor's</option><option>Completed Bachelor's</option><option>Pursuing Master's</option><option>Completed Master's</option><option>Working Professional</option>
-                </select>
-              </div>
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">Interested Program *</span><span class="lang-hi">रुचि का कार्यक्रम *</span></label>
-                <select required class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent">
-                  <option value="">Select...</option><option>Korean Language (D-4-1)</option><option>Undergraduate (D-2-2)</option><option>Master's (D-2-3)</option><option>PhD</option><option>Not sure yet</option>
-                </select>
-              </div>
-            </div>
-            <div class="grid md:grid-cols-2 gap-4">
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">Preferred Intake</span><span class="lang-hi">पसंदीदा सत्र</span></label>
-                <select class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent">
-                  <option value="">Select...</option><option>March 2027</option><option>September 2027</option><option>March 2028</option><option>Not sure yet</option>
-                </select>
-              </div>
-              <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">How did you hear about us?</span><span class="lang-hi">हमारे बारे में कैसे पता चला?</span></label>
-                <select class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent">
-                  <option value="">Select...</option><option>Instagram</option><option>YouTube</option><option>Google Search</option><option>Friend/Family</option><option>WhatsApp Group</option><option>Other</option>
-                </select>
-              </div>
-            </div>
-            <div><label class="block text-sm font-medium text-gray-700 mb-1"><span class="lang-en">Any specific questions?</span><span class="lang-hi">कोई विशेष प्रश्न?</span></label><textarea rows="3" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:border-accent focus:ring-1 focus:ring-accent" placeholder="Tell us about your goals, questions, or concerns..."></textarea></div>
-            <button type="submit" class="w-full bg-accent hover:bg-accent-dark text-white font-semibold py-4 rounded-xl text-lg transition">
-              <span class="lang-en">Book My Free Counselling Session</span><span class="lang-hi">मेरा मुफ्त परामर्श बुक करें</span>
-            </button>
-            <p class="text-xs text-gray-400 text-center"><span class="lang-en">100% free. No hidden charges. We'll respond within 24 hours.</span><span class="lang-hi">100% मुफ्त। कोई छिपे शुल्क नहीं। 24 घंटे में जवाब।</span></p>
-          </form>
-          <div id="formSuccess" class="hidden bg-green-50 border border-green-200 rounded-2xl p-8 text-center">
-            <div class="text-4xl mb-4">✅</div>
-            <h3 class="text-xl font-bold text-navy mb-2"><span class="lang-en">Thank You!</span><span class="lang-hi">धन्यवाद!</span></h3>
-            <p class="text-gray-600"><span class="lang-en">We've received your request. Our counsellor will contact you within 24 hours on WhatsApp.</span><span class="lang-hi">हमें आपका अनुरोध मिल गया है। हमारे सलाहकार 24 घंटे में WhatsApp पर संपर्क करेंगे।</span></p>
+        <div class="row">
+          <div class="pill">⏱ First 24 hours</div>
+          <div>
+            <div><strong>Confirm your address</strong> (dorm/goshiwon/rent).</div>
+            <ul>
+              <li>Your address is needed for many steps later (ARC, contracts, delivery).</li>
+            </ul>
           </div>
         </div>
 
-        <!-- Contact Info -->
-        <div class="lg:col-span-2">
-          <h2 class="text-2xl font-bold text-navy mb-6"><span class="lang-en">Or Reach Us Directly</span><span class="lang-hi">या सीधे संपर्क करें</span></h2>
-          <div class="space-y-4">
-            <a href="https://wa.me/821040721415?text=Hi%2C%20I%27m%20interested%20in%20studying%20in%20South%20Korea" target="_blank" class="flex items-center gap-4 bg-whatsapp/5 border border-whatsapp/20 rounded-xl p-4 hover:bg-whatsapp/10 transition">
-              <div class="w-12 h-12 bg-whatsapp rounded-full flex items-center justify-center"><svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
-              <div><div class="font-semibold text-navy">WhatsApp</div><div class="text-sm text-gray-600">+82-10-4072-1415</div></div>
-            </a>
-            <div class="flex items-center gap-4 bg-gray-50 rounded-xl p-4">
-              <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center"><span class="text-accent text-xl">📧</span></div>
-              <div><div class="font-semibold text-navy">Email</div><div class="text-sm text-gray-600">info@kceducationconsultancy.com</div></div>
-            </div>
-            <div class="flex items-center gap-4 bg-gray-50 rounded-xl p-4">
-              <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center"><span class="text-accent text-xl">📞</span></div>
-              <div><div class="font-semibold text-navy">Phone</div><div class="text-sm text-gray-600">+82-10-4072-1415</div></div>
-            </div>
-            <div class="flex items-center gap-4 bg-gray-50 rounded-xl p-4">
-              <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center"><span class="text-accent text-xl">🕐</span></div>
-              <div><div class="font-semibold text-navy"><span class="lang-en">Hours</span><span class="lang-hi">समय</span></div><div class="text-sm text-gray-600">Mon - Fri: 9:00 AM - 7:00 PM (KST)</div></div>
-            </div>
-          </div>
-
-          <div class="mt-8">
-            <h3 class="font-bold text-navy mb-3"><span class="lang-en">Follow Us</span><span class="lang-hi">हमें फ़ॉलो करें</span></h3>
-            <div class="flex gap-3">
-              <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-accent hover:text-white transition text-gray-600"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-              <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-red-600 hover:text-white transition text-gray-600"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
-              <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white transition text-gray-600"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
-              <a href="#" class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-blue-700 hover:text-white transition text-gray-600"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
-            </div>
+        <div class="row">
+          <div class="pill">📅 Within 7 days</div>
+          <div>
+            <div><strong>Start these 3</strong>: ARC, phone, transportation.</div>
+            <ul>
+              <li>ARC: book an appointment / prepare documents</li>
+              <li>Phone: SIM/eSIM to use apps + receive verification SMS</li>
+              <li>Transportation: get a transit card (T-money) and set up maps</li>
+            </ul>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-</div>
 
-<!-- ========== FOOTER ========== -->
-<footer class="bg-navy text-white py-12">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6">
-    <div class="grid md:grid-cols-4 gap-8 mb-8">
-      <div>
-        <div class="flex items-center gap-2 mb-4">
-          <div class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center"><span class="font-bold text-sm">KC</span></div>
-          <span class="font-bold">Korea Connect</span>
+        <div class="row" style="margin-bottom:0;">
+          <div class="pill">🗓 Within 30 days</div>
+          <div>
+            <div><strong>Stabilize your life</strong>: bank, healthcare, part-time rules.</div>
+            <ul>
+              <li>Open bank account (rent, salary, transfers)</li>
+              <li>Learn how clinics/pharmacies work + basic insurance basics</li>
+              <li>Check legal part-time work conditions for your visa (D-2/D-4)</li>
+            </ul>
+          </div>
         </div>
-        <p class="text-sm text-white/60"><span class="lang-en">Your gateway to world-class education in South Korea. Based in Korea, serving Indian students.</span><span class="lang-hi">दक्षिण कोरिया में विश्वस्तरीय शिक्षा का आपका प्रवेशद्वार।</span></p>
-      </div>
-      <div>
-        <h4 class="font-semibold mb-3"><span class="lang-en">Quick Links</span><span class="lang-hi">त्वरित लिंक</span></h4>
-        <ul class="space-y-2 text-sm text-white/60">
-          <li><a onclick="showPage('why-korea')" class="hover:text-white cursor-pointer">Why Korea</a></li>
-          <li><a onclick="showPage('universities')" class="hover:text-white cursor-pointer">Universities</a></li>
-          <li><a onclick="showPage('scholarships')" class="hover:text-white cursor-pointer">Scholarships</a></li>
-          <li><a onclick="showPage('admissions')" class="hover:text-white cursor-pointer">Admissions & Visa</a></li>
-          <li><a onclick="showPage('stories')" class="hover:text-white cursor-pointer">Success Stories</a></li>
-          <li><a onclick="showPage('blog')" class="hover:text-white cursor-pointer">Blog & FAQ</a></li>
+
+        <div class="split">
+          <div class="mini">
+            <h3>What most students want</h3>
+            <p>Clear steps, simple language, and “what to do next” buttons.</p>
+          </div>
+          <div class="mini">
+            <h3>What causes the most stress</h3>
+            <p>Missing documents, late ARC booking, and confusing contracts.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card" aria-label="Must-have apps">
+        <h2>Must-have apps (install today)</h2>
+        <p class="muted" style="margin-top:0;">
+          You don’t need everything. Start with these for daily life:
+        </p>
+        <ul>
+          <li><strong>KakaoTalk</strong> — messaging (everyone uses it)</li>
+          <li><strong>Naver Map</strong> — navigation (often better locally)</li>
+          <li><strong>Coupang</strong> — shopping & delivery</li>
+          <li><strong>Translate app</strong> — quick help in stores/banks</li>
+          <li><strong>Public transport</strong> — T-money / transit info</li>
         </ul>
-      </div>
-      <div>
-        <h4 class="font-semibold mb-3"><span class="lang-en">Programs</span><span class="lang-hi">कार्यक्रम</span></h4>
-        <ul class="space-y-2 text-sm text-white/60">
-          <li>Korean Language (D-4-1)</li>
-          <li>Undergraduate (D-2-2)</li>
-          <li>Master's (D-2-3)</li>
-          <li>PhD Programs</li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="font-semibold mb-3"><span class="lang-en">Contact</span><span class="lang-hi">संपर्क</span></h4>
-        <ul class="space-y-2 text-sm text-white/60">
-          <li>📞 +82-10-4072-1415</li>
-          <li>📧 info@kceducationconsultancy.com</li>
-          <li>📍 South Korea</li>
-        </ul>
-      </div>
+        <p class="note">
+          Tip: If you don’t have Korean ID verification yet, some services may be limited.
+          That’s why <strong>ARC + phone</strong> come first.
+        </p>
+      </aside>
     </div>
-    <div class="border-t border-white/10 pt-6 text-center text-sm text-white/40">
-      © 2026 Korea Connect Education Consultancy. All rights reserved.
-    </div>
+
+    <section class="section" aria-label="Core steps">
+      <div class="section-title">
+        <h2>3 core steps (keep it simple)</h2>
+        <span class="tag">3 lines per step</span>
+      </div>
+
+      <div class="cards">
+        <article id="arc" class="info-card">
+          <div class="info-head">
+            <div class="left">
+              <div class="icon" aria-hidden="true">🪪</div>
+              <div>
+                <h3>1) ARC (Alien Registration Card)</h3>
+                <div class="hint">Why it matters: it unlocks phone, bank, part-time work, and many verifications.</div>
+              </div>
+            </div>
+          </div>
+
+          <ul>
+            <li><strong>Bring:</strong> passport, photo, your address info, and school documents (follow your university instructions).</li>
+            <li><strong>Common mistakes:</strong> booking too late, unclear address, missing documents.</li>
+            <li><strong>Quick tip:</strong> as soon as you know your address, start the ARC process.</li>
+          </ul>
+
+          <div class="info-actions">
+            <a class="chip primary" href="#" onclick="return false;">✅ ARC checklist (add your link)</a>
+            <a class="chip" href="#" onclick="return false;">🔗 Official ARC page (add your link)</a>
+          </div>
+
+          <div class="note">
+            Replace “add your link” with your official/partner links. Avoid copying text from other sites—summarize and link instead.
+          </div>
+        </article>
+
+        <article id="phone" class="info-card">
+          <div class="info-head">
+            <div class="left">
+              <div class="icon" aria-hidden="true">📱</div>
+              <div>
+                <h3>2) Phone plan (SIM / eSIM)</h3>
+                <div class="hint">Why it matters: many apps require SMS verification and a local number.</div>
+              </div>
+            </div>
+          </div>
+
+          <ul>
+            <li><strong>Choose:</strong> SIM (USIM) or eSIM. Many students start with an <strong>MVNO (budget plan)</strong>.</li>
+            <li><strong>Common mistakes:</strong> hidden contract terms, expensive add-ons, identity verification not working.</li>
+            <li><strong>Quick tip:</strong> keep your plan flexible until your ARC is issued.</li>
+          </ul>
+
+          <div class="info-actions">
+            <a class="chip primary" href="#" onclick="return false;">📌 Phone setup checklist (add link)</a>
+            <a class="chip" href="#" onclick="return false;">💡 Budget plan tips (add link)</a>
+          </div>
+        </article>
+
+        <article id="bank" class="info-card">
+          <div class="info-head">
+            <div class="left">
+              <div class="icon" aria-hidden="true">🏦</div>
+              <div>
+                <h3>3) Bank account</h3>
+                <div class="hint">Why it matters: rent payments, salary for part-time work, and easier transfers.</div>
+              </div>
+            </div>
+          </div>
+
+          <ul>
+            <li><strong>Prepare:</strong> passport, local phone number, address info, and your school documents (varies by bank).</li>
+            <li><strong>Common mistakes:</strong> visiting without required documents, language barriers, long waits.</li>
+            <li><strong>Quick tip:</strong> ask your university if they recommend a nearby branch used to international students.</li>
+          </ul>
+
+          <div class="info-actions">
+            <a class="chip primary" href="#" onclick="return false;">🏦 Bank visit checklist (add link)</a>
+            <a class="chip" href="#" onclick="return false;">💸 Transfer/Remittance tips (add link)</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="banner" aria-label="Scam prevention">
+      <h3>🚨 Scam & mistake alerts (read this once)</h3>
+      <div class="muted">If something feels “too easy” or “urgent,” pause and double-check.</div>
+      <ul>
+        <li><strong>Housing deposit scams:</strong> never send a deposit before verifying the place and contract.</li>
+        <li><strong>Visa/ARC “agency” scams:</strong> only use official channels or trusted university support.</li>
+        <li><strong>Illegal part-time traps:</strong> avoid offers that push you to break visa work rules.</li>
+      </ul>
+      <div class="info-actions" style="margin-top:10px;">
+        <a class="chip danger" href="#" onclick="return false;">🧾 Scam checklist (add link)</a>
+      </div>
+    </section>
+
+    <section class="help" aria-label="Get help">
+      <div>
+        <strong>Stuck? Ask in 1 minute.</strong>
+        <div class="small">Pick your situation and contact support (KakaoTalk / WhatsApp / Email).</div>
+      </div>
+      <div class="actions">
+        <span class="select">Situation:
+          <select aria-label="Situation selector" style="margin-left:8px; background:transparent; color:var(--text); border:1px solid rgba(255,255,255,.18); border-radius:10px; padding:6px 8px;">
+            <option>Pre-arrival</option>
+            <option>After arrival</option>
+            <option>ARC / Visa</option>
+            <option>Housing</option>
+            <option>Part-time work</option>
+          </select>
+        </span>
+        <a class="chip primary" href="#" onclick="return false;">💬 Chat (add link)</a>
+        <a class="chip" href="#" onclick="return false;">✉️ Email (add link)</a>
+      </div>
+    </section>
+
+    <footer>
+      <div><strong>Note:</strong> Requirements can vary by visa type, school, and local office. Always confirm with official sources and your university.</div>
+      <div style="margin-top:6px;">© Your Organization · Simple guide for international students in Korea</div>
+    </footer>
   </div>
-</footer>
-
-<!-- ========== FLOATING WHATSAPP ========== -->
-<a href="https://wa.me/821040721415?text=Hi%2C%20I%27m%20interested%20in%20studying%20in%20South%20Korea.%20Can%20you%20help%3F" target="_blank" class="fixed bottom-6 right-6 z-50 bg-whatsapp hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition group">
-  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-  <span class="absolute right-16 bg-gray-800 text-white text-sm px-3 py-1 rounded-lg opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Chat with us</span>
-</a>
-
-<!-- ========== JAVASCRIPT ========== -->
-<script>
-// Page Navigation
-function showPage(pageId) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-  const target = document.getElementById('page-' + pageId);
-  if (target) target.classList.add('active');
-
-  // Update active nav link
-  document.querySelectorAll('.nav-link').forEach(link => {
-    link.classList.toggle('active', link.dataset.page === pageId);
-  });
-
-  // Scroll to top
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
-// Language Toggle
-let isHindi = false;
-function toggleLang() {
-  isHindi = !isHindi;
-  document.body.classList.toggle('hindi', isHindi);
-  document.getElementById('langToggle').textContent = isHindi ? 'हिं / EN' : 'EN / हिं';
-}
-
-// Dropdown Navigation
-function toggleDropdown(id) {
-  const dropdown = document.getElementById(id);
-  const menu = dropdown.querySelector('.dropdown-menu');
-  const arrow = dropdown.querySelector('.dropdown-arrow');
-  const isOpen = menu.classList.contains('open');
-
-  // Close all dropdowns first
-  closeDropdowns();
-
-  // Toggle the clicked one
-  if (!isOpen) {
-    menu.classList.add('open');
-    arrow.style.transform = 'rotate(180deg)';
-  }
-}
-
-function closeDropdowns() {
-  document.querySelectorAll('.dropdown-menu').forEach(m => m.classList.remove('open'));
-  document.querySelectorAll('.dropdown-arrow').forEach(a => a.style.transform = '');
-}
-
-// Close dropdowns when clicking outside
-document.addEventListener('click', (e) => {
-  if (!e.target.closest('.dropdown')) closeDropdowns();
-});
-
-// Mobile Menu
-function toggleMobileMenu() {
-  document.getElementById('mobileMenu').classList.toggle('open');
-}
-
-// University Filter
-function filterUni(tier) {
-  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-  event.target.classList.add('active');
-
-  document.querySelectorAll('.uni-card').forEach(card => {
-    if (tier === 'all') {
-      card.style.display = 'block';
-    } else {
-      card.style.display = card.dataset.tier.includes(tier) ? 'block' : 'none';
-    }
-  });
-}
-
-// Form Submit
-function handleSubmit(e) {
-  e.preventDefault();
-  document.getElementById('contactForm').style.display = 'none';
-  document.getElementById('formSuccess').classList.remove('hidden');
-}
-
-// Scroll-triggered reveal animations
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-    }
-  });
-}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .fade-in').forEach(el => revealObserver.observe(el));
-
-// Animated stat counters
-function animateCounter(el, target, suffix = '') {
-  let current = 0;
-  const increment = target / 40;
-  const timer = setInterval(() => {
-    current += increment;
-    if (current >= target) { current = target; clearInterval(timer); }
-    el.textContent = Math.floor(current) + suffix;
-  }, 30);
-}
-
-const counterObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting && !entry.target.dataset.counted) {
-      entry.target.dataset.counted = 'true';
-      const el = entry.target;
-      const text = el.textContent.trim();
-      if (text === '15+') animateCounter(el, 15, '+');
-      else if (text === '100+') animateCounter(el, 100, '+');
-      else if (text === '100%') animateCounter(el, 100, '%');
-    }
-  });
-}, { threshold: 0.5 });
-document.querySelectorAll('.stat-card .text-3xl').forEach(el => {
-  if (['15+', '100+', '100%'].includes(el.textContent.trim())) counterObserver.observe(el);
-});
-
-// Cost Calculator
-function updateCalc() {
-  const level = document.getElementById('calcLevel').value;
-  const scholarship = parseInt(document.getElementById('calcScholarship').value);
-  const tier = document.getElementById('calcTier').value;
-
-  document.getElementById('scholarshipVal').textContent = scholarship + '%';
-
-  // Base tuition (lakhs)
-  const tuition = { top: { ug: 5, ms: 5.5, phd: 0, lang: 3 }, mid: { ug: 3.5, ms: 4, phd: 0, lang: 2.5 }, affordable: { ug: 2.5, ms: 3, phd: 0, lang: 1.5 } };
-  const living = 4.5;
-
-  const baseTuition = tuition[tier][level] || 4;
-  const netTuition = baseTuition * (1 - scholarship / 100);
-  const total = netTuition + living;
-
-  const usCost = level === 'phd' ? 20 : 35;
-  const ukCost = level === 'phd' ? 18 : 28;
-  const caCost = level === 'phd' ? 15 : 22;
-
-  document.getElementById('calcResult').textContent = '₹' + total.toFixed(1) + 'L';
-  document.getElementById('calcKR').textContent = '₹' + total.toFixed(1) + 'L';
-  document.getElementById('calcUS').textContent = '₹' + usCost + 'L';
-  document.getElementById('calcUK').textContent = '₹' + ukCost + 'L';
-  document.getElementById('calcCA').textContent = '₹' + caCost + 'L';
-
-  const saving = (usCost - total).toFixed(1);
-  document.getElementById('calcSaving').textContent = '₹' + saving + 'L/year';
-  if (document.getElementById('calcSavingHi')) document.getElementById('calcSavingHi').textContent = '₹' + saving + ' लाख/साल';
-}
-updateCalc();
-
-// FAQ Toggle
-function toggleFaq(btn) {
-  const content = btn.nextElementSibling;
-  const arrow = btn.querySelector('.faq-arrow');
-  const isOpen = content.classList.contains('open');
-  // Close all
-  document.querySelectorAll('.accordion-content').forEach(c => c.classList.remove('open'));
-  document.querySelectorAll('.faq-arrow').forEach(a => a.style.transform = '');
-  // Open clicked (if was closed)
-  if (!isOpen) {
-    content.classList.add('open');
-    arrow.style.transform = 'rotate(180deg)';
-  }
-}
-
-// Close mobile menu on clicking outside
-document.addEventListener('click', (e) => {
-  const menu = document.getElementById('mobileMenu');
-  if (menu.classList.contains('open') && !menu.contains(e.target) && !e.target.closest('button')) {
-    menu.classList.remove('open');
-  }
-});
-</script>
-
 </body>
 </html>
