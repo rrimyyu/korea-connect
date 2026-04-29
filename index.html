@@ -1,507 +1,544 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Korea Student Starter Guide — First 7 Days</title>
-  <meta name="description" content="A super simple, student-friendly guide to the first steps after arriving in Korea: ARC, phone, and bank." />
-  <style>
-    :root{
-      --bg:#0b1220;
-      --card:#111a2e;
-      --card2:#0f1730;
-      --text:#eaf0ff;
-      --muted:#b9c3e6;
-      --accent:#7aa8ff;
-      --accent2:#55e0c4;
-      --danger:#ff6b7a;
-      --border:rgba(255,255,255,.10);
-      --shadow: 0 10px 30px rgba(0,0,0,.35);
-      --radius:18px;
-      --max: 980px;
-      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
-    }
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      font-family:var(--font);
-      background: radial-gradient(1200px 700px at 20% 0%, rgba(122,168,255,.18), transparent 60%),
-                  radial-gradient(900px 600px at 90% 20%, rgba(85,224,196,.12), transparent 55%),
-                  var(--bg);
-      color:var(--text);
-      line-height:1.55;
-    }
-    a{color:inherit}
-    .wrap{max-width:var(--max); margin:0 auto; padding:24px}
-    header{
-      padding:24px 0 10px;
-    }
-    .badge{
-      display:inline-flex; gap:8px; align-items:center;
-      padding:6px 10px; border:1px solid var(--border);
-      border-radius:999px; color:var(--muted);
-      background:rgba(255,255,255,.03);
-      font-size:13px;
-    }
-    h1{
-      margin:14px 0 8px;
-      font-size: clamp(26px, 3.4vw, 42px);
-      letter-spacing:-0.02em;
-    }
-    .subtitle{
-      margin:0 0 18px;
-      color:var(--muted);
-      font-size: clamp(14px, 1.6vw, 18px);
-    }
-
-    .quick-actions{
-      display:grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap:12px;
-      margin:18px 0 10px;
-    }
-    .btn{
-      display:flex; align-items:center; justify-content:space-between;
-      padding:14px 14px;
-      border-radius:var(--radius);
-      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
-      border:1px solid var(--border);
-      box-shadow:var(--shadow);
-      text-decoration:none;
-      transition: transform .12s ease, border-color .12s ease, background .12s ease;
-      min-height:64px;
-    }
-    .btn:hover{ transform: translateY(-1px); border-color: rgba(122,168,255,.5);}
-    .btn .left{display:flex; gap:10px; align-items:center}
-    .icon{
-      width:38px; height:38px; border-radius:12px;
-      display:grid; place-items:center;
-      background:rgba(122,168,255,.12);
-      border:1px solid rgba(122,168,255,.25);
-      font-size:18px;
-    }
-    .btn .title{font-weight:700}
-    .btn .desc{font-size:12.5px; color:var(--muted); margin-top:2px}
-    .arrow{opacity:.9}
-
-    .grid{
-      display:grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap:14px;
-      margin-top:18px;
-      align-items:start;
-    }
-    .card{
-      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
-      border:1px solid var(--border);
-      border-radius:var(--radius);
-      box-shadow:var(--shadow);
-      padding:16px;
-    }
-    .card h2{
-      margin:0 0 10px;
-      font-size:18px;
-      letter-spacing:-0.01em;
-    }
-    .timeline .row{
-      display:flex; gap:12px;
-      padding:12px;
-      border-radius:14px;
-      background:rgba(255,255,255,.03);
-      border:1px solid rgba(255,255,255,.06);
-      margin-bottom:10px;
-    }
-    .pill{
-      flex:0 0 auto;
-      font-weight:800;
-      font-size:12px;
-      padding:6px 10px;
-      border-radius:999px;
-      border:1px solid rgba(255,255,255,.12);
-      background:rgba(255,255,255,.04);
-      color:var(--text);
-      height:max-content;
-    }
-    ul{margin:6px 0 0 18px; padding:0}
-    li{margin:4px 0; color:var(--muted)}
-    .muted{color:var(--muted)}
-    .split{
-      display:grid;
-      grid-template-columns: 1fr 1fr;
-      gap:10px;
-      margin-top:10px;
-    }
-    .mini{
-      padding:12px;
-      border-radius:14px;
-      background:rgba(255,255,255,.03);
-      border:1px solid rgba(255,255,255,.06);
-    }
-    .mini h3{
-      margin:0 0 6px; font-size:14.5px;
-    }
-    .mini p{margin:0; color:var(--muted); font-size:13px}
-
-    .section{
-      margin-top:14px;
-    }
-    .section-title{
-      display:flex; align-items:center; justify-content:space-between;
-      gap:10px;
-      margin:0 0 10px;
-    }
-    .section-title h2{margin:0; font-size:18px}
-    .tag{
-      font-size:12px;
-      padding:5px 10px;
-      border-radius:999px;
-      border:1px solid rgba(85,224,196,.25);
-      background:rgba(85,224,196,.10);
-      color:var(--text);
-    }
-
-    .cards{
-      display:grid;
-      grid-template-columns: 1fr;
-      gap:12px;
-    }
-    .info-card{
-      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
-      border:1px solid rgba(255,255,255,.10);
-      border-radius:var(--radius);
-      padding:16px;
-    }
-    .info-head{
-      display:flex; gap:12px; align-items:flex-start; justify-content:space-between;
-      margin-bottom:8px;
-    }
-    .info-head .left{
-      display:flex; gap:10px; align-items:flex-start;
-    }
-    .info-head h3{
-      margin:0;
-      font-size:16px;
-      letter-spacing:-0.01em;
-    }
-    .info-head .hint{
-      margin:3px 0 0;
-      font-size:13px;
-      color:var(--muted);
-    }
-    .info-actions{
-      display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;
-    }
-    .chip{
-      display:inline-flex; align-items:center; gap:8px;
-      font-size:12.5px;
-      padding:8px 10px;
-      border-radius:999px;
-      border:1px solid rgba(255,255,255,.14);
-      background:rgba(255,255,255,.04);
-      color:var(--text);
-      text-decoration:none;
-    }
-    .chip:hover{border-color: rgba(122,168,255,.5)}
-    .danger{
-      border-color: rgba(255,107,122,.35);
-      background: rgba(255,107,122,.10);
-    }
-    .danger:hover{border-color: rgba(255,107,122,.6)}
-    .note{
-      font-size:12.5px; color:var(--muted); margin-top:10px;
-    }
-
-    .banner{
-      margin-top:14px;
-      padding:14px 16px;
-      border-radius:var(--radius);
-      border:1px solid rgba(255,107,122,.35);
-      background: linear-gradient(180deg, rgba(255,107,122,.16), rgba(255,107,122,.06));
-      box-shadow:var(--shadow);
-    }
-    .banner h3{margin:0 0 6px; font-size:16px}
-    .banner ul{margin:6px 0 0 18px}
-    .banner li{color:rgba(255,255,255,.85)}
-    footer{
-      margin:18px 0 30px;
-      padding-top:12px;
-      color:var(--muted);
-      font-size:12.5px;
-      opacity:.95;
-    }
-    .help{
-      margin-top:14px;
-      display:flex;
-      flex-wrap:wrap;
-      align-items:center;
-      justify-content:space-between;
-      gap:10px;
-      padding:14px 16px;
-      border-radius:var(--radius);
-      border:1px solid rgba(122,168,255,.28);
-      background: rgba(122,168,255,.10);
-      box-shadow:var(--shadow);
-    }
-    .help strong{font-size:14.5px}
-    .help .small{color:var(--muted); font-size:13px; margin-top:2px}
-    .help .actions{display:flex; gap:8px; flex-wrap:wrap}
-    .primary{
-      border-color: rgba(122,168,255,.55);
-      background: rgba(122,168,255,.18);
-    }
-    .primary:hover{border-color: rgba(122,168,255,.8)}
-    .select{
-      display:flex; align-items:center; gap:8px;
-      font-size:12.5px;
-      padding:8px 10px;
-      border-radius:999px;
-      border:1px solid rgba(255,255,255,.14);
-      background: rgba(255,255,255,.04);
-      color:var(--text);
-    }
-
-    @media (max-width: 860px){
-      .quick-actions{grid-template-columns:1fr}
-      .grid{grid-template-columns:1fr}
-      .split{grid-template-columns:1fr}
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Korea Connect — Website Redesign Brief</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { font-family: 'Inter', sans-serif; }
+@media print { .no-print { display: none; } .page-break { page-break-before: always; } body { font-size: 11px; } }
+</style>
 </head>
+<body class="bg-white text-gray-800 max-w-4xl mx-auto px-6 py-12">
 
-<body>
-  <div class="wrap">
-    <header>
-      <div class="badge">🇰🇷 Korea Starter Guide · For International Students</div>
-      <h1>First 7 Days in Korea: Your Simple Survival Checklist</h1>
-      <p class="subtitle">
-        Feeling overwhelmed? You’re not alone. This page shows the <strong>3 essential things</strong> that unlock everything
-        (phone, bank, part-time work), plus what to do in the first <strong>24 hours / 7 days / 30 days</strong>.
-      </p>
-
-      <nav class="quick-actions" aria-label="Quick actions">
-        <a class="btn" href="#arc">
-          <div class="left">
-            <div class="icon">🪪</div>
-            <div>
-              <div class="title">Apply for ARC</div>
-              <div class="desc">Alien Registration Card (must-have)</div>
-            </div>
-          </div>
-          <div class="arrow">→</div>
-        </a>
-
-        <a class="btn" href="#phone">
-          <div class="left">
-            <div class="icon">📱</div>
-            <div>
-              <div class="title">Get a Phone Plan</div>
-              <div class="desc">SIM/eSIM + ID verification tips</div>
-            </div>
-          </div>
-          <div class="arrow">→</div>
-        </a>
-
-        <a class="btn" href="#bank">
-          <div class="left">
-            <div class="icon">🏦</div>
-            <div>
-              <div class="title">Open a Bank Account</div>
-              <div class="desc">Salary, rent, transfers made easy</div>
-            </div>
-          </div>
-          <div class="arrow">→</div>
-        </a>
-      </nav>
-    </header>
-
-    <div class="grid">
-      <section class="card timeline" aria-label="Timeline">
-        <h2>Do this by time (super simple)</h2>
-
-        <div class="row">
-          <div class="pill">⏱ First 24 hours</div>
-          <div>
-            <div><strong>Confirm your address</strong> (dorm/goshiwon/rent).</div>
-            <ul>
-              <li>Your address is needed for many steps later (ARC, contracts, delivery).</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="pill">📅 Within 7 days</div>
-          <div>
-            <div><strong>Start these 3</strong>: ARC, phone, transportation.</div>
-            <ul>
-              <li>ARC: book an appointment / prepare documents</li>
-              <li>Phone: SIM/eSIM to use apps + receive verification SMS</li>
-              <li>Transportation: get a transit card (T-money) and set up maps</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="row" style="margin-bottom:0;">
-          <div class="pill">🗓 Within 30 days</div>
-          <div>
-            <div><strong>Stabilize your life</strong>: bank, healthcare, part-time rules.</div>
-            <ul>
-              <li>Open bank account (rent, salary, transfers)</li>
-              <li>Learn how clinics/pharmacies work + basic insurance basics</li>
-              <li>Check legal part-time work conditions for your visa (D-2/D-4)</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="split">
-          <div class="mini">
-            <h3>What most students want</h3>
-            <p>Clear steps, simple language, and “what to do next” buttons.</p>
-          </div>
-          <div class="mini">
-            <h3>What causes the most stress</h3>
-            <p>Missing documents, late ARC booking, and confusing contracts.</p>
-          </div>
-        </div>
-      </section>
-
-      <aside class="card" aria-label="Must-have apps">
-        <h2>Must-have apps (install today)</h2>
-        <p class="muted" style="margin-top:0;">
-          You don’t need everything. Start with these for daily life:
-        </p>
-        <ul>
-          <li><strong>KakaoTalk</strong> — messaging (everyone uses it)</li>
-          <li><strong>Naver Map</strong> — navigation (often better locally)</li>
-          <li><strong>Coupang</strong> — shopping & delivery</li>
-          <li><strong>Translate app</strong> — quick help in stores/banks</li>
-          <li><strong>Public transport</strong> — T-money / transit info</li>
-        </ul>
-        <p class="note">
-          Tip: If you don’t have Korean ID verification yet, some services may be limited.
-          That’s why <strong>ARC + phone</strong> come first.
-        </p>
-      </aside>
+<!-- Header -->
+<div class="border-b-2 border-gray-900 pb-6 mb-10">
+  <div class="flex items-center gap-3 mb-4">
+    <div class="w-10 h-10 bg-[#0A1F44] rounded-lg flex items-center justify-center">
+      <span class="text-white font-bold text-sm">KC</span>
     </div>
-
-    <section class="section" aria-label="Core steps">
-      <div class="section-title">
-        <h2>3 core steps (keep it simple)</h2>
-        <span class="tag">3 lines per step</span>
-      </div>
-
-      <div class="cards">
-        <article id="arc" class="info-card">
-          <div class="info-head">
-            <div class="left">
-              <div class="icon" aria-hidden="true">🪪</div>
-              <div>
-                <h3>1) ARC (Alien Registration Card)</h3>
-                <div class="hint">Why it matters: it unlocks phone, bank, part-time work, and many verifications.</div>
-              </div>
-            </div>
-          </div>
-
-          <ul>
-            <li><strong>Bring:</strong> passport, photo, your address info, and school documents (follow your university instructions).</li>
-            <li><strong>Common mistakes:</strong> booking too late, unclear address, missing documents.</li>
-            <li><strong>Quick tip:</strong> as soon as you know your address, start the ARC process.</li>
-          </ul>
-
-          <div class="info-actions">
-            <a class="chip primary" href="#" onclick="return false;">✅ ARC checklist (add your link)</a>
-            <a class="chip" href="#" onclick="return false;">🔗 Official ARC page (add your link)</a>
-          </div>
-
-          <div class="note">
-            Replace “add your link” with your official/partner links. Avoid copying text from other sites—summarize and link instead.
-          </div>
-        </article>
-
-        <article id="phone" class="info-card">
-          <div class="info-head">
-            <div class="left">
-              <div class="icon" aria-hidden="true">📱</div>
-              <div>
-                <h3>2) Phone plan (SIM / eSIM)</h3>
-                <div class="hint">Why it matters: many apps require SMS verification and a local number.</div>
-              </div>
-            </div>
-          </div>
-
-          <ul>
-            <li><strong>Choose:</strong> SIM (USIM) or eSIM. Many students start with an <strong>MVNO (budget plan)</strong>.</li>
-            <li><strong>Common mistakes:</strong> hidden contract terms, expensive add-ons, identity verification not working.</li>
-            <li><strong>Quick tip:</strong> keep your plan flexible until your ARC is issued.</li>
-          </ul>
-
-          <div class="info-actions">
-            <a class="chip primary" href="#" onclick="return false;">📌 Phone setup checklist (add link)</a>
-            <a class="chip" href="#" onclick="return false;">💡 Budget plan tips (add link)</a>
-          </div>
-        </article>
-
-        <article id="bank" class="info-card">
-          <div class="info-head">
-            <div class="left">
-              <div class="icon" aria-hidden="true">🏦</div>
-              <div>
-                <h3>3) Bank account</h3>
-                <div class="hint">Why it matters: rent payments, salary for part-time work, and easier transfers.</div>
-              </div>
-            </div>
-          </div>
-
-          <ul>
-            <li><strong>Prepare:</strong> passport, local phone number, address info, and your school documents (varies by bank).</li>
-            <li><strong>Common mistakes:</strong> visiting without required documents, language barriers, long waits.</li>
-            <li><strong>Quick tip:</strong> ask your university if they recommend a nearby branch used to international students.</li>
-          </ul>
-
-          <div class="info-actions">
-            <a class="chip primary" href="#" onclick="return false;">🏦 Bank visit checklist (add link)</a>
-            <a class="chip" href="#" onclick="return false;">💸 Transfer/Remittance tips (add link)</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="banner" aria-label="Scam prevention">
-      <h3>🚨 Scam & mistake alerts (read this once)</h3>
-      <div class="muted">If something feels “too easy” or “urgent,” pause and double-check.</div>
-      <ul>
-        <li><strong>Housing deposit scams:</strong> never send a deposit before verifying the place and contract.</li>
-        <li><strong>Visa/ARC “agency” scams:</strong> only use official channels or trusted university support.</li>
-        <li><strong>Illegal part-time traps:</strong> avoid offers that push you to break visa work rules.</li>
-      </ul>
-      <div class="info-actions" style="margin-top:10px;">
-        <a class="chip danger" href="#" onclick="return false;">🧾 Scam checklist (add link)</a>
-      </div>
-    </section>
-
-    <section class="help" aria-label="Get help">
-      <div>
-        <strong>Stuck? Ask in 1 minute.</strong>
-        <div class="small">Pick your situation and contact support (KakaoTalk / WhatsApp / Email).</div>
-      </div>
-      <div class="actions">
-        <span class="select">Situation:
-          <select aria-label="Situation selector" style="margin-left:8px; background:transparent; color:var(--text); border:1px solid rgba(255,255,255,.18); border-radius:10px; padding:6px 8px;">
-            <option>Pre-arrival</option>
-            <option>After arrival</option>
-            <option>ARC / Visa</option>
-            <option>Housing</option>
-            <option>Part-time work</option>
-          </select>
-        </span>
-        <a class="chip primary" href="#" onclick="return false;">💬 Chat (add link)</a>
-        <a class="chip" href="#" onclick="return false;">✉️ Email (add link)</a>
-      </div>
-    </section>
-
-    <footer>
-      <div><strong>Note:</strong> Requirements can vary by visa type, school, and local office. Always confirm with official sources and your university.</div>
-      <div style="margin-top:6px;">© Your Organization · Simple guide for international students in Korea</div>
-    </footer>
+    <div>
+      <h1 class="text-2xl font-bold text-gray-900">Korea Connect — Website Redesign Brief</h1>
+      <p class="text-sm text-gray-500">Prepared April 2026 | For internal team review</p>
+    </div>
   </div>
+  <p class="text-gray-600 text-sm">This document summarizes the new website prototype — what was built, why, and what the Korea team needs to provide to make it production-ready.</p>
+</div>
+
+<!-- TOC -->
+<div class="bg-gray-50 rounded-xl p-6 mb-10">
+  <h2 class="font-bold text-sm uppercase tracking-wider text-gray-400 mb-3">Contents</h2>
+  <ol class="text-sm text-gray-700 space-y-1.5">
+    <li><a href="#prototype" class="text-[#0891B2] hover:underline">1. How to View the Prototype</a></li>
+    <li><a href="#what-changed" class="text-[#0891B2] hover:underline">2. What Changed & Why</a></li>
+    <li><a href="#principles" class="text-[#0891B2] hover:underline">3. Design Principles (Summary)</a></li>
+    <li><a href="#site-structure" class="text-[#0891B2] hover:underline">4. Site Structure — 9 Pages</a></li>
+    <li><a href="#homepage-flow" class="text-[#0891B2] hover:underline">5. Homepage Flow (Section by Section)</a></li>
+    <li><a href="#korea-angle" class="text-[#0891B2] hover:underline">6. "Team Based in Korea" — Our Biggest Advantage</a></li>
+    <li><a href="#personas" class="text-[#0891B2] hover:underline">7. Who We're Designing For</a></li>
+    <li><a href="#placeholder" class="text-[#0891B2] hover:underline">8. What's Real vs. Placeholder</a></li>
+    <li><a href="#action-items" class="text-[#0891B2] hover:underline">9. Content Needed from Korea Team (Action Items)</a></li>
+    <li><a href="#data" class="text-[#0891B2] hover:underline">10. Key Data Used on Site</a></li>
+  </ol>
+</div>
+
+<!-- 1. Prototype -->
+<section id="prototype" class="mb-12">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">1</span>
+    How to View the Prototype
+  </h2>
+  <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+    <p class="text-sm text-gray-700 mb-3">The prototype is a single HTML file. No installation, no server, no internet required (after first load).</p>
+    <ol class="text-sm text-gray-700 space-y-2">
+      <li><strong>Step 1:</strong> Open the file <code class="bg-gray-100 px-2 py-0.5 rounded text-xs">index.html</code> in any browser (Chrome recommended)</li>
+      <li><strong>Step 2:</strong> Click through all 9 pages using the top navigation</li>
+      <li><strong>Step 3:</strong> Try the EN/Hindi toggle (top-right button)</li>
+      <li><strong>Step 4:</strong> Try the cost calculator on the homepage (scroll down to the slider section)</li>
+      <li><strong>Step 5:</strong> Test on mobile — open Chrome DevTools (F12) → toggle device toolbar</li>
+    </ol>
+    <p class="text-xs text-gray-500 mt-3">Tech: Tailwind CSS via CDN, vanilla JavaScript, Google Fonts. Single file, ~1800 lines.</p>
+  </div>
+</section>
+
+<!-- 2. What Changed -->
+<section id="what-changed" class="mb-12">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">2</span>
+    What Changed & Why
+  </h2>
+  <p class="text-sm text-gray-600 mb-4">This is a full redesign based on competitor research (StudyInKorea.in, Scholyfy), design best practices (Intechnic), and Indian student persona research.</p>
+
+  <div class="space-y-3">
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>"Team in Korea" as the core message</strong> — appears in 9 places across the site. This is our single biggest trust differentiator. No other India-focused consultancy has a permanent team in Korea.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>Interactive cost calculator</strong> — students pick program level, scholarship %, university tier → see live cost estimate compared to US/UK/Canada.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>Parents section</strong> — dedicated section addressing safety, food (veg/halal/Jain), degree recognition, and ROI. Includes parent video testimonial placeholder.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>Video placements</strong> — hero background video, "Why Korea in 90 Seconds" embed, parent testimonial video, 3 student vlog placeholders.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>Korea vs. alternatives</strong> — comparison cards: Korea vs USA, Canada, Germany, Japan with pros/cons.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>Multicultural testimonials</strong> — 6 students representing Mumbai, Delhi, Lucknow (Muslim), Chennai (Tamil vegetarian), Pune, Shillong (Northeast). India is not one persona.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>Blog + FAQ page</strong> — 6 article cards (GKS guide, cost breakdown, SOP writing, Korea vs Canada, food guide, D-10 visa) + 8 expandable FAQ questions.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-green-50 rounded-lg p-4">
+      <span class="text-green-600 font-bold text-sm mt-0.5">NEW</span>
+      <div class="text-sm"><strong>Free guide lead magnet</strong> — "Download: Complete Guide to Studying in Korea (2026)" with email capture form.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+      <span class="text-amber-600 font-bold text-sm mt-0.5">CHANGED</span>
+      <div class="text-sm"><strong>Navigation simplified</strong> — from 9 flat links to 4 items (Home, Why Korea, Programs dropdown, Resources dropdown). Cleaner, more scannable.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-amber-50 rounded-lg p-4">
+      <span class="text-amber-600 font-bold text-sm mt-0.5">CHANGED</span>
+      <div class="text-sm"><strong>"How It Works" redesigned</strong> — from flat 5-column grid to animated vertical timeline with details at each step.</div>
+    </div>
+    <div class="flex items-start gap-3 bg-red-50 rounded-lg p-4">
+      <span class="text-red-600 font-bold text-sm mt-0.5">REMOVED</span>
+      <div class="text-sm"><strong>Services grid removed from homepage</strong> — "SOP Writing", "Visa Processing" as feature cards was selling features, not answering objections. These details live on inner pages now.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Design Principles -->
+<section id="principles" class="mb-12 page-break">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">3</span>
+    Design Principles
+  </h2>
+  <p class="text-sm text-gray-600 mb-4">These 12 rules govern every design decision. If something on the site seems odd, check it against these first.</p>
+
+  <div class="grid grid-cols-2 gap-3">
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">1. One Job Per Section</div>
+      <p class="text-xs text-gray-500">Every section makes one point or drives one action. No multi-purpose sections.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">2. Scannable in 3 Seconds</div>
+      <p class="text-xs text-gray-500">Students browse on phones. One headline, one supporting line, one visual per section.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">3. Numbers Before Words</div>
+      <p class="text-xs text-gray-500">"₹6-10L/year" beats "affordable." "QS #38" beats "prestigious." Data first.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">4. Answer Objections, Not Features</div>
+      <p class="text-xs text-gray-500">Kill doubts: "Why not US?", "Is it safe?", "Will my degree count?" — not list services.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">5. Parent-Proof</div>
+      <p class="text-xs text-gray-500">Parents co-decide. Safety, ROI, food, recognition — prominent, not buried.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">6. Progressive Disclosure</div>
+      <p class="text-xs text-gray-500">Homepage = hook. Inner pages = depth. Don't dump everything in one scroll.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">7. One CTA Per Section</div>
+      <p class="text-xs text-gray-500">WhatsApp floating always there, but each section has ONE clear next step.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">8. Trust Before Ask</div>
+      <p class="text-xs text-gray-500">Show proof (testimonials, stats, logos) before asking for email or phone.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">9. Mobile-First</div>
+      <p class="text-xs text-gray-500">60%+ traffic will be mobile from India. Large tap targets, no tiny text.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">10. Whitespace = Trust</div>
+      <p class="text-xs text-gray-500">Dense pages feel scammy in consultancy. Generous spacing = premium.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">11. India Is Not One Student</div>
+      <p class="text-xs text-gray-500">Tier 1 metros (ROI-driven) to Tier 2/3 (Hindi-first, K-culture driven). No elitism.</p>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="font-bold text-sm text-gray-900 mb-1">12. Cultural Sensitivity</div>
+      <p class="text-xs text-gray-500">Diverse testimonials. Veg/halal/Jain food. Hindi as trust signal, not feature.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Site Structure -->
+<section id="site-structure" class="mb-12">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">4</span>
+    Site Structure — 9 Pages
+  </h2>
+
+  <div class="space-y-2">
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">1</span>
+      <div><div class="font-bold text-sm">Homepage</div><p class="text-xs text-gray-500">Hero → Stats → Why Korea → Video → Timeline → Universities → Cost Calculator → Cost Table → Stories → Parents → Free Guide → CTA</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">2</span>
+      <div><div class="font-bold text-sm">Why Korea</div><p class="text-xs text-gray-500">Deep-dive: cost breakdown, QS rankings, careers (Samsung/Hyundai/LG), D-10 visa, safety, K-culture, Korea vs 4 alternatives, student life, Study Korea 300K</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">3</span>
+      <div><div class="font-bold text-sm">Universities</div><p class="text-xs text-gray-500">8 partner university cards with filter tabs (Top/Mid/Language), tuition, scholarships, English programs section</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">4</span>
+      <div><div class="font-bold text-sm">Scholarships</div><p class="text-xs text-gray-500">GKS deep-dive (78 India seats, ₹85K/month stipend), university merit scholarships, research assistantships, comparison table</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">5</span>
+      <div><div class="font-bold text-sm">Admissions & Visa</div><p class="text-xs text-gray-500">5-step process with timeline, document checklist, visa types (D-4-1, D-2-2, D-2-3), post-arrival in-person support</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">6</span>
+      <div><div class="font-bold text-sm">About Us</div><p class="text-xs text-gray-500">"We live in Korea" banner, founder/team story, credentials, 4 differentiators, values</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">7</span>
+      <div><div class="font-bold text-sm">Success Stories</div><p class="text-xs text-gray-500">6 diverse student profiles (different regions/religions/genders) + 3 video testimonial placeholders</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">8</span>
+      <div><div class="font-bold text-sm">Blog & FAQ</div><p class="text-xs text-gray-500">6 article cards (GKS guide, cost breakdown, SOP writing, Korea vs Canada, food guide, D-10 visa) + 8 expandable FAQs</p></div>
+    </div>
+    <div class="flex items-start gap-3 border border-gray-200 rounded-lg p-4">
+      <span class="w-6 h-6 bg-[#0A1F44] text-white rounded flex items-center justify-center text-xs font-bold shrink-0">9</span>
+      <div><div class="font-bold text-sm">Contact</div><p class="text-xs text-gray-500">Lead capture form (name, email, phone, education level, program, intake, budget) + direct contact info + WhatsApp</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Homepage Flow -->
+<section id="homepage-flow" class="mb-12 page-break">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">5</span>
+    Homepage Flow — Section by Section
+  </h2>
+  <p class="text-sm text-gray-600 mb-4">The homepage is the most critical page. It must hook in 5 seconds and answer: "Why Korea? Why KC? What do I do next?"</p>
+
+  <div class="space-y-2">
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">01</span>
+      <div><div class="font-bold text-sm">Hero (Video Background)</div><p class="text-xs text-gray-500">Headline: "Study in South Korea — World-Class Education at ₹6-10L/Year." Subheadline leads with "permanent team in Korea." Pill badges: Team in Korea, 15+ Universities, 100% Scholarships. Two CTAs: Book Counselling + WhatsApp.</p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">02</span>
+      <div><div class="font-bold text-sm">Stats Bar (Animated Counters)</div><p class="text-xs text-gray-500">15+ Partner Universities | 100+ Students Placed | 100% Free Counselling | 🇰🇷 Team Based in Korea. Numbers count up from 0 when scrolled into view.</p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">03</span>
+      <div><div class="font-bold text-sm">Why Korea (4 Cards)</div><p class="text-xs text-gray-500">60-70% Cheaper | 5 in QS Top 100 | 3-Year Work Visa | GKS Fully Funded. Cards stagger-animate in on scroll.</p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">04</span>
+      <div><div class="font-bold text-sm">"Why Korea in 90 Seconds" Video</div><p class="text-xs text-gray-500">Dark section with large video embed. Pulsing play button. Visual break between text sections. <strong class="text-red-600">NEEDS: Actual 90-second video from Korea team.</strong></p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">05</span>
+      <div><div class="font-bold text-sm">How It Works (Animated Timeline)</div><p class="text-xs text-gray-500">5 steps with vertical connector line: Free Counselling → University Shortlist → Application & Documents → Visa Support → Arrive in Korea (green highlight: "we're there!"). Each step has detail + time estimate.</p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">06</span>
+      <div><div class="font-bold text-sm">University Partners (Logo Grid)</div><p class="text-xs text-gray-500">Grayscale logos that colorize on hover. "From SNU to Woosong — we cover all tiers." <strong class="text-red-600">NEEDS: Actual university logo files.</strong></p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">07</span>
+      <div><div class="font-bold text-sm">Interactive Cost Calculator</div><p class="text-xs text-gray-500">Three inputs: Program level (UG/MS/PhD/Language), Scholarship % (slider 0-100%), University tier (Top/Mid/Affordable). Live result + comparison with US/UK/Canada. Shows savings.</p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">08</span>
+      <div><div class="font-bold text-sm">Cost Comparison Table</div><p class="text-xs text-gray-500">Korea vs US vs UK vs Canada vs Australia. Tuition, living, total, scholarship, work visa. Korea column highlighted green.</p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">09</span>
+      <div><div class="font-bold text-sm">Student Success Stories (3 Cards)</div><p class="text-xs text-gray-500">Rahul (Mumbai, GKS), Ananya (Delhi, 50%), Faizan (Lucknow, 30%). Photo placeholder, university, scholarship %, quote. <strong class="text-red-600">NEEDS: Real student photos + verified quotes.</strong></p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">10</span>
+      <div><div class="font-bold text-sm">Parents Section</div><p class="text-xs text-gray-500">Headline: "Your Child Will Never Be Alone in Korea." Gold card: "Our Team Lives in Korea — Permanently." 4 reassurance cards: Safety, Cost/ROI, Food (veg/halal/Jain), Degree recognition. Parent video testimonial. <strong class="text-red-600">NEEDS: Real parent video.</strong></p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">11</span>
+      <div><div class="font-bold text-sm">Free Guide Download</div><p class="text-xs text-gray-500">"The Complete Guide to Studying in South Korea (2026)" — 40-page PDF. Email capture form. <strong class="text-red-600">NEEDS: Actual PDF guide to be created.</strong></p></div>
+    </div>
+    <div class="bg-gray-50 rounded-lg p-4 flex items-start gap-3">
+      <span class="text-[#0891B2] font-bold text-xs mt-1">12</span>
+      <div><div class="font-bold text-sm">Final CTA Banner</div><p class="text-xs text-gray-500">"Ready to Start Your Korea Journey?" — Book Counselling + WhatsApp buttons.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Korea Angle -->
+<section id="korea-angle" class="mb-12">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">6</span>
+    "Team Based in Korea" — Our Biggest Advantage
+  </h2>
+
+  <div class="bg-amber-50 border border-amber-200 rounded-xl p-6 mb-4">
+    <p class="text-sm text-gray-800 font-medium mb-2">This single fact is the throughline of the entire website. It kills the top 3 objections:</p>
+    <ul class="text-sm text-gray-700 space-y-1">
+      <li><strong>"Is this consultancy legit?"</strong> → They're not in India Googling things — they're in Korea with real university relationships.</li>
+      <li><strong>"What if something goes wrong after I land?"</strong> → The team is literally there. In person.</li>
+      <li><strong>"Who will take care of my child?"</strong> (Parents) → "Our team lives in Korea permanently. Your child is never alone."</li>
+    </ul>
+  </div>
+
+  <p class="text-sm text-gray-600 mb-3"><strong>Where it appears on the site (9 placements):</strong></p>
+  <ol class="text-sm text-gray-700 space-y-1">
+    <li>1. Hero subheadline</li>
+    <li>2. Hero pill badge (📍 Team based in Korea)</li>
+    <li>3. Stats bar (replaces generic "3+ Years")</li>
+    <li>4. Parents section headline</li>
+    <li>5. Parents section — gold highlighted card with full paragraph</li>
+    <li>6. About page — lead banner</li>
+    <li>7. About page — team badge ("Permanent Residents of South Korea")</li>
+    <li>8. About page — first differentiator card (accent border highlight)</li>
+    <li>9. Admissions page — post-arrival section ("done in person, not a phone call from India")</li>
+  </ol>
+</section>
+
+<!-- 7. Personas -->
+<section id="personas" class="mb-12 page-break">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">7</span>
+    Who We're Designing For
+  </h2>
+
+  <div class="grid grid-cols-2 gap-4 mb-6">
+    <div class="border border-gray-200 rounded-xl p-5">
+      <div class="text-xs font-bold text-[#0891B2] uppercase tracking-wider mb-2">Primary — 70% of leads</div>
+      <h3 class="font-bold text-gray-900 mb-2">"The Practical Explorer"</h3>
+      <ul class="text-xs text-gray-600 space-y-1">
+        <li>Age 22-28, post-Bachelor's seeking Masters (STEM)</li>
+        <li>Budget: ₹5-10L/year or seeking GKS full scholarship</li>
+        <li>Discovery: K-drama/K-pop → affordable education → GKS</li>
+        <li>Research on: YouTube, Instagram, WhatsApp groups</li>
+        <li>Decision: Self + parents (parents need convincing)</li>
+      </ul>
+    </div>
+    <div class="border border-gray-200 rounded-xl p-5">
+      <div class="text-xs font-bold text-purple-600 uppercase tracking-wider mb-2">Secondary — 30% of leads</div>
+      <h3 class="font-bold text-gray-900 mb-2">"The K-Culture Convert"</h3>
+      <ul class="text-xs text-gray-600 space-y-1">
+        <li>Age 17-22, post-12th seeking Undergraduate</li>
+        <li>More female, strong K-culture affinity</li>
+        <li>Very price-sensitive</li>
+        <li>Parents are the actual decision-makers</li>
+        <li>Discovery: K-pop fan → wants to live in Korea → study options</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="font-bold text-sm text-gray-900 mb-2">Top 7 Objections the Site Answers</h3>
+  <div class="text-xs">
+    <table class="w-full border-collapse">
+      <thead><tr class="bg-gray-100"><th class="text-left p-2 font-semibold">#</th><th class="text-left p-2 font-semibold">Objection</th><th class="text-left p-2 font-semibold">Who Asks</th><th class="text-left p-2 font-semibold">Where It's Answered on Site</th></tr></thead>
+      <tbody class="text-gray-700">
+        <tr class="border-t border-gray-100"><td class="p-2">1</td><td class="p-2">Why Korea, not US/UK/Canada?</td><td class="p-2">Parents</td><td class="p-2">Cost table, Why Korea cards, Korea vs alternatives</td></tr>
+        <tr class="border-t border-gray-100"><td class="p-2">2</td><td class="p-2">Will my degree be recognized?</td><td class="p-2">Both</td><td class="p-2">Parents section (QS rankings, AIU, employer logos)</td></tr>
+        <tr class="border-t border-gray-100"><td class="p-2">3</td><td class="p-2">Can I survive without Korean?</td><td class="p-2">Student</td><td class="p-2">Universities page (English programs section)</td></tr>
+        <tr class="border-t border-gray-100"><td class="p-2">4</td><td class="p-2">Food/safety/racism?</td><td class="p-2">Parents</td><td class="p-2">Parents section (veg/halal/Jain, safety stats)</td></tr>
+        <tr class="border-t border-gray-100"><td class="p-2">5</td><td class="p-2">Is this consultancy legit?</td><td class="p-2">Both</td><td class="p-2">"Team in Korea" throughline, About page, testimonials</td></tr>
+        <tr class="border-t border-gray-100"><td class="p-2">6</td><td class="p-2">Can I get a full scholarship?</td><td class="p-2">Student</td><td class="p-2">Scholarships page (GKS deep-dive)</td></tr>
+        <tr class="border-t border-gray-100"><td class="p-2">7</td><td class="p-2">What after graduation?</td><td class="p-2">Both</td><td class="p-2">Why Korea page (D-10 visa, career section)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 8. Placeholder vs Real -->
+<section id="placeholder" class="mb-12">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">8</span>
+    What's Real vs. Placeholder
+  </h2>
+
+  <div class="grid grid-cols-2 gap-4">
+    <div>
+      <h3 class="font-bold text-sm text-green-700 mb-2">✅ Real / Accurate Content</h3>
+      <ul class="text-xs text-gray-700 space-y-1.5">
+        <li>• Cost comparison data (₹ figures)</li>
+        <li>• University QS rankings (SNU #38, Yonsei #50, etc.)</li>
+        <li>• GKS scholarship details (78 seats, stipend, coverage)</li>
+        <li>• Visa types and descriptions (D-4-1, D-2-2, D-2-3, D-10)</li>
+        <li>• WhatsApp number (+82-10-4072-1415)</li>
+        <li>• Email (info@kceducationconsultancy.com)</li>
+        <li>• FAQ answers (based on real data)</li>
+        <li>• Korea vs alternatives comparisons</li>
+        <li>• Part-time work rules and wages</li>
+        <li>• Cost calculator logic</li>
+        <li>• Hindi translations (key sections)</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-bold text-sm text-red-700 mb-2">⚠️ Placeholder / Needs Replacement</h3>
+      <ul class="text-xs text-gray-700 space-y-1.5">
+        <li>• <strong>All student names, photos, and quotes</strong> — fictional</li>
+        <li>• <strong>All video embeds</strong> — placeholder YouTube links</li>
+        <li>• <strong>Hero background video</strong> — stock Coverr video</li>
+        <li>• <strong>University logos</strong> — text placeholders, no actual logos</li>
+        <li>• <strong>Student photos</strong> — initials in colored circles</li>
+        <li>• <strong>Founder/team photo</strong> — "KC" placeholder</li>
+        <li>• <strong>Parent testimonial video</strong> — placeholder</li>
+        <li>• <strong>Free guide PDF</strong> — doesn't exist yet</li>
+        <li>• <strong>Blog article content</strong> — cards only, no actual articles</li>
+        <li>• <strong>Campus photos</strong> — Unsplash stock images</li>
+        <li>• <strong>"100+ Students Placed"</strong> — verify exact number</li>
+        <li>• <strong>"15+ Partner Universities"</strong> — verify exact count</li>
+        <li>• <strong>WhatsApp community link</strong> — generic chat link</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Action Items -->
+<section id="action-items" class="mb-12 page-break">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">9</span>
+    Content Needed from Korea Team
+  </h2>
+  <p class="text-sm text-gray-600 mb-4">These items can only come from the Korea team. The prototype is ready for all of these to be dropped in.</p>
+
+  <h3 class="font-bold text-sm text-red-700 mb-2 mt-6">🔴 Critical (Site Can't Launch Without These)</h3>
+  <div class="space-y-2">
+    <div class="flex items-start gap-2 bg-red-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Team/Founder photos + bio</strong> — Full names, titles, credentials, how long in Korea, photo (professional or candid). This is the #1 trust element.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-red-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>6 real student testimonials</strong> — Name, home city, university, program, scholarship %, 2-3 sentence quote, photo (with permission). Ideally diverse: North/South/East India, male/female, different religions/backgrounds.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-red-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>University partnership confirmations</strong> — Exact list of partner universities. Which ones can we use logos for? Any written partnership or MOU?</div>
+    </div>
+    <div class="flex items-start gap-2 bg-red-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>University logo files</strong> — PNG or SVG logos for each partner university.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-red-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Verify key numbers</strong> — Exact count: students placed, partner universities, years in operation, countries served.</div>
+    </div>
+  </div>
+
+  <h3 class="font-bold text-sm text-amber-700 mb-2 mt-6">🟡 Important (Should Have Before Launch)</h3>
+  <div class="space-y-2">
+    <div class="flex items-start gap-2 bg-amber-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>"Why Korea in 90 Seconds" video</strong> — Short video showing Korean campuses, student life, city scenes. Can be iPhone quality. Script: universities → scholarships → student life → career → "we're based here."</div>
+    </div>
+    <div class="flex items-start gap-2 bg-amber-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>3 student video testimonials</strong> — 60-90 seconds each. Students talking about their journey: why Korea, experience, advice. Diverse backgrounds.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-amber-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>1 parent testimonial video</strong> — Indian parent (in Hindi preferred) talking about their experience with KC and their child's journey. Most powerful trust signal for other parents.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-amber-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Campus photos</strong> — Real photos from partner university campuses (our team visiting, students on campus, dorms, labs, cafeterias).</div>
+    </div>
+    <div class="flex items-start gap-2 bg-amber-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Free guide PDF (40 pages)</strong> — "Complete Guide to Studying in South Korea for Indian Students." Covers universities, GKS, visa, costs, student life. Used as lead magnet for email capture.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-amber-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>YouTube channel link</strong> — If exists, for embedding and linking. If not, should be created — YouTube is the #1 research platform for Indian students.</div>
+    </div>
+  </div>
+
+  <h3 class="font-bold text-sm text-blue-700 mb-2 mt-6">🔵 Nice to Have (Can Add Later)</h3>
+  <div class="space-y-2">
+    <div class="flex items-start gap-2 bg-blue-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>WhatsApp community group link</strong> — For the "Join Our Community" section. If one exists, share the link.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-blue-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Social media links</strong> — Instagram, Facebook, LinkedIn, YouTube URLs for footer and about page.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-blue-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Korea team office/location photos</strong> — Even informal ones showing the team in Korea, at universities, with students.</div>
+    </div>
+    <div class="flex items-start gap-2 bg-blue-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Blog article drafts</strong> — Even rough drafts for the 6 articles listed (GKS guide, cost breakdown, SOP writing, Korea vs Canada, food guide, D-10 visa).</div>
+    </div>
+    <div class="flex items-start gap-2 bg-blue-50 rounded-lg p-3">
+      <input type="checkbox" class="mt-1 shrink-0">
+      <div class="text-sm"><strong>Webinar recording</strong> — If weekly webinars are happening, a recording to embed as "watch our latest session."</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Key Data -->
+<section id="data" class="mb-12">
+  <h2 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="w-7 h-7 bg-[#0891B2] text-white rounded-full flex items-center justify-center text-xs font-bold">10</span>
+    Key Data Used on the Site
+  </h2>
+  <p class="text-sm text-gray-600 mb-4">Please verify these numbers. Any corrections should be flagged.</p>
+
+  <h3 class="font-bold text-sm text-gray-900 mb-2">Cost Comparison (₹ Lakhs/Year)</h3>
+  <div class="text-xs mb-6">
+    <table class="w-full border-collapse border border-gray-200">
+      <thead><tr class="bg-gray-100"><th class="p-2 border border-gray-200 font-semibold text-left">Country</th><th class="p-2 border border-gray-200 font-semibold">Tuition</th><th class="p-2 border border-gray-200 font-semibold">Living</th><th class="p-2 border border-gray-200 font-semibold">Total</th><th class="p-2 border border-gray-200 font-semibold">Scholarship</th><th class="p-2 border border-gray-200 font-semibold">Work Visa</th></tr></thead>
+      <tbody>
+        <tr class="bg-green-50 font-medium"><td class="p-2 border border-gray-200">🇰🇷 Korea</td><td class="p-2 border border-gray-200 text-center">₹2.5-5.5L</td><td class="p-2 border border-gray-200 text-center">₹3.5-5L</td><td class="p-2 border border-gray-200 text-center">₹6-10.5L</td><td class="p-2 border border-gray-200 text-center">Up to 100%</td><td class="p-2 border border-gray-200 text-center">3 years</td></tr>
+        <tr><td class="p-2 border border-gray-200">🇺🇸 USA</td><td class="p-2 border border-gray-200 text-center">₹25-50L</td><td class="p-2 border border-gray-200 text-center">₹8-15L</td><td class="p-2 border border-gray-200 text-center">₹30-60L</td><td class="p-2 border border-gray-200 text-center">Rare</td><td class="p-2 border border-gray-200 text-center">Lottery</td></tr>
+        <tr><td class="p-2 border border-gray-200">🇬🇧 UK</td><td class="p-2 border border-gray-200 text-center">₹15-35L</td><td class="p-2 border border-gray-200 text-center">₹8-12L</td><td class="p-2 border border-gray-200 text-center">₹25-45L</td><td class="p-2 border border-gray-200 text-center">Rare</td><td class="p-2 border border-gray-200 text-center">2 years</td></tr>
+        <tr><td class="p-2 border border-gray-200">🇨🇦 Canada</td><td class="p-2 border border-gray-200 text-center">₹12-30L</td><td class="p-2 border border-gray-200 text-center">₹6-10L</td><td class="p-2 border border-gray-200 text-center">₹18-35L</td><td class="p-2 border border-gray-200 text-center">Limited</td><td class="p-2 border border-gray-200 text-center">Tightening</td></tr>
+        <tr><td class="p-2 border border-gray-200">🇦🇺 Australia</td><td class="p-2 border border-gray-200 text-center">₹15-35L</td><td class="p-2 border border-gray-200 text-center">₹8-12L</td><td class="p-2 border border-gray-200 text-center">₹25-45L</td><td class="p-2 border border-gray-200 text-center">Limited</td><td class="p-2 border border-gray-200 text-center">Tightening</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="font-bold text-sm text-gray-900 mb-2">University QS Rankings</h3>
+  <p class="text-xs text-gray-700 mb-4">Seoul National University #38 · Yonsei #50 · KAIST #53 · Korea University #61 · POSTECH #102</p>
+
+  <h3 class="font-bold text-sm text-gray-900 mb-2">GKS Scholarship</h3>
+  <p class="text-xs text-gray-700 mb-4">78 India seats (50 university + 28 embassy) · Full tuition · ₹85K/month stipend · Round-trip airfare · Health insurance · 1-year Korean language training</p>
+
+  <h3 class="font-bold text-sm text-gray-900 mb-2">Other Stats on Site</h3>
+  <ul class="text-xs text-gray-700 space-y-1">
+    <li>• ~1,500 Indian students in Korea (doubled since 2020)</li>
+    <li>• Korea hit 300K international students in 2025</li>
+    <li>• Canada Indian enrollment dropped 41%</li>
+    <li>• Part-time: 20 hrs/week semester, unlimited vacation · Min wage ~₹600/hr</li>
+    <li>• Korea: Global Peace Index Top 40</li>
+  </ul>
+</section>
+
+<!-- Footer -->
+<div class="border-t border-gray-200 pt-6 text-center text-xs text-gray-400">
+  <p>Korea Connect Website Redesign Brief · April 2026</p>
+  <p class="mt-1">Prototype file: <code>index.html</code> (open in any browser)</p>
+  <p class="mt-1">Questions? Reach out to Sandeep.</p>
+</div>
+
 </body>
 </html>
